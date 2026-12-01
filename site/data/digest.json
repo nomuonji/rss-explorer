@@ -1,29 +1,29 @@
 {
-  "generated": "2026-11-30T03:12:28Z",
+  "generated": "2026-12-01T10:29:16Z",
   "count": 40,
   "meta": {
-    "sources_total": 775,
+    "sources_total": 779,
     "counts": {
       "seed": 64,
-      "active": 707,
+      "active": 711,
       "trial": 4
     },
     "feeds_resolved_this_run": 0,
     "discovered_this_run": [
+      "ic3-gov",
+      "mattkeeter-com",
+      "cs-cmu-edu",
+      "all-systems-go-io"
+    ],
+    "graduated_this_run": [
       "torontosun-com",
       "kodi-tv",
       "kirancodes-me",
       "frankwiles-com"
     ],
-    "graduated_this_run": [
-      "abc7ny-com",
-      "kqed-org",
-      "renderling-xyz",
-      "securityweek-com"
-    ],
     "retired_this_run": [],
-    "candidates_tracked": 10829,
-    "items_seen_this_run": 14892,
+    "candidates_tracked": 10927,
+    "items_seen_this_run": 15046,
     "items_judged": 0,
     "judge_enabled": false,
     "pinned": [],
@@ -31,18 +31,18 @@
   },
   "items": [
     {
-      "title": "Why California’s Universities Are Setting Up Their Own AI Data Centers",
+      "title": "Django dumpdata only YOUR data",
       "ja_title": null,
-      "url": "https://ww2.kqed.org/news/2026/11/28/why-californias-universities-are-setting-up-their-own-ai-data-centers/",
-      "source": "kqed.org",
-      "source_id": "kqed-org",
+      "url": "https://frankwiles.com/til/django-dumpdata-conflict/",
+      "source": "frankwiles.com",
+      "source_id": "frankwiles-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-28T23:00:00Z",
-      "score": 0.7331,
-      "distance": 0.7616,
-      "interest": 0.7047,
+      "published": "2026-03-16T15:27:58Z",
+      "score": 0.6375,
+      "distance": 0.62,
+      "interest": 0.655,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -53,48 +53,22 @@
         "idea / essay (+)"
       ],
       "ja": null,
-      "excerpt": "The community colleges and the UC systems are both discussing expanding these AI alternatives, even as they continue to work with commercial providers.",
+      "excerpt": "Avoid Django dumpdata and loaddata conflicts by excluding framework-generated permissions, content types, sessions, and admin log entries.",
       "explore": true
     },
     {
-      "title": "The Problem with Having a Superhuman Teammate (with Jon Kleinberg)",
+      "title": "When should a growing app move off a PaaS?",
       "ja_title": null,
-      "url": "https://ww2.kqed.org/news/2026/11/25/the-problem-with-having-a-superhuman-teammate-with-jon-kleinberg/",
-      "source": "kqed.org",
-      "source_id": "kqed-org",
+      "url": "https://frankwiles.com/questions/moving-off-paas/",
+      "source": "frankwiles.com",
+      "source_id": "frankwiles-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-25T11:00:00Z",
-      "score": 0.7131,
-      "distance": 0.7366,
-      "interest": 0.6896,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)"
-      ],
-      "ja": null,
-      "excerpt": "Guest Jon Kleinberg explains why even brilliant AI collaborators can sometimes set us up to fail.",
-      "explore": true
-    },
-    {
-      "title": "Renderling News - Sun 21 September, 2025",
-      "ja_title": null,
-      "url": "https://renderling.xyz/news/index.html#sun-21-september-2025",
-      "source": "renderling.xyz",
-      "source_id": "renderling-xyz",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2025-09-21T12:00:00Z",
-      "score": 0.6947,
+      "published": "2026-01-30T00:00:00Z",
+      "score": 0.6075,
       "distance": 0.62,
-      "interest": 0.7694,
+      "interest": 0.595,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -102,53 +76,73 @@
         "off-centre domain (+)"
       ],
       "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
+        "poses a question (+)"
       ],
       "ja": null,
-      "excerpt": "I've done a rework of the API, greatly improved the documentation and created a user's manual full of examples. See the PR for the API change and initial manual w/ examples here . I've also made somewhat drastic website changes: The manual is now hosted here! The docs are now hos",
+      "excerpt": "I'm curious about the projects people bring to you that were initially deployed to a PAAS. What bottlenecks or breaking points cause people to bring those projects to you for help? For example does it tend to be a steady increase in cost, an increase in complexity with add-ons, o",
       "explore": true
     },
     {
-      "title": "Renderling News - Wed 11 Feb, 2026",
+      "title": "Kodi 22 \"Piers\" RC 2",
       "ja_title": null,
-      "url": "https://renderling.xyz/news/index.html#wed-11-feb-2026",
-      "source": "renderling.xyz",
-      "source_id": "renderling-xyz",
+      "url": "https://kodi.tv/article/kodi-22-piers-rc-2/",
+      "source": "kodi.tv",
+      "source_id": "kodi-tv",
       "tags": [
         "discovered"
       ],
-      "published": "2026-02-11T12:00:00Z",
-      "score": 0.6809,
-      "distance": 0.62,
-      "interest": 0.7419,
+      "published": "2026-11-12T15:11:00Z",
+      "score": 0.5786,
+      "distance": 0.6357,
+      "interest": 0.5216,
       "judged": false,
       "pinned": false,
       "kind": null,
       "reasons": [
         "off-centre domain (+)"
       ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
+      "reasons_interest": [],
       "ja": null,
-      "excerpt": "2026 NLnet Funding is Official The Memorandum of Understanding for the Renderling Ecosystem project has been signed with NLnet under the NGI0 Commons Fund. This makes the second year of NLnet funding official, and I'm excited to get started on the work ahead. A New Direction: Emb",
+      "excerpt": "Announcing the second release candidate of Kodi 22 \"Piers\"! With the major features in place for RC 1, the past month has focused on polishing them and fixing r…",
       "explore": true
     },
     {
-      "title": "なぜ羽生善治は初手に9分も考えたのか？　谷川浩司が明かす“伝説の一局”の真相",
+      "title": "Names Have Power",
       "ja_title": null,
-      "url": "https://bunshun.jp/articles/-/93980",
+      "url": "https://kodi.tv/article/names-have-power/",
+      "source": "kodi.tv",
+      "source_id": "kodi-tv",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2024-06-24T12:52:30Z",
+      "score": 0.578,
+      "distance": 0.62,
+      "interest": 0.536,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [],
+      "ja": null,
+      "excerpt": "This is a little later in the development cycle than would normally be the case, but I'm sure you'll understand why. It's traditional, as we move towards the re…",
+      "explore": true
+    },
+    {
+      "title": "「かけたらどうなるんだろうね？」壁に書かれた番号に電話…ピエール瀧が廃墟をめぐる番組がなぜか「心地良い」ワケ――てれびのスキマ「テレビ健康診断」",
+      "ja_title": null,
+      "url": "https://bunshun.jp/articles/-/94071",
       "source": "bunshun.jp",
       "source_id": "bunshun-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-29T03:10:00Z",
-      "score": 0.8182,
-      "distance": 0.7628,
-      "interest": 0.8735,
+      "published": "2026-12-01T08:00:00Z",
+      "score": 0.8176,
+      "distance": 0.7693,
+      "interest": 0.8659,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -161,50 +155,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "現役で戦う永世名人が、ここまで本音を記したことがあっただろうか。今年8月、将棋の谷川浩司十七世名人は『名人論 稀代の天才たちはいかに戦ったか』（PHP新書）を上梓した。歴代の名人と対戦してきた経験をも…",
+      "excerpt": "「んー、朽ちてるねー」 ピエール瀧が訪れたのは、摩耶観光ホテル。廃墟好きの間では知らぬ者はいない、神戸の山奥深くに眠るアール・デコ建築が特徴の廃ホテルだ。人呼んで「廃墟の女王」。『ピエール瀧のあなたのこ…",
       "explore": false
     },
     {
-      "title": "「なぜか埼玉の住宅地で“約2mだけの廃レール”を発見」40年前、埼玉から“消えた小さな私鉄”…その廃線には何がある？「ボロボロの駅ホーム奥にナゾの空き地が…」",
+      "title": "コレステロールは「バランス」が重要。悪玉を減らし善玉を増やす習慣とは？ - 疲れやすいオトナ女子を救う あなたの食習慣を変える100の提案",
       "ja_title": null,
-      "url": "https://bunshun.jp/articles/-/94129",
-      "source": "bunshun.jp",
-      "source_id": "bunshun-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-29T21:10:00Z",
-      "score": 0.8142,
-      "distance": 0.7682,
-      "interest": 0.8602,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "八王子と高崎を結ぶことからそう名付けられたJR八高線は、関東平野の西の端を走っている。 横田基地をかすめる東京都内などはだいぶ都心の通勤通学路線の趣を持っているが、電車ではなくディーゼルカーが走るよう…",
-      "explore": false
-    },
-    {
-      "title": "スーパーで「値引きシール」のついた商品を買う人は、運がいいのか、悪いのか？ - 旬のカレンダー",
-      "ja_title": null,
-      "url": "https://diamond.jp/articles/-/403154",
+      "url": "https://diamond.jp/articles/-/404264",
       "source": "diamond.jp",
       "source_id": "diamond-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-29T21:50:00Z",
-      "score": 0.8125,
-      "distance": 0.7684,
-      "interest": 0.8565,
+      "published": "2026-11-30T22:25:00Z",
+      "score": 0.8156,
+      "distance": 0.7664,
+      "interest": 0.8648,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -217,22 +183,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "「なぜか良いことが起きない」「いつも運に恵まれない」と感じていませんか？風水において、運を引き寄せられない人には明確な原因と共通点があります。しかし、日々のちょっとした習慣や環境を見直すだけで、誰でも「強運体質」に生まれ変わることができます。今回はDr.コパさんに、日常で幸運を引き寄せる秘訣と今すぐやめたいNG風水を教えていたただきました。",
+      "excerpt": "健康診断でコレステロール値異常の指摘を受けたとき、悪玉と善玉のバランスである「LH比」に気をつけるよう言われたことがある人がいるかもしれない。このLH比は、動脈硬化のリスクを測る指標のひとつとされている。簡単にできるリスクチェック（LH比の見方）と、バランス改善のために有効とされる運動、食習慣について、管理栄養士の星穂奈美さんに教えてもらう。",
       "explore": false
     },
     {
-      "title": "なぜ星のや軽井沢は、お客様に求められても「テレビ」を置かないのか？ - 客単価アップ大事典",
+      "title": "都会化、効率化が人間を不幸にしている？ 人類史から考える幸せとは【前野隆司×草場一壽（2）】 - 幸せの人類史",
       "ja_title": null,
-      "url": "https://diamond.jp/articles/-/402048",
+      "url": "https://diamond.jp/articles/-/403901",
       "source": "diamond.jp",
       "source_id": "diamond-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-29T22:00:00Z",
-      "score": 0.8046,
-      "distance": 0.7685,
-      "interest": 0.8408,
+      "published": "2026-11-30T22:15:00Z",
+      "score": 0.8067,
+      "distance": 0.7664,
+      "interest": 0.8471,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -245,106 +211,23 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "どうすればお金をかけずに、売上や利益をもっと増やせるのか？ この切実なお悩みに答えるのが、人気の販促コンサルタント・岡本達彦氏の最新刊『客単価アップ大事典「つい買ってしまう」販促の仕掛け75』（ダイヤモンド社刊）です。同書は、「行動経済学×現場目線」で「つい買いたくなる」販促の仕掛けとは何かを言語化した初の書。本書が提示するのは、「お客様の購買行動そのものを変える設計とは？」です。どうすれば、「利益が残る経営」へと変われるのか・本連載では、『客単価アップ大事典』に収録しきれなかった事例の中から、現場ですぐに導入でき、成果につながりやすい客単価アップの仕掛",
+      "excerpt": "人類は、社会を発達させるとともに不幸せになっていったのではないか――。そんな問題を提起する新刊『幸せの人類史：なぜ「幸福」は人類を「不幸」にしたのか』の著者でウェルビーイング研究の第一人者・前野隆司氏と、世界の先住民の長老を取材した画家・草場一壽氏の特別対談。全5回の第2回は、仕事の分業化で狭くなった私たちの視野を、ルーツや大自然に思いを馳せることでどう広げられるのかを語り合う。",
       "explore": false
     },
     {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "title": "How Immutable Is Your Immutable Root of Trust?",
       "ja_title": null,
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "source": "simonwillison.net",
-      "source_id": "simonwillison-net",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-29T23:58:09Z",
-      "score": 0.7961,
-      "distance": 0.769,
-      "interest": 0.8231,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engine",
-      "explore": false
-    },
-    {
-      "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
-      "ja_title": null,
-      "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what/",
-      "source": "electrek.co",
-      "source_id": "electrek-co",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-29T18:25:14Z",
-      "score": 0.786,
-      "distance": 0.7674,
-      "interest": 0.8047,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "For the past few weeks, we’ve been asking Electrek readers what the majority Democrats of the incoming Congress should get to work doing about EVs, now that they have the numbers to push back against an administration that’s seemed determined to keep oil in the driver’s seat. Aft",
-      "explore": false
-    },
-    {
-      "title": "Physical AI: Why the Next Generation of Industrial Systems Must Learn to Sense, Think, and Act",
-      "ja_title": null,
-      "url": "https://dev.to/abrariqbal2002/physical-ai-why-the-next-generation-of-industrial-systems-must-learn-to-sense-think-and-act-537d",
-      "source": "dev.to",
-      "source_id": "dev-to",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-30T03:04:29Z",
-      "score": 0.7844,
-      "distance": 0.77,
-      "interest": 0.7988,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "The ways businesses gather data, discern trends and take decisions have all been transformed by artificial intelligence. The next challenge, though, is how you make it interact smartly with the physical world – rather than simply residing in the digital domain. This is where Phys",
-      "explore": false
-    },
-    {
-      "title": "Europe's space community makes the case for a human spaceflight program",
-      "ja_title": null,
-      "url": "https://spacenews.com/europes-space-community-makes-the-case-for-a-human-spaceflight-program/",
+      "url": "https://danielmangum.com/posts/how-immutable-rot/",
       "source": "Hacker News (new, pre-viral)",
       "source_id": "hackernews",
       "tags": [
         "tech",
         "frontier"
       ],
-      "published": "2026-11-30T00:43:12Z",
-      "score": 0.7834,
-      "distance": 0.8693,
-      "interest": 0.6975,
+      "published": "2026-12-01T09:24:50Z",
+      "score": 0.8063,
+      "distance": 0.8697,
+      "interest": 0.7428,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -353,52 +236,82 @@
         "pre-viral (+)"
       ],
       "reasons_interest": [
-        "idea / essay (+)"
+        "idea / essay (+)",
+        "poses a question (+)"
       ],
       "ja": null,
       "excerpt": "",
       "explore": false
     },
     {
-      "title": "How Wedgwood Works: Inside My Dark Software Factory",
+      "title": "How do you manage quality when AI agents write code faster than humans can review it?",
       "ja_title": null,
-      "url": "https://dev.to/jamie_duncan_3738b0805ed5/how-wedgwood-works-inside-my-dark-software-factory-13l5",
+      "url": "https://dev.to/izgorodin/how-do-you-manage-quality-when-ai-agents-write-code-faster-than-humans-can-review-it-36c8",
       "source": "dev.to",
       "source_id": "dev-to",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-30T03:02:50Z",
-      "score": 0.7832,
-      "distance": 0.77,
-      "interest": 0.7964,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Originally published at jduncan.io . Two weeks ago in My Dark Factory Reinvented Sprint Planning , I killed my single-threaded TypeScript orchestrator after an admission pass stalled the Node.js event loop and tripped its own health check. Instead of re-designing it in node I dec",
-      "explore": false
-    },
-    {
-      "title": "千葉・一宮町 役場近くにイノシシ出没 町が注意喚起 | 国内 | ABEMA TIMES",
-      "ja_title": null,
-      "url": "https://times.abema.tv/articles/-/10293235?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
-      "source": "times.abema.tv",
-      "source_id": "times-abema-tv",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-30T02:55:00Z",
-      "score": 0.7818,
+      "published": "2026-12-01T10:16:00Z",
+      "score": 0.795,
       "distance": 0.7699,
-      "interest": 0.7938,
+      "interest": 0.82,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "I would move the human reading to before the code exists and let checks carry the rest, instead of slowing releases. Slowing releases leaves the same person reading every line, only later. DORA's research favors peer review backed by automation over heavy approval from outside th",
+      "explore": false
+    },
+    {
+      "title": "Agent Can Do Anything — But Who Makes Sure the Workflow Actually Finishes?",
+      "ja_title": null,
+      "url": "https://dev.to/fenju_fu/agent-can-do-anything-but-who-makes-sure-the-workflow-actually-finishes-jek",
+      "source": "dev.to",
+      "source_id": "dev-to",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-01T10:15:58Z",
+      "score": 0.7876,
+      "distance": 0.7699,
+      "interest": 0.8053,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "The \"that works\" problem Today's GitHub Trending paints a clear picture of where the Agent ecosystem stands. obra/superpowers sits at 331K stars with a deceptively simple pitch: \"An agentic skills framework &amp; software development methodology that works .\" Three words. 331K st",
+      "explore": false
+    },
+    {
+      "title": "ネタニヤフ氏、今週中のイラン攻撃への支持を政敵アイゼンコット氏に要請　情報筋",
+      "ja_title": null,
+      "url": "https://www.cnn.co.jp/world/35255622.html?ref=rss",
+      "source": "cnn.co.jp",
+      "source_id": "cnn-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T23:21:00Z",
+      "score": 0.7866,
+      "distance": 0.7667,
+      "interest": 0.8065,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -410,49 +323,188 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "千葉県一宮町が公式Xを更新しました。「イノシシ出没の注意喚起について現在、役場周辺でイノシシが出没しています。外出の際は、十分ご注意ください。見かけても決して近づかないでください」（『ABEMA NEWS』よ…",
+      "excerpt": "イスラエルのネタニヤフ首相が、早ければ今週にもイランを攻撃する案について、次期政権の樹立を託された政敵ガディ・アイゼンコット氏に支持を求めていたことが分かった。情報筋2人が明らかにした。 両氏は29日、国会（クネセト）の二大政党による連立政権樹立の可能性を協議するため、2時間にわたり会談した。会談はネタニヤフ氏の要請で、テルアビブにある軍司令部「キルヤ」で行われた。会談内容の説明を受けた情報筋によ...",
       "explore": false
     },
     {
-      "title": "Reflections on training a 1B LLM on 100B tokens from scratch",
+      "title": "MuseがXを読めるようになった",
       "ja_title": null,
-      "url": "https://www.marginalintelligence.com/posts/malama-model",
-      "source": "Hacker News (new, pre-viral)",
-      "source_id": "hackernews",
+      "url": "https://blog.reinforce-lab.com/posts/muse-reads-x/",
+      "source": "はてブ · テクノロジー新着",
+      "source_id": "hatena-it",
       "tags": [
-        "tech",
-        "frontier"
+        "ja",
+        "tech"
       ],
-      "published": "2026-11-30T02:01:39Z",
-      "score": 0.7814,
-      "distance": 0.8696,
-      "interest": 0.6932,
+      "published": "2026-12-01T07:49:42Z",
+      "score": 0.7865,
+      "distance": 0.7692,
+      "interest": 0.8039,
       "judged": false,
       "pinned": false,
       "kind": null,
       "reasons": [
-        "off-centre domain (+)",
-        "pre-viral (+)"
+        "off-centre domain (+)"
       ],
       "reasons_interest": [
-        "idea / essay (+)"
+        "idea / essay (+)",
+        "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "",
+      "excerpt": "今日、Museが私のXの投稿を直接読めるようになりました。 やったことは地味です。Xの開発者APIを契約して、読み取り専用のコネクタを作ってMuseに繋いだ。それだけです。でも、繋いでみたら思っていた以上に体験が変わりました。この記事では、まず自作することになった理由と手順、料金をまとめ、そのあとで、なぜそれ...",
       "explore": false
     },
     {
-      "title": "[ANN] Experimental Dependent Types in Haskell Fork",
+      "title": "三菱重工West硬式野球部の新体制について",
       "ja_title": null,
-      "url": "https://discourse.haskell.org/t/ann-experimental-dependent-types-in-haskell-fork/15214?page=2#post_40",
-      "source": "discourse.haskell.org",
-      "source_id": "discourse-haskell-org",
+      "url": "https://prtimes.jp/main/html/rd/p/000000843.000025611.html",
+      "source": "prtimes.jp",
+      "source_id": "prtimes-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-29T21:23:34Z",
-      "score": 0.7814,
+      "published": "2026-12-01T09:15:20Z",
+      "score": 0.7862,
+      "distance": 0.7696,
+      "interest": 0.8029,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "[三菱重工業株式会社] 三菱重工West硬式野球部は、2027年シーズンを下記の新しい体制でスタートしますのでお知らせします。 25年シーズンから2シーズンに渡りチームを率いた森山前監督に代わり、West野球部で選手・コーチを務めた那賀...",
+      "explore": false
+    },
+    {
+      "title": "作って学ぶ Void のしくみ",
+      "ja_title": null,
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "source": "Zenn",
+      "source_id": "zenn",
+      "tags": [
+        "ja",
+        "tech",
+        "tools"
+      ],
+      "published": "2026-11-29T23:51:43Z",
+      "score": 0.7854,
+      "distance": 0.7597,
+      "interest": 0.8111,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "Void は、Vite を土台にした Cloudflare Workers 向けのフルスタックフレームワークです。本書では、Void のコアとなるしくみだけをもつ小さなフレームワーク chibivoid を、手を動かしながらゼロから作り、Void の便利さの裏側で何が起きているのかについて学びます。",
+      "explore": false
+    },
+    {
+      "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
+      "ja_title": null,
+      "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
+      "source": "Zenn",
+      "source_id": "zenn",
+      "tags": [
+        "ja",
+        "tech",
+        "tools"
+      ],
+      "published": "2026-12-01T04:44:01Z",
+      "score": 0.7851,
       "distance": 0.7683,
+      "interest": 0.8018,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "今回、Rust と wgpu を使用して、複数の撮影画像から 3DGS データを生成するアプリケーションを開発しました。 以前の記事3D Gaussian Splatting ビューワを作るでは、学習済みの Gaussian を読み込み、描画するまでの仕組みを解説しました。 この記事では、今回開発したアプリケーションをもとに、3D Gaussian Splatting（3DGS）の学習アルゴリズムについて解説します。 ソースコードは以下のリポジトリで公開しています。 今回開発したアプリケーションでは、COLMAP データと撮影画像を入力として、Gauss",
+      "explore": false
+    },
+    {
+      "title": "仕事で痛む首や肩、椅子や机を整えて楽になる証拠は乏しかった",
+      "ja_title": null,
+      "url": "https://nazology.kusuguru.co.jp/archives/213173",
+      "source": "nazology.kusuguru.co.jp",
+      "source_id": "nazology-kusuguru-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-01T06:00:00Z",
+      "score": 0.7839,
+      "distance": 0.7687,
+      "interest": 0.799,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "オーストラリアのシドニー工科大学（University of Technology Sydney）などの研究により、仕事に関連した首・肩・腕の痛みをすでに抱える大人では、椅子などの家具や、作業環境の整え方の講習・指導といった対策で痛みが楽になると言える証拠は乏しいことが示されました。 20件の試験、2478人分を見直したところ、対策の後3か月までの痛みや病気による休みは、何もしない場合などとほとんど差がないかもしれないという結果でした。 研究を率いたメータ氏は「現時点の証拠では、こうした対策だけで、短期間に痛みや病気による休みが減ると期待すべきではない」",
+      "explore": false
+    },
+    {
+      "title": "大阪城東部でアリーナ整備へ　三菱地所ら5社が優先交渉権者に",
+      "ja_title": null,
+      "url": "https://www.watch.impress.co.jp/docs/news/2160613.html",
+      "source": "watch.impress.co.jp",
+      "source_id": "watch-impress-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T23:00:00Z",
+      "score": 0.7823,
+      "distance": 0.7666,
+      "interest": 0.7981,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "Osaka Metroは、大阪城東部地区1.5期開発のB地区事業について、三菱地所を代表とする5社のグループを優先交渉権者に選定した。今後、5社とのパートナーシップのもと、収容規模1万人以上の多目的アリーナを核とした開発を進める。",
+      "explore": false
+    },
+    {
+      "title": "\"Burnham calls for global action on AI to avoid ‘significant harm’\"<br />\n<br />\nIt sounds all very responsible, until you realise that Burnham's predecessor, and party, was trying to impose some cult like AI vision on us, without any public consulation and informing the public.<br />\n<br />\n1/4<a class=\"entity-url\" href=\"https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm\">theguardian.com/politics/2026/…</a>",
+      "ja_title": null,
+      "url": "https://threadreaderapp.com/thread/2127684771966828767.html",
+      "source": "threadreaderapp.com",
+      "source_id": "threadreaderapp-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-01T08:42:34Z",
+      "score": 0.782,
+      "distance": 0.7695,
       "interest": 0.7946,
       "judged": false,
       "pinned": false,
@@ -465,108 +517,131 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Is any of the problematic examples by chance an evidence that Dependent Haskell is, in fact, inconsistent? Given such a discovery its maintainers would have a chance to revisit the design earlier rather than later. Or could such examples be proposed? Could LLM iterate finding adv",
+      "excerpt": "\"Burnham calls for global action on AI to avoid ‘significant harm’\" It sounds all very responsible, until you realise that Burnham's predecessor, and party, was trying to impose some cult like AI vision on us, without any public consulation and informing the public. 1/4 theguardi",
       "explore": false
     },
     {
-      "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+      "title": "「貴様に軍の何が分かる！」職業軍人はなぜ“外から来た戦略家”に憤るのか…元幹部自衛官が痛感した“非軍事の調整者”が必要なワケ",
       "ja_title": null,
-      "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
-      "source": "Zenn",
-      "source_id": "zenn",
-      "tags": [
-        "ja",
-        "tech",
-        "tools"
-      ],
-      "published": "2026-11-27T02:51:13Z",
-      "score": 0.7813,
-      "distance": 0.7485,
-      "interest": 0.8142,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "GitHub ActionsではGITHUB_TOKENで権限が足りない場合、PAT（Personal Access Token）やGitHub App Token（Installation Access Token）を使います。PATに比べるとGitHub App Tokenはだいぶマシですが、Private Keyの管理が課題になります。そこで GATES というソフトウェアを作ってみたので紹介します。 GitHub App Tokenをワークフロー内で直接生成するには、GitHub AppのPrivate Keyをワークフローへ渡すのが一般的です。",
-      "explore": false
-    },
-    {
-      "title": "ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道",
-      "ja_title": null,
-      "url": "https://zenn.dev/yoss_k3/articles/138243d2bea924",
-      "source": "Zenn",
-      "source_id": "zenn",
-      "tags": [
-        "ja",
-        "tech",
-        "tools"
-      ],
-      "published": "2026-11-29T03:00:05Z",
-      "score": 0.7793,
-      "distance": 0.7628,
-      "interest": 0.7959,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "本記事の執筆は2026年11月に行っています。 執筆時点と最新とで情報に変化がある可能性があります。 「Fargate（サーバーレス）があるのになぜECS on EC2を選ぶのか」がピンと来ていない 古いアプリをコンテナ・ECSに載せたら、Fargateでは解決できない問題に当たった Fargate / ECS on EC2 / EC2+Docker のどれにするか迷っている 移行元：オンプレミスのサーバー 検証：ECS on Fargate（Apache＋Tomcat の2コンテナ構成） 移行先：ECS on EC2（bridge モード、ECS 最適",
-      "explore": false
-    },
-    {
-      "title": "Amazing Interview With Pedro Pascal",
-      "ja_title": null,
-      "url": "https://kottke.org/26/11/amazing-interview-with-pedro-pascal",
-      "source": "kottke.org",
-      "source_id": "kottke",
-      "tags": [
-        "curation",
-        "culture"
-      ],
-      "published": "2026-11-29T19:25:00Z",
-      "score": 0.7792,
-      "distance": 0.7677,
-      "interest": 0.7907,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Lulu Garcia-Navarro interviewed actor Pedro Pascal for The Interview podcast. As Garcia-Navarro notes, Pascal is very generous and open throughout the conversation. From the transcript : I do feel kind of helpless against that sometimes. I also feel very, very grateful. I have su",
-      "explore": false
-    },
-    {
-      "title": "イスラエルのネタニヤフ首相の権力分担案、アイゼンコット氏が拒否",
-      "ja_title": null,
-      "url": "https://www.cnn.co.jp/world/35255559.html?ref=rss",
-      "source": "cnn.co.jp",
-      "source_id": "cnn-co-jp",
+      "url": "https://bunshun.jp/articles/-/94083",
+      "source": "bunshun.jp",
+      "source_id": "bunshun-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-29T15:30:00Z",
+      "published": "2026-11-30T22:00:00Z",
+      "score": 0.7815,
+      "distance": 0.7663,
+      "interest": 0.7967,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "『戦略論入門自衛隊幹部学校 講義録』（奥山真司 著） しがない物書きでしかないけれども、数年とはいえ、幹部自衛官だったことがあるわたしの経歴も相まって、「戦略研究」というマイナーな分野を主題とする本書―…",
+      "explore": false
+    },
+    {
+      "title": "『GTA6』発売後、なぜか同じRockstarの『RDR2』プレイヤー数が急増、最高同接数を更新",
+      "ja_title": null,
+      "url": "https://www.techno-edge.net/article/2026/12/01/5860.html",
+      "source": "techno-edge.net",
+      "source_id": "techno-edge-net",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-01T02:30:03Z",
+      "score": 0.7802,
+      "distance": 0.7676,
+      "interest": 0.7928,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "Rockstar Gamesは11月19日にファン待望の新作ゲーム『Grand Theft Auto VI（GTA6）』を発売しましたが、なぜかRockstar Gamesの西武開拓ゲーム『Red Dead Redemption 2（RDR2）』の人気も再燃している模様です。",
+      "explore": false
+    },
+    {
+      "title": "[ANN] cabal-buck2 0.6.0.0: now with per-module compilation",
+      "ja_title": null,
+      "url": "https://discourse.haskell.org/t/ann-cabal-buck2-0-6-0-0-now-with-per-module-compilation/15219?page=2#post_26",
+      "source": "discourse.haskell.org",
+      "source_id": "discourse-haskell-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T10:51:16Z",
       "score": 0.7791,
-      "distance": 0.7665,
-      "interest": 0.7917,
+      "distance": 0.763,
+      "interest": 0.7952,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Another interesting point here is that in per-module compilation mode we disable GHC’s recompilation checker with -fforce-recomp . I forget exactly why we needed to do that (maybe @michaelpj knows) but the interesting thing is that we still get good incremental compilation perfor",
+      "explore": false
+    },
+    {
+      "title": "Combine available disks to one big storage",
+      "ja_title": null,
+      "url": "https://forum.proxmox.com/threads/combine-available-disks-to-one-big-storage.187901/",
+      "source": "forum.proxmox.com",
+      "source_id": "forum-proxmox-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-01T09:01:46Z",
+      "score": 0.7783,
+      "distance": 0.7696,
+      "interest": 0.787,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Hey community, I am a bit lost, I read some articles about storage, but I am not really getting the grasp of it. I think I am interested in thin-lvm setups? Any help is appreciated, I just need to understand what I am supposed to look for. The current setup is completely fresh an",
+      "explore": false
+    },
+    {
+      "title": "今週のはてなブックマーク数ランキング（2026年11月第5週） - はてなブックマーク開発ブログ",
+      "ja_title": null,
+      "url": "https://bookmark.hatenastaff.com/entry/2026/12/01/120022",
+      "source": "はてブ · テクノロジー新着",
+      "source_id": "hatena-it",
+      "tags": [
+        "ja",
+        "tech"
+      ],
+      "published": "2026-12-01T03:01:11Z",
+      "score": 0.778,
+      "distance": 0.7678,
+      "interest": 0.7882,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -578,376 +653,23 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "イスラエルのネタニヤフ首相と国のトップの座を争う主要なライバル、ガディ・アイゼンコット氏は29日、ネタニヤフ氏が提示した権力分担案を拒否した。 ネタニヤフ氏はアイゼンコット氏が先に首相を務め、その後自身が交代で首相に就くという首相輪番制を提案していた。 両者は29日、この提案について協議したが、会談内容を知る関係者によると「実質的な問題における大きな隔たり」を理由に、交渉はすぐ決裂した。 関係者に...",
+      "excerpt": "はてなブックマークのブックマーク数が多い順に記事を紹介する「はてなブックマーク数ランキング」。11月23日（月）～11月29日（日）〔2026年11月第5週〕のトップ30です*1。 順位 タイトル 1位 なぜAIは超難問を解けるのに、あなたの現場では“綺麗なゴミ”を量産するのか？ - サッとぶ 2位 釣りなし煽りなしの、50歳超え...",
       "explore": false
     },
     {
-      "title": "The Bug of Revelation",
+      "title": "What the Western Music Press has got wrong about Afrobeats",
       "ja_title": null,
-      "url": "https://unsung.aresluna.org/the-bug-of-revelation",
-      "source": "unsung.aresluna.org",
-      "source_id": "unsung-aresluna-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-29T17:35:20Z",
-      "score": 0.7789,
-      "distance": 0.7671,
-      "interest": 0.7906,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "I have a strange soft spot for innocuous bugs that happen to disclose the inner workings of things. Here’s a video a friend sent to me: If you can’t immediately see what’s going on – computer, enhance and apologize: Yeah, if you don’t do front-end for living, you might not know t",
-      "explore": false
-    },
-    {
-      "title": "白いパンを全粒粉パンに替えるだけで血糖が上がりにくい体に",
-      "ja_title": null,
-      "url": "https://nazology.kusuguru.co.jp/archives/212596",
-      "source": "nazology.kusuguru.co.jp",
-      "source_id": "nazology-kusuguru-co-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-29T11:00:00Z",
-      "score": 0.7755,
-      "distance": 0.7652,
-      "interest": 0.7859,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "アメリカのオハイオ州立大学（The Ohio State University）で行われた研究により、糖尿病予備群の大人が毎日のパンを白いパンから全粒粉パンに替えて2週間過ごすと、ブドウ糖の液を飲んだ後3時間の血糖上昇の合計が、白いパンの時より27%小さくなることが示されました。 パン以外の食事はすべて研究チームが用意して同じにそろえており、この差は体重の変化などでは説明できませんでした。 ただし、効き方には人によって大きな差がありました。研究チームのブルーノ教授は「一部の人は『スーパーレスポンダー』で大きな恩恵を受けるが、ほかの人はわずかな反応にとどま",
-      "explore": false
-    },
-    {
-      "title": "Stop Trying to Be Liked. Start Trying to Be Respected. <br />\n<br />\nHere's Why and How.",
-      "ja_title": null,
-      "url": "https://threadreaderapp.com/thread/2127194300190756929.html",
-      "source": "threadreaderapp.com",
-      "source_id": "threadreaderapp-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-30T00:13:37Z",
-      "score": 0.7738,
-      "distance": 0.7691,
-      "interest": 0.7786,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Stop Trying to Be Liked. Start Trying to Be Respected. Here's Why and How. 1. Likeability is a trap for weak men It breeds agreeableness and people-pleasing. You bend your boundaries so nobody gets upset. It makes you a doormat. People do not respect doormats, they wipe their fee",
-      "explore": false
-    },
-    {
-      "title": "高橋愛（40）「心苦しく思っております」夫・あべこうじの交通事故を謝罪 「嫁に謝らせたらアカン」「かなりヘビー」などの声 | エンタメ総合 | ABEMA TIMES",
-      "ja_title": null,
-      "url": "https://times.abema.tv/articles/-/10293228?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
-      "source": "times.abema.tv",
-      "source_id": "times-abema-tv",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-30T03:00:00Z",
-      "score": 0.7729,
-      "distance": 0.7699,
-      "interest": 0.7758,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "活動を自粛することになったお笑い芸人のあべこうじさんの妻で、元モーニング娘。の高橋愛さんが事故について謝罪しました。 高橋さんは30日、インスタグラムのストーリーズに文書を投稿。「この度の夫が起こした…",
-      "explore": false
-    },
-    {
-      "title": "BMW explains why it’s skipping CarPlay Ultra",
-      "ja_title": null,
-      "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/",
-      "source": "9to5mac.com",
-      "source_id": "9to5mac-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-28T23:42:46Z",
-      "score": 0.7727,
-      "distance": 0.7618,
-      "interest": 0.7835,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "BMW made it clear last year that it has no plans to support Apple’s CarPlay Ultra platform, calling it “not so exciting.” In a new interview this week, the automaker doubled down on that decision, saying it comes down to keeping user data in-house so it’s “very secure.” 9to5Mac i",
-      "explore": false
-    },
-    {
-      "title": "Understanding why 1 and 2 and 3 and 4 and 5 and = -1/12 (rather than ∞)",
-      "ja_title": null,
-      "url": "https://www.lesswrong.com/posts/F7DNBdoADqktjn2Hk/understanding-why-1-2-3-4-5-1-12-rather-than-infinity",
-      "source": "Hacker News (new, pre-viral)",
-      "source_id": "hackernews",
-      "tags": [
-        "tech",
-        "frontier"
-      ],
-      "published": "2026-11-30T02:27:39Z",
-      "score": 0.7721,
-      "distance": 0.8698,
-      "interest": 0.6744,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)",
-        "pre-viral (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)"
-      ],
-      "ja": null,
-      "excerpt": "",
-      "explore": false
-    },
-    {
-      "title": "The new London Museum opens Saturday",
-      "ja_title": null,
-      "url": "https://boingboing.net/2026/11/27/the-new-london-museum-opens-saturday.html",
-      "source": "boingboing.net",
-      "source_id": "boingboing-net",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-27T14:43:00Z",
-      "score": 0.7712,
-      "distance": 0.752,
-      "interest": 0.7904,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Hidden inside a looming brick roundabout , the old Museum of London never stood a chance against the British Museum and the Kensington museum quarter . After moving to a huge new $573-million venue in tourist-infested Smithfield and rebranding as London Museum , though, its opera",
-      "explore": false
-    },
-    {
-      "title": "Why I Switched from Godot to Ebitengine (2025)",
-      "ja_title": null,
-      "url": "https://en.bioerrorlog.work/entry/devlog-4-godot-vs-ebitengine",
-      "source": "Hacker News (new, pre-viral)",
-      "source_id": "hackernews",
-      "tags": [
-        "tech",
-        "frontier"
-      ],
-      "published": "2026-11-30T02:09:28Z",
-      "score": 0.771,
-      "distance": 0.8697,
-      "interest": 0.6722,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)",
-        "pre-viral (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)"
-      ],
-      "ja": null,
-      "excerpt": "",
-      "explore": false
-    },
-    {
-      "title": "Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate",
-      "ja_title": null,
-      "url": "https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate/",
-      "source": "9to5mac.com",
-      "source_id": "9to5mac-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-28T14:33:00Z",
-      "score": 0.7707,
-      "distance": 0.7591,
-      "interest": 0.7823,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at wor",
-      "explore": false
-    },
-    {
-      "title": "parallel @ Savannah: GNU Parallel 20261122 ('Riemann') released [stable]",
-      "ja_title": null,
-      "url": "https://savannah.gnu.org/news/?id=10974",
-      "source": "gnu.org",
-      "source_id": "gnu-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-29T22:08:54Z",
-      "score": 0.7695,
-      "distance": 0.7685,
-      "interest": 0.7705,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "GNU Parallel 20261122 ('Riemann') has been released. It is available for download at: lbry://@GnuParallel:4 Quote of the month: GNU Parallel and Tmux are the two tools I rely on daily for my work. Indispensable. -- @mitchelvalentino1569@YouTube New in this release: Bug fixes and ",
-      "explore": false
-    },
-    {
-      "title": "火星表面に落ちていた謎の「ひも」、NASA探査車が発見　22年",
-      "ja_title": null,
-      "url": "https://www.cnn.co.jp/fringe/35255546.html?ref=rss",
-      "source": "cnn.co.jp",
-      "source_id": "cnn-co-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-28T12:55:00Z",
-      "score": 0.7692,
-      "distance": 0.7586,
-      "interest": 0.7799,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "米航空宇宙局（NASA）の探査車「パーサビアランス」が、火星の赤い砂の上に落ちている物体を写真に捉えた――。2022年、そんなニュースが世界を駆け巡った。謎の物体は「ひもの束」だった。 探査車の左前部にある危険回避用カメラがこの年の7月12日、明るい色の物体を捉えた。写真を見た人からは、スパゲティのようだとの声も出た。 NASA関係者はこの物体について、パーサビアランスの着陸時に落ちたひもとの見方を示した。 ...",
-      "explore": false
-    },
-    {
-      "title": "The original 1986 Transformers animated movie free on YouTube today",
-      "ja_title": null,
-      "url": "https://boingboing.net/2026/11/29/the-original-1986-transformers-animated-movie-free-on-youtube-today.html",
-      "source": "boingboing.net",
-      "source_id": "boingboing-net",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-29T12:51:00Z",
-      "score": 0.7684,
-      "distance": 0.7657,
-      "interest": 0.7711,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "If you're wondering what to do this Sunday evening, why not watch the 1986 animated feature film The Transformers: The Movie , which is free today on YouTube . The first movie based on the toy-marketing cartoon (itself derived from Japanese progenitor Diaclone !) &#8212; Read the",
-      "explore": false
-    },
-    {
-      "title": "479: Little War on the Prairie",
-      "ja_title": null,
-      "url": "https://www.thisamericanlife.org/479/little-war-on-the-prairie",
-      "source": "thisamericanlife.org",
-      "source_id": "thisamericanlife-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-11-30T01:00:00Z",
-      "score": 0.7681,
-      "distance": 0.7693,
-      "interest": 0.7669,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Growing up in Mankato, Minnesota, John Biewen says nobody ever talked about the most important historical event ever to happen there: in 1862, it was the site of the largest mass execution in U.S. history. Thirty-eight Dakota Indians were hanged after a war with white settlers. J",
-      "explore": false
-    },
-    {
-      "title": "The Strange World Of… H.P. Lovecraft Film Adaptations",
-      "ja_title": null,
-      "url": "https://thequietus.com/interviews/strange-world-of/h-p-lovecraft-best-films/",
+      "url": "https://thequietus.com/opinion-and-essays/black-sky-thinking/afrobeats-2026/",
       "source": "The Quietus",
       "source_id": "thequietus",
       "tags": [
         "music",
         "criticism"
       ],
-      "published": "2026-11-27T08:30:58Z",
-      "score": 0.7659,
-      "distance": 0.7502,
-      "interest": 0.7816,
+      "published": "2026-12-01T09:51:38Z",
+      "score": 0.7762,
+      "distance": 0.7698,
+      "interest": 0.7825,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -959,22 +681,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Mat Colegate uses an unutterable, indescribable, cosmically horrific dialectic to suss out why so many great films have come out of such problematic source material How to solve a problem like Howard Phillips Lovecraft?&nbsp; As an author he is maybe second only to Tolkien in the",
+      "excerpt": "Mary Chiney talks us through a dramatic year for a genre which is doing better than ever domestically, while being declared dead and buried in the Western press Somewhere around May, the obituaries started. The Guardian ran a report asking whether African pop could find its way b",
       "explore": false
     },
     {
-      "title": "植田日銀総裁は追加利上げについて、「（１２月の）次回会合を含め適切に判断していく」と表明した",
+      "title": "Rustで逆モード自動微分を書く",
       "ja_title": null,
-      "url": "https://www.jiji.com/jc/article?k=2026113000310&g=flash&m=rss",
-      "source": "jiji.com",
-      "source_id": "jiji-com",
+      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/01/121649",
+      "source": "syu-m-5151.hatenablog.com",
+      "source_id": "syu-m-5151-hatenablog-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-30T01:13:00Z",
-      "score": 0.7654,
-      "distance": 0.7694,
-      "interest": 0.7614,
+      "published": "2026-12-01T03:16:49Z",
+      "score": 0.7756,
+      "distance": 0.7679,
+      "interest": 0.7834,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -983,26 +705,52 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "thin (−)",
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "",
+      "excerpt": "はじめに 3 + 3 の左の3を少し増やしたら、右の3も増えるでしょうか。左右が別々の変数なら右はそのままです。同じ変数を2回使った式なら、左右が一緒に変わります。 若い人に基礎を勧めている私も、重みを少し変えると予測がどれだけ変わるか、手で追ってみます。Rustで計算するのは、入力を二乗してその結果を自分自身に足す式です。 入力を少し変えたときの増え方 xを3から3.001にすると、二乗の値は9から9.006001になります。入力が0.001増えたのに対し、出力の増加は約6倍。入力が3のときの微分が6というのは、この変化率のことです。 複数の入力につい",
       "explore": false
     },
     {
-      "title": "These 5 “what ifs” could have changed cosmic history",
+      "title": "「a^2 - 1 は 24 の倍数」からアイゼンシュタイン級数へ",
       "ja_title": null,
-      "url": "https://bigthink.com/starts-with-a-bang/5-what-ifs-change-cosmic-history/",
-      "source": "bigthink.com",
-      "source_id": "bigthink-com",
+      "url": "https://tsujimotter.hatenablog.com/entry/from-modulo-24-to-eisenstein-series",
+      "source": "tsujimotter.hatenablog.com",
+      "source_id": "tsujimotter-hatenablog-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-26T07:00:00Z",
-      "score": 0.7647,
-      "distance": 0.7426,
-      "interest": 0.7868,
+      "published": "2026-11-30T22:22:27Z",
+      "score": 0.7756,
+      "distance": 0.7664,
+      "interest": 0.7849,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "本記事は日曜数学 Advent Calendar 2026の初日の記事です。 今年もアドベントカレンダーの季節がやってきました。日曜数学アドベントカレンダーも始まります。どうぞ最後までお楽しみください！ 私も楽しい話をしたいと思います！ 今日のテーマ 今日の最初のテーマは素朴な整数論のお話です。ですが、単なる初等整数論に留まらず、ものすごく深いところ につながっていきます。 まずは、3で割り切れない奇数 について、を計算してみてください。実際、最初の8個の について計算してみると、こうなります。 なんと、どれも で割り切れることが分かります。実際、この先",
+      "explore": false
+    },
+    {
+      "title": "Rio Sex Comedy",
+      "ja_title": null,
+      "url": "https://en.wikiquote.org/w/index.php?title=Rio_Sex_Comedy&diff=4063112&oldid=0",
+      "source": "en.wikiquote.org",
+      "source_id": "en-wikiquote-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-01T07:40:42Z",
+      "score": 0.7752,
+      "distance": 0.7692,
+      "interest": 0.7811,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -1014,21 +762,129 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "13.8 billion years ago, what we know today as our observable Universe began with the most important origin event in cosmic history: the hot Big Bang. Once the Universe became filled with matter, antimatter, and radiation in an almost-perfectly uniform fashion, it expanded and gra",
+      "excerpt": "Created page with &quot;{{italic title}} &#039;&#039;&#039;&#039;&#039; Rio Sex Comedy &#039;&#039;&#039;&#039;&#039; is a 2010 comedy film about expatriates in Rio de Janeiro pursuing personal pleasure, self-fulfillment, and social justice. Blending fiction and documentary-style",
       "explore": false
     },
     {
-      "title": "“There’s a lot of bugs”: Microsoft’s own engineers say WinUI, the framework behind Windows 11’s new Run box, has “many paper cuts”, as one missing feature took four years to arrive",
+      "title": "Olang: New OCaml 5.5 compiler with LLVM written with MLIR in safe Rust",
       "ja_title": null,
-      "url": "https://www.windowslatest.com/2026/11/27/theres-a-lot-of-bugs-microsofts-own-engineers-say-winui-the-framework-behind-windows-11s-new-run-box-has-many-paper-cuts-as-one-missing-feature-took-four-years-to-arrive/",
+      "url": "https://discuss.ocaml.org/t/olang-new-ocaml-5-5-compiler-with-llvm-written-with-mlir-in-safe-rust/18934#post_9",
+      "source": "discuss.ocaml.org",
+      "source_id": "discuss-ocaml-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T10:34:45Z",
+      "score": 0.7746,
+      "distance": 0.7629,
+      "interest": 0.7862,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "SamuelMarks: Standard, published algorithms: The typechecker, pattern-match compiler, module system, GC, and fiber semantics are built from the published literature (Leroy’s ZINC and manifest modules, Doligez–Leroy GC, Rémy/Vouillon object rows, Garrigue’s polymorphic variants/va",
+      "explore": false
+    },
+    {
+      "title": "Migrating to IncusOS from TrueNAS",
+      "ja_title": null,
+      "url": "https://discuss.linuxcontainers.org/t/migrating-to-incusos-from-truenas/27556#post_10",
+      "source": "discuss.linuxcontainers.org",
+      "source_id": "discuss-linuxcontainers-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T22:54:56Z",
+      "score": 0.7735,
+      "distance": 0.7666,
+      "interest": 0.7805,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Incus has multiple kinds of volume, and the ones you create manually (in the volumes section of the webUI or via the CLI) are “custom volumes”. That’s where the name comes from. I agree that I would love to be able to fully control ZFS on IncusOS, but unfortunately I don’t think ",
+      "explore": false
+    },
+    {
+      "title": "Microsoft explains why the file copy “time remaining” on Windows is so often wrong, and our Windows 11 test shows it’s still “just guessing”",
+      "ja_title": null,
+      "url": "https://www.windowslatest.com/2026/11/30/microsoft-explains-why-the-file-copy-time-remaining-on-windows-is-so-often-wrong-and-our-windows-11-test-shows-its-still-just-guessing/",
       "source": "windowslatest.com",
       "source_id": "windowslatest-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-27T00:43:31Z",
-      "score": 0.7643,
-      "distance": 0.7478,
+      "published": "2026-11-30T16:12:20Z",
+      "score": 0.7732,
+      "distance": 0.7646,
+      "interest": 0.7819,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "In 2004, Microsoft engineer Raymond Chen said the Windows copy dialog was “just guessing.” I wanted to see how his explanation holds up on Windows 11. Here’s why the estimate changes mid-copy, how Vista made it appear sooner, and when I would use Robocopy for a big file transfer.",
+      "explore": false
+    },
+    {
+      "title": "Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets",
+      "ja_title": null,
+      "url": "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/",
+      "source": "geekwire.com",
+      "source_id": "geekwire-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T08:04:34Z",
+      "score": 0.7731,
+      "distance": 0.7621,
+      "interest": 0.7841,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Amazon Web Services is launching its own AI-native documents, spreadsheets and slides inside AWS Quick, where people and AI agents work in the same file. Quick Docs comes out in preview in December, followed by Quick Sheets and Quick Slides in January. Read More",
+      "explore": false
+    },
+    {
+      "title": "[ANN] cabal-buck2 0.6.0.0: now with per-module compilation",
+      "ja_title": null,
+      "url": "https://discourse.haskell.org/t/ann-cabal-buck2-0-6-0-0-now-with-per-module-compilation/15219?page=2#post_27",
+      "source": "discourse.haskell.org",
+      "source_id": "discourse-haskell-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T11:08:09Z",
+      "score": 0.772,
+      "distance": 0.7631,
       "interest": 0.7808,
       "judged": false,
       "pinned": false,
@@ -1041,50 +897,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "At Ignite 2026, Microsoft made it clear that it&#8217;s invested in WinUI and won&#8217;t abandon or replace it with another framework. It also pointed to recent WinUI advancements on Windows 11, including the redesigned Run box, as a reason to trust WinUI, and it hopes that more",
+      "excerpt": "In that case, D would also have to be recompiled when A changes, even though D doesn’t use TH at all. haskell-buck2 won’t recompile D, or at least not at O0 . C recompiles since it uses A’s object, but then C’s interface doesn’t change so we don’t recompile D. At higher optimizat",
       "explore": false
     },
     {
-      "title": "Wolfgang Voigt’s Gas Turns 30",
+      "title": "Astrophotographers Fret After FCC Aproves Elon Musk’s Plan to Launch One Million Satellites",
       "ja_title": null,
-      "url": "https://thequietus.com/opinion-and-essays/anniversary/wolfgang-voigt-gas-albums/",
-      "source": "The Quietus",
-      "source_id": "thequietus",
-      "tags": [
-        "music",
-        "criticism"
-      ],
-      "published": "2026-11-29T09:19:30Z",
-      "score": 0.7642,
-      "distance": 0.7647,
-      "interest": 0.7637,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Long term fan David Stubbs sees Gas as a bridge between Krautrock and \"the great dancefloor movements of the late 20th/early 21st century\" For an immediate, extended introduction to the dense topography of Gas, I recommend track five on Königsforst, the third album in the Gas ser",
-      "explore": false
-    },
-    {
-      "title": "“Better than any human being”: Microsoft co-founder Bill Gates admits AI coding, starting with Claude Code, beats every human, and wants the US to decide if open-source AI should even be allowed",
-      "ja_title": null,
-      "url": "https://www.windowslatest.com/2026/11/28/better-than-any-human-being-microsoft-co-founder-bill-gates-admits-ai-coding-starting-with-claude-code-beats-every-human-and-wants-the-us-to-decide-if-open-source-ai-should-even-be-allowed/",
-      "source": "windowslatest.com",
-      "source_id": "windowslatest-com",
+      "url": "https://petapixel.com/2026/11/30/astrophotographers-fret-after-fcc-aproves-elon-musks-plan-to-launch-one-million-satellites/",
+      "source": "petapixel.com",
+      "source_id": "petapixel-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-28T14:45:04Z",
-      "score": 0.7637,
-      "distance": 0.7592,
-      "interest": 0.7682,
+      "published": "2026-11-30T17:24:09Z",
+      "score": 0.7716,
+      "distance": 0.7649,
+      "interest": 0.7783,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -1096,22 +924,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Gates wants the US government to decide if open weights should be allowed, but Microsoft signed a letter defending them, Amodei says he never backed a ban, and Altman admitted OpenAI was on the wrong side of history. Here's what Gates said, and why open-source AI shouldn't be ban",
+      "excerpt": "The U.S. Federal Communications Commission (FCC) has approved an application from SpaceX to deploy up to one million satellites in low-Earth orbit as part of a proposed network called Starmind. [ Read More ]",
       "explore": false
     },
     {
-      "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+      "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
       "ja_title": null,
-      "url": "https://pluralistic.net/2026/11/28/power-player/",
-      "source": "pluralistic.net",
-      "source_id": "pluralistic-net",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
+      "source": "digital-strategy.ec.europa.eu",
+      "source_id": "digital-strategy-ec-europa-eu",
       "tags": [
         "discovered"
       ],
-      "published": "2026-11-28T13:15:44Z",
-      "score": 0.7636,
-      "distance": 0.7587,
-      "interest": 0.7685,
+      "published": "2026-11-30T08:11:00Z",
+      "score": 0.7712,
+      "distance": 0.7622,
+      "interest": 0.7802,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -1123,7 +951,169 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Today's links Stop hitting yourself: Sadism dressed up as the worship of liberty. Hey look at this: Delights to delectate. Object permanence: \"Ghost Map\"; Political material banned from Parliament; Alan Moore on Guy Fawkes masks; Ransomware hijacks Muni; NYT on Trump's conflicts ",
+      "excerpt": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with e",
+      "explore": false
+    },
+    {
+      "title": "Gigabyte's RGB software made games stutter in sync with lighting effects, team allegedly axed",
+      "ja_title": null,
+      "url": "https://www.techspot.com/news/114749-gigabyte-rgb-software-made-games-stutter-sync-lighting.html",
+      "source": "techspot.com",
+      "source_id": "techspot-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T10:15:00Z",
+      "score": 0.7698,
+      "distance": 0.7628,
+      "interest": 0.7768,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Bilibili user 51972 believed the stuttering he was experiencing in games was related to the 9800X3D, an issue that some in China refer to as \"AMDip.\" It's easy to see why the processor came under suspicion. How many people would think to check what the lights in their PC were... ",
+      "explore": false
+    },
+    {
+      "title": "James Clerk Maxwell",
+      "ja_title": null,
+      "url": "https://en.wikiquote.org/w/index.php?title=James_Clerk_Maxwell&diff=4063109&oldid=4063104",
+      "source": "en.wikiquote.org",
+      "source_id": "en-wikiquote-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-01T07:03:33Z",
+      "score": 0.769,
+      "distance": 0.769,
+      "interest": 0.7689,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Quotes: &quot;To the Committee of the Cayley Portrait Fund&quot; (1874) composed for the committee raising subscriptions to commission Lowes Cato Dickinson&#039;s portrait of Arthur Cayley for Trinity College, Cambridge. ← Older revision Revision as of 07:03, 1 December 2026 Line",
+      "explore": false
+    },
+    {
+      "title": "Claude’s reversed psychology",
+      "ja_title": null,
+      "url": "https://unsung.aresluna.org/claudes-reversed-psychology",
+      "source": "unsung.aresluna.org",
+      "source_id": "unsung-aresluna-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-28T16:01:47Z",
+      "score": 0.7689,
+      "distance": 0.7502,
+      "interest": 0.7875,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "A pattern I spotted in Claude’s document viewer interface: It’s clunky in practice and it’s hard to imagine it scaling to more options, but it is an interesting reversal: instead of doing the standard “let’s disable the item by grayscaling it,” where you never see any explanation",
+      "explore": false
+    },
+    {
+      "title": "Illuminati Hotties at Sid The Cat Auditorium",
+      "ja_title": null,
+      "url": "https://www.coryd.dev/music/concerts/illuminati-hotties-sid-the-cat-auditorium-2026-11-28",
+      "source": "coryd.dev",
+      "source_id": "coryd-dev",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-29T05:33:08Z",
+      "score": 0.7687,
+      "distance": 0.7543,
+      "interest": 0.7831,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "I'm usually on time for shows. It's not necessarily because I like the openers or want to see new bands (though doing so is nice). More than anything, it's because I have anxiety about getting to things late and don't trust LA traffic. But it's also the holidays—there's more to d",
+      "explore": false
+    },
+    {
+      "title": "Liberalism and Literacy",
+      "ja_title": null,
+      "url": "https://deadsimpletech.com/blog/liberalism-and-literacy",
+      "source": "deadsimpletech.com",
+      "source_id": "deadsimpletech-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-29T00:00:00Z",
+      "score": 0.7681,
+      "distance": 0.7526,
+      "interest": 0.7835,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Whether we be Catholic or Protestant, whatever our beliefs about economic policy or criminal justice, liberalism demands that we step back from our beliefs, consider that they may be wrong and that people who differ may have strong reasons for believing what they believe, and fro",
+      "explore": false
+    },
+    {
+      "title": "No bundler, no builds, no bloat: Stripping web development down to the essentials",
+      "ja_title": null,
+      "url": "https://www.infoworld.com/article/4249141/no-bundler-no-builds-no-bloat-stripping-web-development-down-to-the-essentials.html",
+      "source": "infoworld.com",
+      "source_id": "infoworld-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-11-30T09:00:00Z",
+      "score": 0.7677,
+      "distance": 0.7624,
+      "interest": 0.7731,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "If you want to feel the crushing weight of modern web development, type npx create-next-app@latest (or the corresponding command from your meta-framework of choice) and watch as the terminal downloads hundreds of megabytes to your hard drive. Thousands of dependencies. A sprawlin",
       "explore": false
     }
   ]
