@@ -1,30 +1,28 @@
 {
-  "generated": "2026-12-15T16:07:22Z",
+  "generated": "2026-12-16T09:56:41Z",
   "count": 40,
   "meta": {
-    "sources_total": 848,
+    "sources_total": 852,
     "counts": {
       "seed": 64,
-      "active": 781,
-      "trial": 3
+      "active": 784,
+      "trial": 4
     },
     "feeds_resolved_this_run": 0,
     "discovered_this_run": [
+      "tailwindcss-com",
+      "blog-jacq-cc",
+      "lineageos-org",
+      "ratfactor-com"
+    ],
+    "graduated_this_run": [
       "blog-dera-page",
       "rapid7-com",
       "sciencealert-com"
     ],
-    "graduated_this_run": [
-      "politico-eu",
-      "snarfed-org",
-      "bonfirenetworks-org",
-      "censys-com",
-      "macdailynews-com",
-      "sindresorhus-com"
-    ],
     "retired_this_run": [],
-    "candidates_tracked": 12170,
-    "items_seen_this_run": 16468,
+    "candidates_tracked": 12255,
+    "items_seen_this_run": 16264,
     "items_judged": 0,
     "judge_enabled": false,
     "pinned": [],
@@ -32,73 +30,42 @@
   },
   "items": [
     {
-      "title": "NemesIIS (CVE-2026-142748): Technical Analysis",
+      "title": "Scientists Just Pushed The Largest Object Yet to The Edge of The Quantum World",
       "ja_title": null,
-      "url": "https://censys.com/blog/nemesiis-cve-2026-142748-technical-analysis/",
-      "source": "censys.com",
-      "source_id": "censys-com",
+      "url": "https://www.sciencealert.com/physicists-have-squeezed-the-largest-object-yet-to-the-edge-of-the-quantum-realm",
+      "source": "sciencealert.com",
+      "source_id": "sciencealert-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-10T19:01:58Z",
-      "score": 0.7576,
-      "distance": 0.7352,
-      "interest": 0.7801,
+      "published": "2026-12-15T06:00:02Z",
+      "score": 0.6525,
+      "distance": 0.7617,
+      "interest": 0.5434,
       "judged": false,
       "pinned": false,
       "kind": null,
       "reasons": [
         "off-centre domain (+)"
       ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
+      "reasons_interest": [],
       "ja": null,
-      "excerpt": "Censys dashboard on NemesIIS exposure: nemesiis.censys.com Executive Summary Introduction On December 8, 2026, Microsoft patched CVE-2026-142748, a critical (CVSS 9.8) pre-authentication code injection vulnerability in classic ASP.NET on .NET Framework. Searchlight Cyber, which f",
+      "excerpt": "Physics has two sets of rules: Classical physics determines the behavior of large objects, from...",
       "explore": true
     },
     {
-      "title": "The Ultimate Guide to Network Security and Preemptive Blocking with Censys",
+      "title": "Fixing Dynamic Resolution Switching in docker-steam-headless",
       "ja_title": null,
-      "url": "https://censys.com/blog/the-ultimate-guide-to-network-security-and-preemptive-blocking-with-censys/",
-      "source": "censys.com",
-      "source_id": "censys-com",
+      "url": "https://blog.dera.page/posts/steam-headless-adaptive-resolution/",
+      "source": "blog.dera.page",
+      "source_id": "blog-dera-page",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-09T16:47:45Z",
-      "score": 0.6907,
-      "distance": 0.7273,
-      "interest": 0.6542,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "hype (−)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "The attacker&#8217;s clock just got faster Agentic AI attacks have arrived. It’s not exactly what was prophesied (no persistent Internet-wide botnet). And yet the danger is real: attackers now hand their playbooks to agents. Autonomous offensive frameworks such as ARTEX, CyberStr",
-      "explore": true
-    },
-    {
-      "title": "The Micro-Benchmark Fallacy",
-      "ja_title": null,
-      "url": "https://sindresorhus.com/blog/micro-benchmark-fallacy",
-      "source": "sindresorhus.com",
-      "source_id": "sindresorhus-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2024-08-13T12:00:00Z",
-      "score": 0.6466,
+      "published": "2026-05-10T13:00:00Z",
+      "score": 0.6503,
       "distance": 0.62,
-      "interest": 0.6733,
+      "interest": 0.6806,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -109,104 +76,70 @@
         "idea / essay (+)"
       ],
       "ja": null,
-      "excerpt": "Why micro-benchmarks mislead: they time a small piece of code outside a real app. Profile your app in real use instead.",
+      "excerpt": "How I made Sunshine and Moonlight automatically adapt a headless Docker X11 display to different client resolutions.",
       "explore": true
     },
     {
-      "title": "This Website Is Now Made in Swift",
+      "title": "Groundbreaking Muscle Discovery Could Lead to an Insulin-Free Approach to Diabetes Treatment",
       "ja_title": null,
-      "url": "https://sindresorhus.com/blog/swift-website",
-      "source": "sindresorhus.com",
-      "source_id": "sindresorhus-com",
+      "url": "https://www.sciencealert.com/groundbreaking-muscle-discovery-could-lead-to-an-insulin-free-approach-to-diabetes-treatment",
+      "source": "sciencealert.com",
+      "source_id": "sciencealert-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-10-11T12:00:00Z",
-      "score": 0.6312,
-      "distance": 0.62,
-      "interest": 0.6425,
+      "published": "2026-12-15T11:00:00Z",
+      "score": 0.6468,
+      "distance": 0.7632,
+      "interest": 0.5304,
       "judged": false,
       "pinned": false,
       "kind": null,
       "reasons": [
         "off-centre domain (+)"
       ],
-      "reasons_interest": [
-        "idea / essay (+)"
-      ],
+      "reasons_interest": [],
       "ja": null,
-      "excerpt": "SwiftUI-like components, styles as modifiers, and a compiler that catches broken links before visitors do. How this site is made, and why I love working on it.",
+      "excerpt": "Skeletal muscle does something clever that has always been a bit of a mystery to...",
       "explore": true
     },
     {
-      "title": "Car-Free Check: Can You Get There Without a Car, at the Hour You Need To?",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
       "ja_title": null,
-      "url": "https://dev.to/aws-builders/car-free-check-can-you-get-there-without-a-car-at-the-hour-you-need-to-2n4f",
-      "source": "dev.to",
-      "source_id": "dev-to",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source": "blog.dera.page",
+      "source_id": "blog-dera-page",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T15:52:36Z",
-      "score": 0.8155,
-      "distance": 0.7699,
-      "interest": 0.861,
+      "published": "2026-12-10T00:00:00Z",
+      "score": 0.6142,
+      "distance": 0.7242,
+      "interest": 0.5042,
       "judged": false,
       "pinned": false,
       "kind": null,
       "reasons": [
         "off-centre domain (+)"
       ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
+      "reasons_interest": [],
       "ja": null,
-      "excerpt": "This article provides a step by step guide to Car-Free Check, a web app for people in Mercer County, New Jersey who don't drive. It answers one question at the hour it matters: can you get there by bus or train, how long does it take, and how does that compare with a car. It was ",
-      "explore": false
+      "excerpt": "Since 19.2, every GitLab issue hides instructions for AI agents, ordering them to follow repository files and to use GitLab&rsquo;s own CLI. There is no opt-out.",
+      "explore": true
     },
     {
-      "title": "Your company automated file transfers, so why are you still bothering someone on vacation?",
+      "title": "「自分の欲しいモノを自由に買える人生」は本当に幸せなのか？ 真の幸福について考えてみた - NO NEW THINGS",
       "ja_title": null,
-      "url": "https://thenewstack.io/ai-file-transfer-troubleshooting/",
-      "source": "thenewstack.io",
-      "source_id": "thenewstack-io",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-15T12:30:00Z",
-      "score": 0.8108,
-      "distance": 0.7689,
-      "interest": 0.8527,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "&#8220;Sorry to bother you on vacation.&#8221; Few words in the English language are as effective at ruining an otherwise perfectly The post Your company automated file transfers, so why are you still bothering someone on vacation? appeared first on The New Stack .",
-      "explore": false
-    },
-    {
-      "title": "クマがガラスに突進してくる意外な理由とは？傷がついただけで「修繕費71万円超」、保険もおりず - ニュースな本",
-      "ja_title": null,
-      "url": "https://diamond.jp/articles/-/402092",
+      "url": "https://diamond.jp/articles/-/405423",
       "source": "diamond.jp",
       "source_id": "diamond-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T11:00:00Z",
-      "score": 0.8039,
-      "distance": 0.7685,
-      "interest": 0.8393,
+      "published": "2026-12-15T22:50:00Z",
+      "score": 0.8241,
+      "distance": 0.7667,
+      "interest": 0.8815,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -219,22 +152,78 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "「クマがガラスを傷つけただけなのに、修繕費は71万5000円」――。秋田県の消防本部を襲ったのは、クマによる思わぬ高額出費だった。しかも、野生のクマによる被害は保険で補償されないケースもあるという。なぜクマは建物のガラスを傷つけるのか。背景には、ガラスに映った自分の姿に反応するという、意外な習性が関係している可能性もある。さらに、クマの襲撃リスクを放置すれば、企業が責任を問われる事態にもなりかねない。※本稿は、毎日新聞記者の工藤 哲『ルポ クマ襲撃 被害最多県 秋田の現場から』（平凡社）の一部を抜粋・編集したものです。",
+      "excerpt": "「しっかり貯金してきたのに、なぜか心にゆとりが生まれない」「自分の好きなことにお金と時間を使っているはずなのに、どこか満たされない」。そんな虚しさを抱える人がいる一方で、お金にも人生にも豊かな余裕を漂わせている人がいる。その決定的な違いとは？ 全米で話題の書『NO NEW THINGSー本当の幸福と充足感が手に入る革命的な習慣』が、その意外な秘密を明かしてくれる。",
       "explore": false
     },
     {
-      "title": "What is data backup and recovery? A complete guide for modern businesses",
+      "title": "『みどりのマキバオー』新作アニメ制作決定　原作者 つの丸も「ていうか新作って何？」と困惑",
       "ja_title": null,
-      "url": "https://www.cio.com/article/4260649/what-is-data-backup-and-recovery-a-complete-guide-for-modern-businesses.html",
-      "source": "cio.com",
-      "source_id": "cio-com",
+      "url": "https://kai-you.net/article/97464",
+      "source": "kai-you.net",
+      "source_id": "kai-you-net",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-14T21:55:13Z",
-      "score": 0.801,
-      "distance": 0.7646,
-      "interest": 0.8374,
+      "published": "2026-12-16T08:41:00Z",
+      "score": 0.8124,
+      "distance": 0.7696,
+      "interest": 0.8553,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "競馬漫画『みどりのマキバオー』のTVアニメ放送30周年を記念した新作アニメの制作が決定した。2027年春に公開を予定している。あわせて、TVアニメのキャラクターデザインを手がけた小原秀一さんによる30周年記念ビジュアルが公開。さらには原作者のつの丸さん、ミドリマキバオー役の声優・犬山イヌコさんからもコメントも到着した。新作の詳細については現時点では明かされておらず、原作者のつの丸さんも「…ていうか新作って何？ リメイクじゃ無いの？続編てこと？」と作品の方向性を示唆するコメントを寄せている。ギャグ...",
+      "explore": false
+    },
+    {
+      "title": "なぜオニツカタイガーは世界中で愛されるのか？ トップが明かす「本質を守って進化する」ブランド哲学とは？ - ONITSUKA TIGER　静かなる情熱",
+      "ja_title": null,
+      "url": "https://diamond.jp/articles/-/404620",
+      "source": "diamond.jp",
+      "source_id": "diamond-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-15T22:35:00Z",
+      "score": 0.8042,
+      "distance": 0.7666,
+      "interest": 0.8418,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "「オニツカタイガー」は、1949年に生まれたスポーツシューズのブランドである。しかし1977年の合併によって「アシックス」が誕生すると、そのブランドは封印された。2002年に復活したものの、しばらくは低迷が続いた。ところが2011年に庄田良二がブランド責任者に就任すると、オニツカタイガーは再び輝き始めた。15年で売上は約20倍に成長する見込みだ。直営店には連日長蛇の列ができている。その秘密を『ONITSUKA TIGER 静かなる情熱』（ダイヤモンド社）で明かした庄田良二氏に独占インタビューした。",
+      "explore": false
+    },
+    {
+      "title": "CHHATTISGARH ASSEMBLY BREACH: MEET THE ORGANISERS AND THE WIDER NETWORKS AROUND THEM.<br />\n<br />\nA closer look at the people associated with Sarva Adivasi Samaj, their political connections, UAPA cases, international advocacy networks and links to Left wing organisations.<br />\n<br />\nA thread 🧵 <span class=\"entity-video\"><video controls=\"controls\" poster=\"https://pbs.twimg.com/amplify_video_thumb/2133053273204793344/img/8hhnALmlWRyvgORs.jpg\" preload=\"none\"><source src=\"https://video.twimg.com/amplify_video/2133053273204793344/vid/avc1/480x270/7yUbWwXH4I7BBIca.mp4?tag=29\" type=\"video/mp4\" /><br />\n<source src=\"https://video.twimg.com/amplify_video/2133053273204793344/vid/avc1/640x360/8eFMqu-vISOXojRN.mp4?tag=29\" type=\"video/mp4\" /><br />\n<source src=\"https://video.twimg.com/amplify_video/2133053273204793344/vid/avc1/1280x720/enVG8DxI61ghzEuZ.mp4?tag=29\" type=\"video/mp4\" /><img alt=\"Video Poster\" src=\"https://pbs.twimg.com/amplify_video_thumb/2133053273204793344/img/8hhnALmlWRyvgORs.jpg\" /></video></span>",
+      "ja_title": null,
+      "url": "https://threadreaderapp.com/thread/2133059498780831913.html",
+      "source": "threadreaderapp.com",
+      "source_id": "threadreaderapp-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T04:39:49Z",
+      "score": 0.7994,
+      "distance": 0.7684,
+      "interest": 0.8304,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -247,78 +236,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "A green backup dashboard can still hide a recovery problem. Modern data backup and recovery spans SaaS applications, cloud services, databases, virtual machines, containers, endpoints, and on-premises systems. Those environments often rely on different tools, policies, and admini",
+      "excerpt": "CHHATTISGARH ASSEMBLY BREACH: MEET THE ORGANISERS AND THE WIDER NETWORKS AROUND THEM. A closer look at the people associated with Sarva Adivasi Samaj, their political connections, UAPA cases, international advocacy networks and links to Left wing organisations. A thread 🧵 1/9: SU",
       "explore": false
     },
     {
-      "title": "You say you have AI skills. How do you prove it?",
+      "title": "EVに追加の税負担導入へ 年3000～9400円を加算 | 国内 | ABEMA TIMES",
       "ja_title": null,
-      "url": "https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html",
-      "source": "computerworld.com",
-      "source_id": "computerworld-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-15T13:08:33Z",
-      "score": 0.7963,
-      "distance": 0.7691,
-      "interest": 0.8235,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "When Shishir Tewari showed Procore Technologies’ senior leaders an AI-assisted system for building data pipelines, he brought more than examples of how quickly it could generate code. He showed the tests used to check its work, the points where it stopped for a human to take over",
-      "explore": false
-    },
-    {
-      "title": "Does Developer Security Training Still Matter in the Age of AI?",
-      "ja_title": null,
-      "url": "https://www.ox.security/blog/does-developer-security-training-still-matter-in-the-age-of-ai/",
-      "source": "ox.security",
-      "source_id": "ox-security",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-15T13:00:00Z",
-      "score": 0.7961,
-      "distance": 0.7691,
-      "interest": 0.8231,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "TL;DR:&#160; The &#8220;AI Will Replace Developers&#8221; Myth Does developer security training really matter since everyone is using AI these days? Do you really need yearly security training since your team is getting replaced by AI? Everyone hears about the developer being rep",
-      "explore": false
-    },
-    {
-      "title": "「年中ダウンタイム」のあいのり出身“奇跡の55歳”女性 スタジオでの告白に衝撃「昨日抜糸した」 | バラエティ | ABEMA TIMES",
-      "ja_title": null,
-      "url": "https://times.abema.tv/articles/-/10297638?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
+      "url": "https://times.abema.tv/articles/-/10298033?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
       "source": "times.abema.tv",
       "source_id": "times-abema-tv",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T13:55:00Z",
-      "score": 0.7943,
-      "distance": 0.7693,
-      "interest": 0.8193,
+      "published": "2026-12-16T09:31:00Z",
+      "score": 0.7945,
+      "distance": 0.7699,
+      "interest": 0.8191,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -330,77 +263,21 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "自身の美容事情について「年中ダウンタイム」と語る55歳の女性が、スタジオ登場で驚きの事実を明かす場面があった。 12月15日、アンチエイジングバラエティ『エイジレスボーイズ』（ABEMA）の特別番組『エイジレ…",
+      "excerpt": "EV＝電気自動車について、政府・与党は車両の重量に応じて年3000円から9400円の税を加算する方向で調整しています。 政府・与党は、再来年5月以降に車検を受けるEVに対し、自動車重量税を加算する方針です。 年…",
       "explore": false
     },
     {
-      "title": "低価格で高性能な「DeepSeek-V4.1-Flash-1214」は欧米のAI企業を脅かすか",
+      "title": "死んだウミガメが大量に漂着、甲羅が割れた血まみれの死骸も　原因は不明　フィリピン",
       "ja_title": null,
-      "url": "https://weekly.ascii.jp/elem/000/004/461/4461229/",
-      "source": "weekly.ascii.jp",
-      "source_id": "weekly-ascii-jp",
+      "url": "https://www.cnn.co.jp/world/35256447.html?ref=rss",
+      "source": "cnn.co.jp",
+      "source_id": "cnn-co-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T09:00:00Z",
-      "score": 0.7914,
-      "distance": 0.7679,
-      "interest": 0.8149,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "DeepSeekが低価格ながら欧米勢に迫るPC操作能力を持つ新モデルを公開した。AIエージェントの普及に伴って重要性を増すデータの取り扱いや、中国製AIが日本で信頼を獲得するための課題について考える。",
-      "explore": false
-    },
-    {
-      "title": "ルフィ事件リーダー格に死刑判決…なぜ日本で「死刑判決」も「死刑執行」も激減しているのか - Lifestyle Analysis",
-      "ja_title": null,
-      "url": "https://diamond.jp/articles/-/405885",
-      "source": "diamond.jp",
-      "source_id": "diamond-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-15T02:00:00Z",
-      "score": 0.7882,
-      "distance": 0.7658,
-      "interest": 0.8105,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "「ルフィ」などと名乗る指示役による広域強盗事件で、東京地裁は12月14日、犯罪グループのリーダー格とされる渡辺優樹被告に死刑判決を言い渡した。殺意が認められない強盗致死罪での死刑判決は、裁判員裁判では初めてだ。近年、日本では死刑判決が確定する人数が減少傾向にある。今回の判決は、今後の組織犯罪に対する司法判断にどのような影響を及ぼすのだろうか。",
-      "explore": false
-    },
-    {
-      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
-      "ja_title": null,
-      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "source": "Zenn",
-      "source_id": "zenn",
-      "tags": [
-        "ja",
-        "tech",
-        "tools"
-      ],
-      "published": "2026-12-14T00:30:05Z",
-      "score": 0.7873,
-      "distance": 0.7582,
+      "published": "2026-12-16T05:00:00Z",
+      "score": 0.7924,
+      "distance": 0.7685,
       "interest": 0.8164,
       "judged": false,
       "pinned": false,
@@ -413,50 +290,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456789012) というAWSアカウントに対し AWSReadOnlyAccess と AWSAdministratorAccess の許可セットを割り当てられているとします。 ~/.aws/config は以下のように記載することでしょう。 そして、読み取り専用で調査を行い",
+      "excerpt": "フィリピン中部で11月下旬以降、死んだウミガメが次々に海岸に打ち上げられている。ウミガメがどこから来たのか、なぜ死んだのかを探る手がかりは見つかっていない。 当局は15日までに、少なくとも130匹のウミガメの死骸を回収した。中には絶滅の危機に瀕しているタイマイや、成長すると体長が1メートル以上にもなるアオウミガメもいた。 Office of the Municipal Environment and Natural Resource...",
       "explore": false
     },
     {
-      "title": "Your AI pilot works. Is your infrastructure ready for production?",
+      "title": "「対応しやすくなった」防災気象情報でアンケート実施 | 国内 | ABEMA TIMES",
       "ja_title": null,
-      "url": "https://www.cio.com/article/4260515/your-ai-pilot-works-is-your-infrastructure-ready-for-production.html",
-      "source": "cio.com",
-      "source_id": "cio-com",
+      "url": "https://times.abema.tv/articles/-/10298032?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
+      "source": "times.abema.tv",
+      "source_id": "times-abema-tv",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-14T17:20:57Z",
-      "score": 0.786,
-      "distance": 0.7632,
-      "interest": 0.8088,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Despite growing investment and tangible signs of ROI, enterprises are struggling to turn early AI experimentation into scalable, production-ready use cases. Many are hampered by limited expertise, infrastructure challenges, and architectural complexities. Enterprises increasingly",
-      "explore": false
-    },
-    {
-      "title": "Steamマルチ「おでこのカード当て」ゲーム『Stuck On Me』ブームの兆し。当てるカードは自作可能な最大8人推理合戦、配信者に“発掘”されて大バズり",
-      "ja_title": null,
-      "url": "https://automaton-media.com/articles/newsjp/20261214-484938/",
-      "source": "automaton-media.com",
-      "source_id": "automaton-media-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-14T10:55:08Z",
-      "score": 0.7859,
-      "distance": 0.7613,
-      "interest": 0.8105,
+      "published": "2026-12-16T09:28:00Z",
+      "score": 0.7914,
+      "distance": 0.7699,
+      "interest": 0.8129,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -468,49 +317,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "Flintfeatherは12月10日、『Stuck On Me』を配信開始した。最大同時接続プレイヤー数が1万7000人に到達するなど、さっそく大きな盛り上がりを見せている。",
+      "excerpt": "気象庁は5月から運用を始めた防災気象情報について、自治体などを対象としたアンケートの結果を公表し、予測精度の向上や自治体との連携強化に取り組む必要性を示しました。 気象庁は大雨などで災害が発生する可…",
       "explore": false
     },
     {
-      "title": "The Lift Runs Every Morning on a Certificate Somebody Forgot to Read",
+      "title": "Is this model ready for your coding agent? Qwen 3.8 27B is free on Voight during launch",
       "ja_title": null,
-      "url": "https://dev.to/aibizautomation/the-lift-runs-every-morning-on-a-certificate-somebody-forgot-to-read-1fn9",
+      "url": "https://dev.to/seenfinity/is-this-model-ready-for-your-coding-agent-qwen-38-27b-is-free-on-voight-during-launch-2mbl",
       "source": "dev.to",
       "source_id": "dev-to",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T15:41:49Z",
-      "score": 0.7846,
-      "distance": 0.7699,
-      "interest": 0.7993,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Every building has a lift that works, and a piece of paper in the machine room that says when somebody last looked inside it. The paper has an inspection date, a period and an expiry, and the three of them can disagree. When they do, the lift still works, which is the problem: no",
-      "explore": false
-    },
-    {
-      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-      "ja_title": null,
-      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
-      "source": "eff.org",
-      "source_id": "eff-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-14T22:01:02Z",
-      "score": 0.7844,
-      "distance": 0.7646,
-      "interest": 0.8043,
+      "published": "2026-12-16T09:25:15Z",
+      "score": 0.7905,
+      "distance": 0.7698,
+      "interest": 0.8112,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -523,22 +345,24 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling \"becasue.\" When a cop searches Flock ALP",
+      "excerpt": "You wire a new model into your coding agent. It answers questions well. Then, an hour into a session, it writes files with broken arguments, ignores what the tests returned, or calls the same tool again and again. The model was never able to drive an agent; plain chat just hid it",
       "explore": false
     },
     {
-      "title": "【分析】米共和党にバンス氏排除の動き　28年大統領選に向け急展開",
+      "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
       "ja_title": null,
-      "url": "https://www.cnn.co.jp/usa/35256279.html?ref=rss",
-      "source": "cnn.co.jp",
-      "source_id": "cnn-co-jp",
+      "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
+      "source": "Zenn",
+      "source_id": "zenn",
       "tags": [
-        "discovered"
+        "ja",
+        "tech",
+        "tools"
       ],
-      "published": "2026-12-13T08:56:00Z",
-      "score": 0.7834,
-      "distance": 0.7536,
-      "interest": 0.8132,
+      "published": "2026-12-15T15:00:08Z",
+      "score": 0.7883,
+      "distance": 0.7644,
+      "interest": 0.8123,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -550,22 +374,24 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "2028年米大統領選に向けた最初の大きな代理戦争が既に始まっている。共和党内の一部勢力が、バンス副大統領に反旗を翻しているのだ。 右派の有力者たちは、ますます露骨な言い回しでバンス氏を真の保守主義者ではないと非難。「社会主義者」とまで呼んで攻撃している。彼らは明らかにバンス氏について、自分たちの理想とするトランプ氏以降の保守主義のスタイルとは相容れない人物と見ており、今後のイメージの悪化を受けて、...",
+      "excerpt": "こんにちは、株式会社松尾研究所の大西です。 本記事は、松尾研究所 Advent Calendar 2026の記事です。 先日、社内のSlackでこんなことを投稿しました。 図1：この記事のきっかけになった、Slackへの投稿。 仕事は速く進むようになったのに、楽になった感じがしない。常にアクセルを踏んでいるような感覚。 受け取る情報や判断する回数が増えたことが、疲れにつながっているのではないかと考えていました。 関連する調査を見ると、こうした違和感は、私だけのものでもなさそうでした。BCGの「AI at Work 2026」では、日常的なAI利用者の3分",
       "explore": false
     },
     {
-      "title": "iPadOS 27.3：カメラでSiriモードが利用可能に",
+      "title": "東京の高齢者介護市場における選別と逆転",
       "ja_title": null,
-      "url": "https://www.macotakara.jp/iPadOS/entry-52608.html",
-      "source": "macotakara.jp",
-      "source_id": "macotakara-jp",
+      "url": "https://finalvent.cocolog-nifty.com/fareastblog/2026/12/post-5256b0.html",
+      "source": "極東ブログ",
+      "source_id": "finalvent",
       "tags": [
-        "discovered"
+        "ja",
+        "essays",
+        "commentary"
       ],
-      "published": "2026-12-15T06:23:39Z",
-      "score": 0.7832,
-      "distance": 0.7671,
-      "interest": 0.7992,
+      "published": "2026-12-14T15:00:00Z",
+      "score": 0.7858,
+      "distance": 0.7572,
+      "interest": 0.8144,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -577,22 +403,49 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "iPadOS 27.3：カメラでSiriモード iPadOS 27.3から、Apple Intelligenceが動作するiPadのカメラでSiriモードが利用可能になりました。 見ているものについてSiriに質問できます。瀬似した画像を探したり、栄養成分情報を調べたり、カレンダーに予定を追加したりするなど、さまざまなことができます。",
+      "excerpt": "東京の高齢者向け居住・介護施設をめぐる議論は、しばしば道徳的な憤りや感情的な対立へと回収される。「長年真面目に保険料を納めた者が報われず、なぜ生活保護受給者が優先されるのか」という素朴な不公平感や、重度者の受け入れを渋る施設側への倫理的非...",
       "explore": false
     },
     {
-      "title": "難読漢字　考察奇譚『すきかって難読』(豆ペースト/監修：阿辻哲次)が、コミックDAYSで12月15日より連載配信スタート！",
+      "title": "基本プレイ無料探偵アクションRPG『白銀の城』の「車椅子暴走お姉さん」がなぜか熱い人気。儚さゼロ、馬力全開魔女",
       "ja_title": null,
-      "url": "https://prtimes.jp/main/html/rd/p/000009256.000001719.html",
+      "url": "https://automaton-media.com/articles/newsjp/20261215-485049/",
+      "source": "automaton-media.com",
+      "source_id": "automaton-media-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-15T07:22:54Z",
+      "score": 0.7853,
+      "distance": 0.7621,
+      "interest": 0.8086,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "『白銀の城』の登場キャラクター「モルガーヌ」が思わぬかたちで話題となっている。",
+      "explore": false
+    },
+    {
+      "title": "山原康太郎選手の負傷について",
+      "ja_title": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000000302.000096552.html",
       "source": "prtimes.jp",
       "source_id": "prtimes-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T15:40:01Z",
-      "score": 0.7824,
-      "distance": 0.7699,
-      "interest": 0.7949,
+      "published": "2026-12-16T06:40:36Z",
+      "score": 0.7848,
+      "distance": 0.769,
+      "interest": 0.8005,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -604,22 +457,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "[株式会社講談社] [画像: https://prcdn.freetls.fastly.net/release_image/1719/9256/1719-9256-ee99f8189266002b1ed6db2a11d9d52c-1125x633.jpg?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bounds&amp;am...",
+      "excerpt": "[ザスパ群馬] このたび、弊クラブに所属しております山原康太郎選手の負傷について、下記の通り診断されましたのでお知らせいたします。 山原 康太郎 Koutaro YAMAHARA [画像: https://prcdn.freetls.fastly.net/release_ima...",
       "explore": false
     },
     {
-      "title": "The science of body trust: how interoception shapes mental health and well-being",
+      "title": "KDDIが自慢の通信品質について説明　WiMAXで使っていた2.6GHz帯の5G活用と日々のチューニングがポイント",
       "ja_title": null,
-      "url": "https://bigthink.com/perception-box/the-science-of-body-trust-how-interoception-shapes-mental-health-and-well-being/",
-      "source": "bigthink.com",
-      "source_id": "bigthink-com",
+      "url": "https://weekly.ascii.jp/elem/000/004/461/4461596/",
+      "source": "weekly.ascii.jp",
+      "source_id": "weekly-ascii-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T14:00:00Z",
-      "score": 0.7806,
-      "distance": 0.7694,
-      "interest": 0.7918,
+      "published": "2026-12-16T06:20:00Z",
+      "score": 0.7835,
+      "distance": 0.7689,
+      "interest": 0.7981,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -628,54 +481,25 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "long-form (+)"
+        "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "Take a moment to sit still and turn your attention inward. Do you feel at home in your body — or restless? Do you feel your body is a safe place — or do you want to escape it? Do you feel connected to your body’s sensations — or unsure of what they mean? Your answers to these que",
+      "excerpt": "KDDIはここ数年、高く評価されている同社のネットワークについて、どんな考えでどういう取り組みをしてきたかについて詳しく説明。ポイントとはWiMAXから転用された2.6GHz帯の活用や徹底したチューニングにあるという。",
       "explore": false
     },
     {
-      "title": "TagJacking: Why the Client-Side Supply Chain Is Poorly Defended",
+      "title": "“How hard could it be to draw 26 letters?”",
       "ja_title": null,
-      "url": "https://www.infohawk.com/news/2026-12-15-tagjacking",
-      "source": "Hacker News (new, pre-viral)",
-      "source_id": "hackernews",
+      "url": "https://unsung.aresluna.org/how-hard-could-it-be-to-draw-26-letters",
+      "source": "unsung.aresluna.org",
+      "source_id": "unsung-aresluna-org",
       "tags": [
-        "tech",
-        "frontier"
+        "discovered"
       ],
-      "published": "2026-12-15T15:42:27Z",
-      "score": 0.7801,
-      "distance": 0.8699,
-      "interest": 0.6903,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)",
-        "pre-viral (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)"
-      ],
-      "ja": null,
-      "excerpt": "",
-      "explore": false
-    },
-    {
-      "title": "An AI “Earned” a College Degree. Now What?",
-      "ja_title": null,
-      "url": "https://kottke.org/26/12/an-ai-earned-a-college-degree-now-what",
-      "source": "kottke.org",
-      "source_id": "kottke",
-      "tags": [
-        "curation",
-        "culture"
-      ],
-      "published": "2026-12-14T22:41:00Z",
-      "score": 0.7795,
-      "distance": 0.7648,
-      "interest": 0.7943,
+      "published": "2026-12-15T23:19:18Z",
+      "score": 0.7834,
+      "distance": 0.7668,
+      "interest": 0.8001,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -688,22 +512,49 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Riley Walz enrolled in an online college course but set up an AI agent to do all of the work. And it was able to graduate . My jaw hit the floor like 5 times reading this. Amiee Flynn-Curran, an anthropology professor, passed my essay, but her feedback noted that I should avoid t",
+      "excerpt": "In 2024, I gave a talk about pixel fonts at Config , where one of the main theses was that pixel fonts are a really great starting point, because they’re so easy to experiment with, learn from, and iterate on. Watching this video by Linternet User ( previously on Unsung) gave me ",
       "explore": false
     },
     {
-      "title": "China: Crimes against humanity continue in Xinjiang as Muslim groups suffer under ‘insidious system of control’ – new report",
+      "title": "小泉進次郎・防衛相に強まる逆風――自衛隊員死亡事件の対応、「2万円焼肉会食」など“信用されない理由”",
       "ja_title": null,
-      "url": "https://www.amnesty.org/en/latest/news/2026/12/china-crimes-against-humanity-continue-in-xinjiang-as-muslim-groups-suffer-under-insidious-system-of-control-new-report/",
-      "source": "amnesty.org",
-      "source_id": "amnesty-org",
+      "url": "https://bunshun.jp/articles/-/94607",
+      "source": "bunshun.jp",
+      "source_id": "bunshun-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T00:01:00Z",
-      "score": 0.7781,
-      "distance": 0.7652,
-      "interest": 0.7909,
+      "published": "2026-12-16T04:00:00Z",
+      "score": 0.7817,
+      "distance": 0.7682,
+      "interest": 0.7952,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "小泉進次郎防衛相への逆風が強まっている。「私的な訓練」に参加した自衛隊員が死亡した事件について、把握してからおよそ2カ月半にわたって言及しなかったことが批判の対象となっているのだ。「週刊文春」では、過…",
+      "explore": false
+    },
+    {
+      "title": "GTA 6 and what AI doesn’t design",
+      "ja_title": null,
+      "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+      "source": "uxdesign.cc",
+      "source_id": "uxdesign-cc",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-15T23:04:40Z",
+      "score": 0.7801,
+      "distance": 0.7668,
+      "interest": 0.7933,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -715,22 +566,76 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Uyghurs, Kazakhs and other predominantly Muslim ethnic groups in Xinjiang continue to face widespread and systematic human rights violations which amount to ongoing crimes against humanity, Amnesty International said in a new report. “They have achieved what they wanted”: Persecu",
+      "excerpt": "Using AI is not why the design is good ❝ The only way we’re gonna get through this is by sticking together. Being a team.❞ Lucia Caminos, Grand Theft Auto VI Leonida, GTA 6 © Rockstar Games I’m forty-six, and I’ve been losing my evenings to Leonida. First things first: I love GTA",
       "explore": false
     },
     {
-      "title": "[Well-Typed Blog] Not Slop: Haskell in the Age of AI",
+      "title": "Google、生成ではなく「判定」に特化したAI　契約書100件の署名漏れを1秒足らずで検出",
       "ja_title": null,
-      "url": "https://discourse.haskell.org/t/well-typed-blog-not-slop-haskell-in-the-age-of-ai/15237?page=3#post_61",
+      "url": "https://japan.cnet.com/article/35256454/",
+      "source": "japan.cnet.com",
+      "source_id": "japan-cnet-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T05:53:00Z",
+      "score": 0.7792,
+      "distance": 0.7688,
+      "interest": 0.7897,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "米Googleは12月15日、1つの文書や動画について、あらかじめ用意した数百の質問にミリ秒単位でまとめて答えるAIモデル「Gemini Decision 2」を公開した。同社のデモでは、PDF形式の契約書100件を1秒足らずで調べ、署名がない3件を見つけた。",
+      "explore": false
+    },
+    {
+      "title": "OM System in 2026: We Need More Than This",
+      "ja_title": null,
+      "url": "https://petapixel.com/2026/12/15/om-system-in-2026-we-need-more-than-this/",
+      "source": "petapixel.com",
+      "source_id": "petapixel-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-15T22:30:44Z",
+      "score": 0.7789,
+      "distance": 0.7666,
+      "interest": 0.7911,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "OM System had a very quiet year. In fairness, the one new camera the company released is worth celebrating, but is one new camera enough? I think not. [ Read More ]",
+      "explore": false
+    },
+    {
+      "title": "Semantics of Rank-N types",
+      "ja_title": null,
+      "url": "https://discourse.haskell.org/t/semantics-of-rank-n-types/15288#post_13",
       "source": "discourse.haskell.org",
       "source_id": "discourse-haskell-org",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T03:42:46Z",
-      "score": 0.7778,
-      "distance": 0.7663,
-      "interest": 0.7894,
+      "published": "2026-12-15T14:15:20Z",
+      "score": 0.7784,
+      "distance": 0.7641,
+      "interest": 0.7928,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -742,21 +647,75 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "@mchav yes, in the workplace, we’ve had these types of discussions and managed to settle on a compromise where we expressed our engineering expectations and defined boundaries (e.g. if/when is meat-proxying acceptable). But what gets often overlooked here is that especially in th",
+      "excerpt": "Lysxia: this is where I’m guessing, but the hope is that this is well-defined for all type constructors F definable in Haskell Luckily, just as domains, the category of sets and relations is CPO-enriched: Every hom-set, in which the FR relation transformers live, is directed comp",
       "explore": false
     },
     {
-      "title": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark",
+      "title": "Talk:XTools",
       "ja_title": null,
-      "url": "https://thenewstack.io/deepseek-flash-parallel-calls/",
-      "source": "thenewstack.io",
-      "source_id": "thenewstack-io",
+      "url": "https://www.mediawiki.org/w/index.php?title=Talk:XTools&diff=8788886&oldid=8788885",
+      "source": "mediawiki.org",
+      "source_id": "mediawiki-org",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-14T17:51:19Z",
-      "score": 0.7777,
-      "distance": 0.7634,
+      "published": "2026-12-16T08:39:34Z",
+      "score": 0.7781,
+      "distance": 0.7696,
+      "interest": 0.7867,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Reverted edits by Vitoralexforfunato ( talk ) to last version by Clump ← Older revision Revision as of 08:39, 16 December 2026 Line 306: Line 306: :It is not one of the [[WikiWho#Currently supported wikis|currently supported wikis]]. Sorry! I'm not sure why I didn't add Catalan a",
+      "explore": false
+    },
+    {
+      "title": "自身のリゾートでG20開催のトランプ氏、「汚職」めぐる質問にいら立ち　各国首脳から宿泊料徴収",
+      "ja_title": null,
+      "url": "https://www.cnn.co.jp/usa/35256435.html?ref=rss",
+      "source": "cnn.co.jp",
+      "source_id": "cnn-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T01:06:00Z",
+      "score": 0.7774,
+      "distance": 0.7674,
+      "interest": 0.7874,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "15日に閉幕した主要20カ国・地域首脳会議（G20サミット）は、トランプ米大統領が所有するリゾート施設で開催された。トランプ氏は各国の首脳から宿泊費を徴収しており、批判派からは政府の権力を利用して私腹を肥やしたとの指摘が出ているが、CNNの記者がこれについて質問しようとしたところ、トランプ氏はいら立ちをあらわにした。 CNNの記者が先月の中間選挙では有権者の9割が汚職を重視していたと指摘したところ、トランプ...",
+      "explore": false
+    },
+    {
+      "title": "AI is not a writing tool. It’s a workforce",
+      "ja_title": null,
+      "url": "https://www.cio.com/article/4260525/ai-is-not-a-writing-tool-its-a-workforce.html",
+      "source": "cio.com",
+      "source_id": "cio-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-15T10:01:53Z",
+      "score": 0.7774,
+      "distance": 0.7629,
       "interest": 0.792,
       "judged": false,
       "pinned": false,
@@ -769,49 +728,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Developers running coding agents through DeepSeek&#8217;s API are getting a substantial performance upgrade today without having to change a line The post DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark appeared first on The New Stack ",
+      "excerpt": "Most leaders still describe AI as a writing assistant. It drafts emails. It summarizes meetings. It polishes reports. That was the first chapter. It is not the current one. I call this the drafting ceiling. It is the belief that AI stops at the page. Leadership believes they adop",
       "explore": false
     },
     {
-      "title": "Cellular messages have patterns that standard measures can miss",
+      "title": "『武装錬金』雑多な感想",
       "ja_title": null,
-      "url": "https://phys.org/news/2026-12-cellular-messages-patterns-standard.html",
-      "source": "phys.org",
-      "source_id": "phys-org",
+      "url": "https://hokke-ookami.hatenablog.com/entry/20261215/1797345937",
+      "source": "hokke-ookami.hatenablog.com",
+      "source_id": "hokke-ookami-hatenablog-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T10:00:05Z",
-      "score": 0.7775,
-      "distance": 0.7682,
-      "interest": 0.7868,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Cells receive and respond to messages from other cells in the form of chemical signals to help control their activities. They process this information despite the noisy and unpredictable nature of the molecular networks involved in conveying the signals. Just as a phone call cann",
-      "explore": false
-    },
-    {
-      "title": "「RPGツクール」開発元による、ブラウザから無料で遊べるゲーム投稿サービス「ゲームメグリン」公開。ツクール以外も投稿できる、自作ゲームの新天地",
-      "ja_title": null,
-      "url": "https://automaton-media.com/articles/newsjp/20261215-485072/",
-      "source": "automaton-media.com",
-      "source_id": "automaton-media-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-15T05:38:41Z",
-      "score": 0.7775,
-      "distance": 0.7669,
-      "interest": 0.7881,
+      "published": "2026-12-15T14:45:37Z",
+      "score": 0.7772,
+      "distance": 0.7643,
+      "interest": 0.7902,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -823,50 +755,24 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "Gotcha Gotcha Gamesは12月15日、「ゲームメグリン」を公開した。",
+      "excerpt": "和月伸宏による全10巻の漫画を原作とする2006年のTVアニメ。中世から現代にわたる錬金術師とホムンクルスの戦いに巻きこまれた少年の軌跡を描く。 武装錬金 DVD-BOX福山潤Amazon 原作は既読で、TVアニメは5話まで視聴して放置していた。OPは悪くないが突出しているとまでは感じず、なぜ主題歌がニコニコ動画で流行ったのか当時からよくわからない。原作完結後に2クールでまとめたTVアニメなので、最終回まで特に変化はないが、違和感もない。 作画はジーベック作品としても、当時のジャンプ原作TVアニメとしても、破格に良い。もともとシンプルに整理された原作の絵",
       "explore": false
     },
     {
-      "title": "Maldives: Death penalty bill threatens to reverse 72 years without executions",
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
       "ja_title": null,
-      "url": "https://www.amnesty.org/en/latest/news/2026/12/maldives-death-penalty-bill-threatens-to-reverse-72-years-without-executions/",
-      "source": "amnesty.org",
-      "source_id": "amnesty-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-14T13:21:26Z",
-      "score": 0.7768,
-      "distance": 0.762,
-      "interest": 0.7915,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "The Maldivian government must withdraw a bill that risks ending 72 years without executions and would further entrench violations of international human rights law and standards, Amnesty International said today. The Death Penalty Enforcement Bill, which was reviewed by Parliamen",
-      "explore": false
-    },
-    {
-      "title": "【お知らせ】雑誌『装苑』の定期刊行終了と、「装苑ONLINE」への完全移行について | 装苑ONLINE",
-      "ja_title": null,
-      "url": "https://soen.tokyo/fashion/news/info261215/",
-      "source": "はてブ · 学び新着",
-      "source_id": "hatena-know",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "source": "Zenn",
+      "source_id": "zenn",
       "tags": [
         "ja",
-        "ideas"
+        "tech",
+        "tools"
       ],
-      "published": "2026-12-15T06:51:49Z",
-      "score": 0.7759,
-      "distance": 0.7672,
-      "interest": 0.7846,
+      "published": "2026-12-15T14:22:59Z",
+      "score": 0.7763,
+      "distance": 0.7642,
+      "interest": 0.7884,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -878,22 +784,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "いつも『装苑』ならびに「装苑ONLINE」をご愛読いただき、ありがとうございます。 このたび雑誌『装苑』は、2027年9月号（7月28日発売）をもって定期刊行を終了し、今後は全面リニューアルを予定しているデジタルメディア「装苑ONLINE」へと完全移行することとなりました。 1936年に日本初のファッション誌として創刊し...",
+      "excerpt": "メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構造化出力、ツール呼び出し）は知っていて、Web アプリを作った経験がある人です。LLM の呼び出し方そのものより、「LLM を組み込んだアプリを、実際に使える形にするには何が要るか」に重点を置いています。",
       "explore": false
     },
     {
-      "title": "自作欲求をくすぐってくる、PCケースの中に入れる8.8型の液晶ディスプレーが欲しい",
+      "title": "「ライカ・オスカー・バルナックアワード」授賞式レポート　本社工場での見学も　張り革の切り出しやヘリコイドの研磨など",
       "ja_title": null,
-      "url": "https://weekly.ascii.jp/elem/000/004/459/4459927/",
-      "source": "weekly.ascii.jp",
-      "source_id": "weekly-ascii-jp",
+      "url": "https://dc.watch.impress.co.jp/docs/news/2164595.html",
+      "source": "dc.watch.impress.co.jp",
+      "source_id": "dc-watch-impress-co-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T07:30:00Z",
-      "score": 0.7755,
-      "distance": 0.7674,
-      "interest": 0.7837,
+      "published": "2026-12-15T22:00:00Z",
+      "score": 0.7762,
+      "distance": 0.7664,
+      "interest": 0.7861,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -905,22 +811,23 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "この記事では、展示する自作PCパーツの中から、PCケースの内部を自由にドレスアップできる「8.8″ Universal Screen（US88v1）」をご紹介します。",
+      "excerpt": "ライカカメラ社は、2026年の「ライカ・オスカー・バルナックアワード」の授賞式を10月8日にドイツ・ウェッツラーの本社で開催した。ここでは各賞の概要と受賞作品の話題に加え、滞在中に参加したライカ本社内の工場見学ツアーについてもレポートする。",
       "explore": false
     },
     {
-      "title": "Tesla says Autopilot/FSD was engaged in crash that killed a 12-year-old",
+      "title": "Zim&Zou Illuminate a Snowy Christmas Village Made Entirely of Paper",
       "ja_title": null,
-      "url": "https://electrek.co/2026/12/15/tesla-autopilot-fsd-crash-killed-12-year-old-de-leon-springs/",
-      "source": "electrek.co",
-      "source_id": "electrek-co",
+      "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/",
+      "source": "Colossal",
+      "source_id": "colossal",
       "tags": [
-        "discovered"
+        "art",
+        "craft"
       ],
-      "published": "2026-12-15T15:10:36Z",
-      "score": 0.7752,
-      "distance": 0.7697,
-      "interest": 0.7807,
+      "published": "2026-12-15T19:00:00Z",
+      "score": 0.7757,
+      "distance": 0.7656,
+      "interest": 0.7859,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -932,22 +839,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "A Tesla Model Y crossed into the path of an oncoming pickup on a Florida highway on Halloween, killing a 12-year-old boy riding inside. Tesla’s own report to federal regulators says Autopilot or “Full Self-Driving” was engaged. Local coverage described a car that veered and a dri",
+      "excerpt": "Designed for a stop-motion animation for social media, the neighborhood's handmade character is a refreshing nod to real craftsmanship. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per m",
       "explore": false
     },
     {
-      "title": "中国人男性の暴行死事件、17歳の被告に終身刑の求刑も　米NY",
+      "title": "I Made a Big Mistake Starting a Ska Band with Defeated Incumbent Republican Senators",
       "ja_title": null,
-      "url": "https://www.cnn.co.jp/usa/35256357.html?ref=rss",
-      "source": "cnn.co.jp",
-      "source_id": "cnn-co-jp",
+      "url": "https://www.mcsweeneys.net/articles/i-made-a-big-mistake-starting-a-ska-band-with-defeated-incumbent-republican-senators",
+      "source": "mcsweeneys.net",
+      "source_id": "mcsweeneys-net",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-15T00:40:00Z",
-      "score": 0.7751,
-      "distance": 0.7654,
-      "interest": 0.7848,
+      "published": "2026-12-15T13:00:00Z",
+      "score": 0.775,
+      "distance": 0.7638,
+      "interest": 0.7862,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -956,25 +863,214 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "日本語 (+)"
+        "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "米ニューヨーク市の地下鉄駅で中国人移民の調理師リャン・ジエツァイさんを暴行して死亡させたとして殺人などの罪に問われたナイザヤ・ガディスト被告（17）について、裁判所は14日、引き続き成人として審理を続けることを決定し、家庭裁判所への移送を求めた弁護側の請求を退けた。 ガディスト被告は弁護人を通じて罪状認否を行い、殺人罪に対して無罪を主張した。 ブルックリン区のエリック・ゴンザレス検察官は今回の裁判...",
+      "excerpt": "Day 1 ME: Thanks for inviting me. But wouldn’t it make more sense for you guys to become lobbyists? Or just retire? Susan, you’re seventy-four. SUSAN COLLINS : We have lost everything. All we have is ska. SKA . DAN SULLIVAN : Seriously, do you know how long I’ve been waiting to s",
       "explore": false
     },
     {
-      "title": "This Maker Turns Vintage Cameras Into One-of-a-Kind Lamps",
+      "title": "New iPhone zero-day lets malicious apps access private data from other apps",
       "ja_title": null,
-      "url": "https://petapixel.com/2026/12/14/this-maker-turns-vintage-cameras-into-one-of-a-kind-lamps/",
+      "url": "https://cybersecuritynews.com/new-iphone-zero-day/",
+      "source": "lexontech.org",
+      "source_id": "lexontech-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-15T21:25:48Z",
+      "score": 0.775,
+      "distance": 0.7663,
+      "interest": 0.7836,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "&#x1f4ce; Linking to cybersecuritynews.com A newly disclosed iPhone zero-day called Hotd0g affects iOS 15.0 through iOS 27.3 RC, allowing malicious apps to read and modify files normally protected from other apps, according to security researcher Simon Münch (lostfnm). As of Dece",
+      "explore": false
+    },
+    {
+      "title": "Speed Demon II (online, 29 Jan - 1 Feb 2027): make Haskell 98 fast on Hugs, against 35 other languages",
+      "ja_title": null,
+      "url": "https://discourse.haskell.org/t/speed-demon-ii-online-29-jan-1-feb-2027-make-haskell-98-fast-on-hugs-against-35-other-languages/15311#post_5",
+      "source": "discourse.haskell.org",
+      "source_id": "discourse-haskell-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T09:32:54Z",
+      "score": 0.7747,
+      "distance": 0.7699,
+      "interest": 0.7795,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "No apology needed, it was a fair question. On Haskell 98: you are right that hardly anyone wrote strict H98, even back then. We pin plain runhugs in its default Haskell 98 mode, with no -98 flag, so every Haskell team writes against the same fixed, written-down language. Turning ",
+      "explore": false
+    },
+    {
+      "title": "[ANN] Quartz – A \"full-stack\" web framework written in OCaml 💀",
+      "ja_title": null,
+      "url": "https://discuss.ocaml.org/t/ann-quartz-a-full-stack-web-framework-written-in-ocaml/18998#post_1",
+      "source": "discuss.ocaml.org",
+      "source_id": "discuss-ocaml-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-14T18:04:59Z",
+      "score": 0.7747,
+      "distance": 0.7581,
+      "interest": 0.7912,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Hello Fellow Nerds, I’d like to share a project I’ve been working on called Quartz. The idea behind it is fairly simple: I wanted to fuck around and build a full-stack web application that would look like when most of the stuff is in OCaml, rather than having to maintain separate",
+      "explore": false
+    },
+    {
+      "title": "I Asked AI Which Indexes I Could Drop. It Said No.",
+      "ja_title": null,
+      "url": "https://dev.to/der_dba/i-asked-ai-which-indexes-i-could-drop-it-said-no-3gm2",
+      "source": "dev.to",
+      "source_id": "dev-to",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T09:00:00Z",
+      "score": 0.774,
+      "distance": 0.7697,
+      "interest": 0.7782,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "I asked an AI which indexes in my Oracle database had never been used. It found twelve. Then I asked if I could just drop them all, and it said no. After going through its reasons one by one, I have to admit it was right, and a couple of those reasons are exactly what I'd expect ",
+      "explore": false
+    },
+    {
+      "title": "Why open AI matters",
+      "ja_title": null,
+      "url": "https://thenewstack.io/why-open-ai-matters/",
+      "source": "thenewstack.io",
+      "source_id": "thenewstack-io",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-15T17:57:20Z",
+      "score": 0.7735,
+      "distance": 0.7652,
+      "interest": 0.7818,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Read the technology press, and you&#8217;d be forgiven for thinking that there were but a few AI companies in the The post Why open AI matters appeared first on The New Stack .",
+      "explore": false
+    },
+    {
+      "title": "[ANN] Quartz – A \"full-stack\" web framework written in OCaml 💀",
+      "ja_title": null,
+      "url": "https://discuss.ocaml.org/t/ann-quartz-a-full-stack-web-framework-written-in-ocaml/18998#post_2",
+      "source": "discuss.ocaml.org",
+      "source_id": "discuss-ocaml-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-14T21:54:30Z",
+      "score": 0.7735,
+      "distance": 0.7593,
+      "interest": 0.7878,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "cyrogenic_deadfrost: and deployment targets such as static sites and MirageOS.(which is the main cavet btw) It’s a shame you missed our brilliant tutorial on how to set up a web chat (via WebSocket) as a unikernel (though it’s true that we added protection against AI bots quite s",
+      "explore": false
+    },
+    {
+      "title": "Current Research Threads in Agent Foundations at Resolution",
+      "ja_title": null,
+      "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+      "source": "alignmentforum.org",
+      "source_id": "alignmentforum-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T01:19:29Z",
+      "score": 0.7735,
+      "distance": 0.7674,
+      "interest": 0.7797,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics. The electrical revolution had Maxwell’s equations. The computing revolution had information theory and the theory of computation. The AI revolutio",
+      "explore": false
+    },
+    {
+      "title": "New Patent Offers Hope for Sigma’s Repeatedly Delayed Full-Frame Foveon Sensor",
+      "ja_title": null,
+      "url": "https://petapixel.com/2026/12/15/new-patent-offers-hope-for-sigmas-repeatedly-delayed-full-frame-foveon-sensor/",
       "source": "petapixel.com",
       "source_id": "petapixel-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-14T16:00:33Z",
-      "score": 0.775,
-      "distance": 0.7628,
-      "interest": 0.7871,
+      "published": "2026-12-15T15:37:43Z",
+      "score": 0.7734,
+      "distance": 0.7646,
+      "interest": 0.7823,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -986,22 +1082,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Old cameras that can no longer take photographs are finding a new purpose as handmade table lamps through Afterlight, a creative project that transforms non-functional vintage cameras into one-of-a-kind lighting pieces. [ Read More ]",
+      "excerpt": "Sigma has new patents in Japan outlining how it may overcome some of Foveon's biggest limitations, including dynamic range. [ Read More ]",
       "explore": false
     },
     {
-      "title": "Quoting Sarah Drasner",
+      "title": "The EU’s cloud gatekeeper paradox",
       "ja_title": null,
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "source": "simonwillison.net",
-      "source_id": "simonwillison-net",
+      "url": "https://www.infoworld.com/article/4260756/the-eus-cloud-gatekeeper-paradox.html",
+      "source": "infoworld.com",
+      "source_id": "infoworld-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-14T23:01:10Z",
-      "score": 0.7741,
-      "distance": 0.7649,
-      "interest": 0.7832,
+      "published": "2026-12-15T09:00:00Z",
+      "score": 0.7723,
+      "distance": 0.7626,
+      "interest": 0.782,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -1013,115 +1109,7 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugi",
-      "explore": false
-    },
-    {
-      "title": "Celebrating Season of Giving at 1Password",
-      "ja_title": null,
-      "url": "https://1password.com/blog/celebrating-season-of-giving-at-1password",
-      "source": "1password.com",
-      "source_id": "1password-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-15T00:00:00Z",
-      "score": 0.7739,
-      "distance": 0.7652,
-      "interest": 0.7827,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Every year, Season of Giving brings us together at 1Password to connect and celebrate during the holiday season. It’s a moment to reflect on how we can continue to make a meaningful difference for our customers, our people, and our communities. This year, we put that spirit into ",
-      "explore": false
-    },
-    {
-      "title": "Ghandruk is one village I always like to stop in. It sits at 2,012m, about 2.5 hours drive from Pokhara. Many people only pass through. I will tell you why you should stay one night. <span class=\"entity-image\"><a href=\"https://pbs.twimg.com/media/HZlj5v5awAE8jfT.jpg\" target=\"_blank\"><img alt=\"Image\" src=\"https://threadreaderapp.com/images/1px.png\" /></a></span>",
-      "ja_title": null,
-      "url": "https://threadreaderapp.com/thread/2132846734665761047.html",
-      "source": "threadreaderapp.com",
-      "source_id": "threadreaderapp-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-15T14:34:22Z",
-      "score": 0.7736,
-      "distance": 0.7695,
-      "interest": 0.7778,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Ghandruk is one village I always like to stop in. It sits at 2,012m, about 2.5 hours drive from Pokhara. Many people only pass through. I will tell you why you should stay one night. Morning is the best time here. Chiya in hand, you sit outside the teahouse and the first light to",
-      "explore": false
-    },
-    {
-      "title": "“What people will notice, however, is the absence of a designer’s hand.”",
-      "ja_title": null,
-      "url": "https://unsung.aresluna.org/what-people-will-notice-however-is-the-absence-of-a-designers-hand",
-      "source": "unsung.aresluna.org",
-      "source_id": "unsung-aresluna-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-14T18:45:30Z",
-      "score": 0.7735,
-      "distance": 0.7636,
-      "interest": 0.7835,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Jim Nielsen, on his blog : In [an earlier] post, I used the example of a radio control, its label, and the dead zone of interactivity between them […]. It was a real interface I built and shipped, yet I doubt anyone used those controls and thought, “Wow, there wasn’t a dead zone ",
-      "explore": false
-    },
-    {
-      "title": "Peek-a-boo, pt. 1",
-      "ja_title": null,
-      "url": "https://unsung.aresluna.org/peek-a-boo-pt-1",
-      "source": "unsung.aresluna.org",
-      "source_id": "unsung-aresluna-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-13T18:11:00Z",
-      "score": 0.7726,
-      "distance": 0.7563,
-      "interest": 0.7889,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "I made a mistake in an earlier version of Unsung. I wanted an effect when, upon pressing any link, you’d see the text go down a bit, by a pixel: I thought it was clever – it gave a nice tactile feedback, and also offset the underline by the opposite amount, so it felt like the te",
+      "excerpt": "Every few years, the tech world runs headfirst into a regulatory collision that sounds either like a monumental victory or an absolute disaster, depending on whose press release you read first. The European Commission recently made headlines by tagging Amazon Web Services and Mic",
       "explore": false
     }
   ]
