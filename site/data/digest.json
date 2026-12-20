@@ -1,34 +1,32 @@
 {
-  "generated": "2026-12-19T01:10:15Z",
+  "generated": "2026-12-20T00:30:51Z",
   "count": 40,
   "meta": {
-    "sources_total": 872,
+    "sources_total": 878,
     "counts": {
       "seed": 64,
-      "active": 802,
-      "trial": 6
+      "active": 807,
+      "trial": 7
     },
     "feeds_resolved_this_run": 0,
     "discovered_this_run": [
-      "agus-red",
+      "blog-magnolia-ca-eu",
+      "blog-apnic-net",
+      "defensescoop-com",
+      "mei-puppycat-house",
+      "shueisha-online",
+      "canarymedia-com"
+    ],
+    "graduated_this_run": [
+      "unpromptedcon-org",
       "deploymentsafety-openai-com",
       "blog-nginx-org",
       "traefik-io",
       "wingolog-org"
     ],
-    "graduated_this_run": [
-      "thelec-kr",
-      "indiewire-com",
-      "kim-em-github-io",
-      "libera-chat",
-      "amazon-science",
-      "kubernetes-io",
-      "litestream-io",
-      "community-letsencrypt-org"
-    ],
     "retired_this_run": [],
-    "candidates_tracked": 12480,
-    "items_seen_this_run": 16967,
+    "candidates_tracked": 12546,
+    "items_seen_this_run": 16962,
     "items_judged": 0,
     "judge_enabled": false,
     "pinned": [],
@@ -36,18 +34,18 @@
   },
   "items": [
     {
-      "title": "Can we change an AI model&#8217;s architecture without retraining it from scratch?",
+      "title": "GPT-5.5 Instant System Card",
       "ja_title": null,
-      "url": "https://www.amazon.science/blog/can-we-change-an-ai-models-architecture-without-retraining-it-from-scratch",
-      "source": "amazon.science",
-      "source_id": "amazon-science",
+      "url": "https://deploymentsafety.openai.com/gpt-5-5-instant/",
+      "source": "deploymentsafety.openai.com",
+      "source_id": "deploymentsafety-openai-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-10-12T17:36:18Z",
-      "score": 0.6837,
+      "published": "2026-05-05T00:00:00Z",
+      "score": 0.6941,
       "distance": 0.62,
-      "interest": 0.7474,
+      "interest": 0.7681,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -56,25 +54,25 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "poses a question (+)"
+        "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "&#8220;Priming&#8221; reuses pretrained Transformer weights to build models with more efficient architectures at less than 1% of the original training cost and with throughputs up to twice as high.",
+      "excerpt": "GPT-5.5 Instant is our latest Instant model, and explained in our blog . The comprehensive safety mitigation approach for this model is similar to previous models in this series, but this is the first Instant model that we are treating as High capability in our Cybersecurity and ",
       "explore": true
     },
     {
-      "title": "Why don&#8217;t machine learning research agents overfit?",
+      "title": "free trade and the left, bis: from cobden to lenin",
       "ja_title": null,
-      "url": "https://www.amazon.science/blog/why-dont-machine-learning-research-agents-overfit",
-      "source": "amazon.science",
-      "source_id": "amazon-science",
+      "url": "https://wingolog.org/archives/2026/02/18/free-trade-and-the-left-bis-from-cobden-to-lenin",
+      "source": "wingolog.org",
+      "source_id": "wingolog-org",
       "tags": [
         "discovered"
       ],
-      "published": "2026-09-10T15:03:39Z",
-      "score": 0.6781,
+      "published": "2026-02-18T22:25:02Z",
+      "score": 0.6934,
       "distance": 0.62,
-      "interest": 0.7361,
+      "interest": 0.7668,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -83,101 +81,25 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "poses a question (+)"
-      ],
-      "ja": null,
-      "excerpt": "New research indicates that AI agents learn compressible models of data, which don&#8217;t have enough space to enable memorization.",
-      "explore": true
-    },
-    {
-      "title": "이글루, 자율형 보안운영 플랫폼 '에어 웍스' 내년 1분기 출시",
-      "ja_title": null,
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67078",
-      "source": "thelec.kr",
-      "source_id": "thelec-kr",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T08:54:02Z",
-      "score": 0.6582,
-      "distance": 0.7652,
-      "interest": 0.5511,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [],
-      "ja": null,
-      "excerpt": "이글루코퍼레이션은 한국인터넷진흥원(KISA)의 \\'2026년 인공지능(AI) 보안 유망기업 육성 지원사업\\'을 통해 자율형 보안운영센터(SOC) 구현을 위한 에이전틱 AI 플랫폼 시제품 개발을 완료했다고 18일 밝혔다.이글루코퍼레이션이 개발한 플랫폼 명칭은 \\'에어 웍스(AiR works)\\'다. 조직별 업무 환경에 맞춰 AI 에이전트를 생성·관리하고, 여러 에이전트가 협업해 보안 업무를 단계적으로 수행하도록 설계됐다.에어 웍스는 기존 보안 시스템과 연계해 위협을 해석하고 위험도를 판단해 대응 방",
-      "explore": true
-    },
-    {
-      "title": "삼성중공업, 공정위 CP 등급 평가 AA 획득",
-      "ja_title": null,
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67090",
-      "source": "thelec.kr",
-      "source_id": "thelec-kr",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T11:45:44Z",
-      "score": 0.656,
-      "distance": 0.766,
-      "interest": 0.5459,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [],
-      "ja": null,
-      "excerpt": "삼성중공업은 공정거래위원회와 공정거래조정원이 실시한 2026 공정거래 자율준수 프로그램(CP) 평가에서 우수 등급인 AA 등급을 받았다고 17일 밝혔다. CP 평가는 공정거래위원회가 기업의 내부 준법시스템을 평가하는 제도다. 공정거래위원회는 경영진의 자율준수 의지, 교육·감시 체계, 운영 실효성 등을 평가해 등급을 부여한다. AAA·AA·A 3등급으로 운영한다. 유효 기간은 2년이다.삼성중공업은 협력사와 거래가 많은 조선업의 특성을 반영해 공정거래 사전 감시를 강화했다. 공정거래 사전 감시는 기업",
-      "explore": true
-    },
-    {
-      "title": "Cabal build: where does all the time go?",
-      "ja_title": null,
-      "url": "https://discourse.haskell.org/t/cabal-build-where-does-all-the-time-go/15352#post_1",
-      "source": "discourse.haskell.org",
-      "source_id": "discourse-haskell-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T23:52:24Z",
-      "score": 0.8122,
-      "distance": 0.7696,
-      "interest": 0.8548,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "You know the problem. Before you gave up on programming yourself you used to write a program. You typed cabal build. Your computer did something. You waited, and waited … and waited. And eventually it was done. But where does all that time go? This is a rant, blog, discussion and",
-      "explore": false
+      "excerpt": "A week ago we discussed free trade , and specifically took a look at the classical mechanism by which free trade is supposed to improve overall outcomes, as measured by GDP. As I described it, the value proposition of free trade is ambiguous at best: there is an intangible sense ",
+      "explore": true
     },
     {
-      "title": "木工の歴史はどこまでさかのぼる？ 47万年前の「組んだ丸太」が残ったわけ",
+      "title": "wastrelly wabbits",
       "ja_title": null,
-      "url": "https://nazology.kusuguru.co.jp/archives/217643",
-      "source": "nazology.kusuguru.co.jp",
-      "source_id": "nazology-kusuguru-co-jp",
+      "url": "https://wingolog.org/archives/2026/03/31/wastrelly-wabbits",
+      "source": "wingolog.org",
+      "source_id": "wingolog-org",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T12:30:00Z",
-      "score": 0.8097,
-      "distance": 0.7662,
-      "interest": 0.8532,
+      "published": "2026-03-31T20:34:23Z",
+      "score": 0.6915,
+      "distance": 0.62,
+      "interest": 0.7629,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -186,110 +108,25 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "石器時代と聞くと、石の道具ばかりが思いうかびます。 でも、当時の人が使った材料は、石だけではありませんでした。 木です。 木の道具は、石の刃で削って作られ、使われたあとは土に返って、ほとんど消えてしまいました。 ところがアフリカのザンビアでは、47万年以上前の、切りこみでかみ合わせた2本の丸太が見つかっています。 木の道具は、なぜ残りにくいのでしょうか？ そして、この丸太は、どうして気の遠くなるほどの時間を耐えたのでしょう？",
-      "explore": false
-    },
-    {
-      "title": "なぜ、ルフィ率いる「麦わらの一味」では、メンバーそれぞれの探究が深まり続けたのか？ 少年マンガを経営論で読み解く - 少年マンガで読み解く番狂わせの経営学",
-      "ja_title": null,
-      "url": "https://diamond.jp/articles/-/404109",
-      "source": "diamond.jp",
-      "source_id": "diamond-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T23:05:00Z",
-      "score": 0.8083,
-      "distance": 0.7694,
-      "interest": 0.8472,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "週刊少年ジャンプで1997年から連載が続く『ONE PIECE ワンピース』は、コミックスの累計発行部数が全世界で6億部を超え、「最も多く発行された単一作者によるコミックシリーズ」としてギネス世界記録にも認定されています。『少年マンガで読み解く番狂わせの経営学』（ダイヤモンド社）の著者・ミナベトモミ氏は、この作品から、答えのない問いを考え抜く力、つまり「探究する力」こそが、ゲームチェンジを起こすリーダーの土台になると分析します。",
-      "explore": false
-    },
-    {
-      "title": "「世間でいう幸せ」を手放したら、人生は楽になる？ 幸福学者の答え - 幸せの人類史",
-      "ja_title": null,
-      "url": "https://diamond.jp/articles/-/406085",
-      "source": "diamond.jp",
-      "source_id": "diamond-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T22:00:00Z",
-      "score": 0.8057,
-      "distance": 0.7691,
-      "interest": 0.8423,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "「もう、世間でいう幸せを追いかけるのはやめたい」。人と比べ続ける毎日に疲れ、そう思ったことがある方もいるのではないでしょうか。幸福学の研究者・前野隆司氏は、幸せを手放すことには、確かに一種の解放があると言います。では、手放せば人生は楽になるのでしょうか？ 前野氏が示すのは、手放すのでも追い続けるのでもない、第三の道です。新刊『幸せの人類史 なぜ「幸福」は人類を「不幸」にしたのか』の刊行に寄せて、前野氏にお話を聞きました。",
-      "explore": false
-    },
-    {
-      "title": "Ask Ethan: Why do galaxies have bars?",
-      "ja_title": null,
-      "url": "https://bigthink.com/starts-with-a-bang/why-galaxies-have-bars/",
-      "source": "bigthink.com",
-      "source_id": "bigthink-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T07:00:00Z",
-      "score": 0.8039,
-      "distance": 0.7646,
-      "interest": 0.8433,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "When you think about the galaxies you see out there in the Universe, they fall into two main varieties: spirals and ellipticals. In general, ellipticals are primarily found in rich clusters of galaxies, while spirals are found in more isolated regions, like small groups or on clu",
-      "explore": false
+      "excerpt": "Good day! Today (tonight), some notes on the last couple months of Wastrel , my ahead-of-time WebAssembly compiler. Back in the beginning of February, I showed Wastrel running programs that use garbage collection , using an embedded copy of the Whippet collector , specialized to ",
+      "explore": true
     },
     {
-      "title": "Apple、中国本土のApple Accountで移入または移出の地域変更後、再度変更するには90日のクールダウン期間が必要に",
+      "title": "GPT-5.3-Codex System Card",
       "ja_title": null,
-      "url": "https://www.macotakara.jp/etc/support/entry-52625.html",
-      "source": "macotakara.jp",
-      "source_id": "macotakara-jp",
+      "url": "https://deploymentsafety.openai.com/gpt-5-3-codex/",
+      "source": "deploymentsafety.openai.com",
+      "source_id": "deploymentsafety-openai-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-17T13:44:40Z",
-      "score": 0.8016,
-      "distance": 0.7595,
-      "interest": 0.8438,
+      "published": "2026-02-05T00:00:00Z",
+      "score": 0.6862,
+      "distance": 0.62,
+      "interest": 0.7524,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -298,138 +135,25 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "long-form (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "Apple Accountの国や地域を変更する Appleがサポート情報「Apple Accountの国や地域を変更する」を更新し、中国本土への、または中国本土からの国または地域の変更について、一時的に他の国や地域へ旅行する場合、AppleデバイスやAppleアカウントを引き続き利用するために、Appleアカウントの国または地域を変更する必要はありません。 国または地域を中国本土に変更するには、Apple Accountに登録済みの+86の電話番号が必要で、その番号に認証コードが送信されます。 国または地域を中国本土に変更した後、再度場所を変更できるよう",
-      "explore": false
-    },
-    {
-      "title": "激変した姿が話題・飯田圭織（45）、美容施術を受けたことを公表し近影を公開「誰!?」「別人」 | エンタメ総合 | ABEMA TIMES",
-      "ja_title": null,
-      "url": "https://times.abema.tv/articles/-/10298468?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
-      "source": "times.abema.tv",
-      "source_id": "times-abema-tv",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T22:15:00Z",
-      "score": 0.7997,
-      "distance": 0.7691,
-      "interest": 0.8303,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "「モーニング娘。」の元メンバーでタレントの飯田圭織（45）が、美容施術を受けたことや、容姿の変化について明かし、驚きの声が寄せられている。 2007年に結婚し、13歳の男の子と9歳の女の子を育てている飯田。…",
-      "explore": false
-    },
-    {
-      "title": "Microsoft is rewriting its decades-old Windows tools in Rust with AI, so why are Teams, Outlook and Copilot still web apps?",
-      "ja_title": null,
-      "url": "https://www.windowslatest.com/2026/12/18/microsoft-is-rewriting-its-decades-old-windows-tools-in-rust-with-ai-so-why-are-teams-outlook-and-copilot-still-web-apps/",
-      "source": "windowslatest.com",
-      "source_id": "windowslatest-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T16:10:13Z",
-      "score": 0.7986,
-      "distance": 0.7673,
-      "interest": 0.8299,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Sysmon 15.3 shipped the Rust code on December 9 and needed bug fixes six days later. OpenAI and Anthropic already cut CPU use by 70% or more with AI-assisted Rust rewrites, and back in 2022, Russinovich explained why Rust, and not C#, is the replacement for C and C++ in kernel dr",
-      "explore": false
+      "excerpt": "GPT‑5.3‑Codex is the most capable agentic coding model to date, combining the frontier coding performance of GPT-5.2-Codex with the reasoning and professional knowledge capabilities of GPT-5.2. This enables it to take on long-running tasks that involve research, tool use, and com",
+      "explore": true
     },
     {
-      "title": "縄の歴史はどこまでさかのぼる？ 4万年前の6ミリのひもと、ほどけないしくみ",
+      "title": "『【再放送】AIを導入しても、なぜ業務効率化が進まないのか？』というテーマのウェビナーを開催",
       "ja_title": null,
-      "url": "https://nazology.kusuguru.co.jp/archives/217633",
-      "source": "nazology.kusuguru.co.jp",
-      "source_id": "nazology-kusuguru-co-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T11:30:00Z",
-      "score": 0.7982,
-      "distance": 0.7659,
-      "interest": 0.8304,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "縄やひも、綿の糸をほどいていくと、細い繊維の集まりにもどります。 綿の繊維なら1本は数センチほどなのに、ねじりながらつなぐと、何十メートルもの糸になります。 のりで貼ったわけでも、結び目を作ったわけでもありません。 それでも、よくねじった糸を引っぱると、繊維がすべって抜けるより先に、繊維そのものが切れてしまうほどです。 ただねじっただけの繊維が、なぜほどけないのでしょうか？ そして人類は、いつからこのひもを作っていたのでしょう？",
-      "explore": false
-    },
-    {
-      "title": "意外と知らない？PCモニターにまつわるUSB Type-Cの映像出力条件とUSB PDについてまとめてみた",
-      "ja_title": null,
-      "url": "https://weekly.ascii.jp/elem/000/004/459/4459997/",
-      "source": "weekly.ascii.jp",
-      "source_id": "weekly-ascii-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-19T01:00:00Z",
-      "score": 0.7973,
-      "distance": 0.77,
-      "interest": 0.8246,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "PCモニターの新トレンド「USB Type-C」。映像出力の条件やUSB PDの仕様について、USBテスターを用いて調べてみた。",
-      "explore": false
-    },
-    {
-      "title": "【著作権】著作物とは何か？譲渡と許諾の違いを理解する！1/25（月）無料セミナー「ビジネス視点で学ぶ著作権の基本」",
-      "ja_title": null,
-      "url": "https://prtimes.jp/main/html/rd/p/000005263.000003670.html",
+      "url": "https://prtimes.jp/main/html/rd/p/000006291.000054842.html",
       "source": "prtimes.jp",
       "source_id": "prtimes-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T10:30:00Z",
-      "score": 0.7957,
-      "distance": 0.7656,
-      "interest": 0.8259,
+      "published": "2026-12-20T00:10:02Z",
+      "score": 0.8234,
+      "distance": 0.7699,
+      "interest": 0.8769,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -442,22 +166,273 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "[クリーク・アンド・リバー社] [画像1: https://prcdn.freetls.fastly.net/release_image/3670/5263/3670-5263-25c964b7bf6d1b1434903fdec1b56b0a-666x375.jpg?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bounds&amp;am...",
+      "excerpt": "[マジセミ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/54842/6291/54842-6291-c097e01fd80c4cd8732c55cb76aa0c6d-1280x720.jpg?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bounds...",
       "explore": false
     },
     {
-      "title": "人はなぜ“世界の終わり”に惹かれるのか？ 書籍『終末SFガイド』刊行",
+      "title": "石槍や石斧は柄で何が変わる？ 腕をのばすしくみと、50万年前の槍先の手がかり",
       "ja_title": null,
-      "url": "https://kai-you.net/article/97490",
+      "url": "https://nazology.kusuguru.co.jp/archives/217651",
+      "source": "nazology.kusuguru.co.jp",
+      "source_id": "nazology-kusuguru-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T11:30:00Z",
+      "score": 0.8205,
+      "distance": 0.7661,
+      "interest": 0.8748,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "包丁、かなづち、斧。 身のまわりの刃物や道具の多くには、手で持つための柄がついています。 石器時代の石槍や石斧も、石の先や刃を、木や角などの柄にとりつけて使われました。 ところが、大昔の柄そのものは、ほとんど見つかりません。 木やひもは、土の中で消えてしまうからです。 柄をつけると、いったい何が変わるのでしょうか？ そして、柄が残っていないのに、なぜ「柄をつけていた」と分かるのでしょう？",
+      "explore": false
+    },
+    {
+      "title": "骨角器とは？ ゾウの骨を石のように割った150万年前から縄文のヤスまで",
+      "ja_title": null,
+      "url": "https://nazology.kusuguru.co.jp/archives/217674",
+      "source": "nazology.kusuguru.co.jp",
+      "source_id": "nazology-kusuguru-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T12:30:00Z",
+      "score": 0.8179,
+      "distance": 0.7664,
+      "interest": 0.8694,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "縄文時代の貝塚からは、動物の骨を細長く削り、両端をとがらせた棒がよく見つかります。 柄の先にとりつけて、近くの魚を突いてとった「ヤス」という道具です。 貝塚からは、ほかにも骨で作った針や、シカの角を削った釣り針が出てきます。 石を打ち割れば、鋭い刃はすぐにできます。 それなのに人類は、なぜわざわざ骨や角を道具にしたのでしょうか？ そして、骨の道具づくりは、いつから始まったのでしょう？",
+      "explore": false
+    },
+    {
+      "title": "『なぜ人事が知るのは、問題が起きた後なのか？　社員のメンタル不調や離職を防ぐ管理職と職場の改善方法』というテーマのウェビナーを開催",
+      "ja_title": null,
+      "url": "https://prtimes.jp/main/html/rd/p/000006285.000054842.html",
+      "source": "prtimes.jp",
+      "source_id": "prtimes-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-20T00:10:02Z",
+      "score": 0.8036,
+      "distance": 0.7699,
+      "interest": 0.8373,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "[マジセミ株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/54842/6285/54842-6285-1e0a1167fb01a8b5c179ad3985df767a-1280x720.jpg?width=536&amp;quality=85%2C75&amp;format=jpeg&amp;auto=webp&amp;fit=bounds...",
+      "explore": false
+    },
+    {
+      "title": "仕事ができる人ほどToDoリストを使わないたった一つの理由 - その仕事、スケールするの？",
+      "ja_title": null,
+      "url": "https://diamond.jp/articles/-/406064",
+      "source": "diamond.jp",
+      "source_id": "diamond-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T23:00:00Z",
+      "score": 0.8022,
+      "distance": 0.7696,
+      "interest": 0.8349,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "『その仕事、スケールするの？』は、シアトルの巨大IT企業で働く著者・福原たまねぎ氏が、世界一流の同僚から学んだ成果の出る仕事のやり方を明かす1冊です。今回は書籍の発売を記念し、仕事ができる人ほどToDoリストを使わないたった一つの理由について、本文の内容を特別に公開します。",
+      "explore": false
+    },
+    {
+      "title": "「頑張っているのに報われない」と感じる人が、自分を責める前に知ってほしいこと - 幸せの人類史",
+      "ja_title": null,
+      "url": "https://diamond.jp/articles/-/406087",
+      "source": "diamond.jp",
+      "source_id": "diamond-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T22:55:00Z",
+      "score": 0.7964,
+      "distance": 0.7695,
+      "interest": 0.8232,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "仕事でも家庭でも精一杯やっているのに、誰にも認められない。結果も思うように出ない。そんなとき、「自分の頑張りがまだ足りないからだ」と考えてしまう人は少なくありません。しかし、長年幸福学の研究を続けてきた前野隆司氏は、その「まだ足りない」という感覚は、個人の問題だけでは説明できないと言います。新刊『幸せの人類史 なぜ「幸福」は人類を「不幸」にしたのか』の刊行に寄せて、前野氏にお話を聞きました。",
+      "explore": false
+    },
+    {
+      "title": "なぜアーティストが“選べる”オーディションを作ったのか？　柳井貢、マネジメント経験から提案する“新しい出会い方”の重要性",
+      "ja_title": null,
+      "url": "https://realsound.jp/2026/12/post-2615295.html",
+      "source": "realsound.jp",
+      "source_id": "realsound-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T14:00:55Z",
+      "score": 0.794,
+      "distance": 0.7669,
+      "interest": 0.8211,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "20社超のレーベル／マネジメントが参加し、評価を得たアーティスト側も契約先を選べる『ハイプラオーディション』。仕掛人である柳井貢に、独自の仕組みに込めた思いや、独立が増える時代のマネジメントの役割、そして次のフェーズへ進むための現在地を聞いた。",
+      "explore": false
+    },
+    {
+      "title": "Rethinking Claude Code best practices",
+      "ja_title": null,
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "source": "Hacker News (new, pre-viral)",
+      "source_id": "hackernews",
+      "tags": [
+        "tech",
+        "frontier"
+      ],
+      "published": "2026-12-20T00:08:35Z",
+      "score": 0.7891,
+      "distance": 0.8699,
+      "interest": 0.7082,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)",
+        "pre-viral (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)"
+      ],
+      "ja": null,
+      "excerpt": "",
+      "explore": false
+    },
+    {
+      "title": "Could System DE make Dependent Haskell suitable for full theorem proving?",
+      "ja_title": null,
+      "url": "https://discourse.haskell.org/t/could-system-de-make-dependent-haskell-suitable-for-full-theorem-proving/15355#post_1",
+      "source": "discourse.haskell.org",
+      "source_id": "discourse-haskell-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T04:59:15Z",
+      "score": 0.7888,
+      "distance": 0.7642,
+      "interest": 0.8133,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "There is a lot of interest in the future of Dependent Haskell. There is also interest in soundness (in the sense of logical consistency, so that proofs can be trusted), especially totality checking. That includes me: Idris2 is my main language, and I would happily switch to DH if",
+      "explore": false
+    },
+    {
+      "title": "Foxconn interview, part 3: can Taiwan become quantum's TSMC?",
+      "ja_title": null,
+      "url": "https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html",
+      "source": "digitimes.com",
+      "source_id": "digitimes-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T16:47:00Z",
+      "score": 0.7882,
+      "distance": 0.7677,
+      "interest": 0.8086,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Taiwan's quantum industry has moved from watching to following, but it still trails its rivals in investment and ecosystem maturity. The US has tech giants, national labs, universities and venture capital working together. Europe has long-running flagship programmes and cross-bor",
+      "explore": false
+    },
+    {
+      "title": "漫画家 魚豊の10年間を振り返る展覧会「UO10.」 会場で見えた漫画愛と“連載”の実践",
+      "ja_title": null,
+      "url": "https://kai-you.net/article/97485",
       "source": "kai-you.net",
       "source_id": "kai-you-net",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T08:00:00Z",
-      "score": 0.7949,
-      "distance": 0.7649,
-      "interest": 0.8249,
+      "published": "2026-12-19T02:00:00Z",
+      "score": 0.7871,
+      "distance": 0.7633,
+      "interest": 0.8109,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -466,54 +441,25 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "poses a question (+)",
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "書評家・冬木糸一（ふゆき・いといち）さんによる書籍『終末SFガイド──世界を終わらせないための想像力』が、12月18日（金）にPヴァインから刊行された。『風の谷のナウシカ』『アポカリプスホテル』『DEATH STRANDING』など小説、映画、漫画、アニメ、ゲームとった媒体の垣根を越えて、世界の終わりを描いた作品を紹介するガイドブックだ。干上がる世界、凍りつく世界、水没する世界──46作品の「終末の情景」を紹介『終末SFガイド』では、核戦争や感染症、環境の変化など、終末に至る原因とその情景をもと...",
+      "excerpt": "漫画家／作家・魚豊と“連載”の10年間を辿る──。『ひゃくえむ。』『チ。 ―地球の運動について―』で知られる魚豊さんのデビュー10周年を記念した展覧会「魚豊十周年展 UO10.（うおとてん）」が、12月19日（土）から2027年2月23日（火・祝）まで、東京・有楽町ミュージアムで開催されている。12月2日に祥伝社から刊行された自身初のノンフィクション『反連載仮説』では、漫画という文化／産業の未来や“連載”という制作形式についての持論を綴った魚豊さん。今回展示された作品の制作過程や資料、そして会場...",
       "explore": false
     },
     {
-      "title": "Skills Are Trending on GitHub — But Who Executes the Last Mile?",
+      "title": "「きっちり法律で訴えてる」アンミカ、開示請求したSNS投稿を告白 麒麟川島「名誉毀損ですからね」 | バラエティ | ABEMA TIMES",
       "ja_title": null,
-      "url": "https://dev.to/fenju_fu/skills-are-trending-on-github-but-who-executes-the-last-mile-1bbg",
-      "source": "dev.to",
-      "source_id": "dev-to",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-19T01:00:11Z",
-      "score": 0.7928,
-      "distance": 0.77,
-      "interest": 0.8156,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "For three straight days, “Skills” repos have dominated GitHub Trending. Today alone: mattpocock/skills (+1,243), openai/plugins (+1,136), google-gemini/gemini-skills (+718), obra/superpowers (+712). The ecosystem has converged on a consensus: the capability unit of an AI agent is",
-      "explore": false
-    },
-    {
-      "title": "高市総理「情報共有問題なかったのか」 | 国内 | ABEMA TIMES",
-      "ja_title": null,
-      "url": "https://times.abema.tv/articles/-/10298934?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
+      "url": "https://times.abema.tv/articles/-/10298424?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
       "source": "times.abema.tv",
       "source_id": "times-abema-tv",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T23:57:00Z",
-      "score": 0.7925,
-      "distance": 0.7696,
-      "interest": 0.8154,
+      "published": "2026-12-20T00:00:00Z",
+      "score": 0.7833,
+      "distance": 0.7698,
+      "interest": 0.7968,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -525,22 +471,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "「私的な訓練」に参加後に自衛官が死亡した事件について、高市総理大臣は「情報共有に問題がなかったか明らかにすべきだ」と述べました。高市総理大臣「情報共有、そしてまた報告のあり方に問題がなかったのかとい…",
+      "excerpt": "モデルでタレントのアンミカが、SNSやネットニュースにおける悪質なデマや切り取り被害について語り、法的な対応を進めていることを明かした。 12月19日、ABEMAにて『裏垢ウララカ』が放送。本番組は、豪華ゲスト…",
       "explore": false
     },
     {
-      "title": "SQLx がアイドル接続を閉じるタイミング",
+      "title": "How I Use Haskell for 3D Printing by Joe Warren | London Haskell Oct 2026",
       "ja_title": null,
-      "url": "https://syu-m-5151.hatenablog.com/entry/2026/12/18/115733",
-      "source": "syu-m-5151.hatenablog.com",
-      "source_id": "syu-m-5151-hatenablog-com",
+      "url": "https://discourse.haskell.org/t/how-i-use-haskell-for-3d-printing-by-joe-warren-london-haskell-oct-2026/15360#post_3",
+      "source": "discourse.haskell.org",
+      "source_id": "discourse-haskell-org",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T02:57:33Z",
-      "score": 0.7847,
-      "distance": 0.7634,
-      "interest": 0.806,
+      "published": "2026-12-19T21:28:21Z",
+      "score": 0.7821,
+      "distance": 0.7691,
+      "interest": 0.795,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -549,25 +495,25 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "日本語 (+)"
+        "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "MySQL が無通信の接続を切るまでの時間を 60 秒にしました。Rust の SQLx で idle_timeout を 55 秒にすれば、プールのほうが先に接続を閉じると思っていました。 github.com 接続をプールに返し、62 秒待ってから借り直すと、次のクエリは成功しました。ところが、クエリを送る前に「無通信のため切断した」という MySQL のエラー 4031 が出ています。なぜ先に MySQL が切ったのでしょうか。 プールに残った接続は使えるか MySQL はクライアントから次の通信が来るのを wait_timeout の間だけ待ちま",
+      "excerpt": "Good question: and yes, it’s kind of implicit. Of the file formats that we support writing ( stl / obj / glTF / STEP ) only STEP supports units, and we don’t bother setting it, so you’re correct that it’s effectively assumed by the slicer. Having said that; I pretty much always w",
       "explore": false
     },
     {
-      "title": "A 50% shield blocked zero damage. We tested 14,994 shots to find out why",
+      "title": "How to Make a Beat-Synced Headbop Animation in the Browser (Canvas + Web Audio)",
       "ja_title": null,
-      "url": "https://dev.to/mechafrontier/a-50-shield-blocked-zero-damage-we-tested-14994-shots-to-find-out-why-3cm7",
+      "url": "https://dev.to/xjtumj/how-to-make-a-beat-synced-headbop-animation-in-the-browser-canvas-web-audio-2g4a",
       "source": "dev.to",
       "source_id": "dev-to",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-19T00:58:08Z",
-      "score": 0.7838,
+      "published": "2026-12-20T00:17:50Z",
+      "score": 0.7818,
       "distance": 0.7699,
-      "interest": 0.7978,
+      "interest": 0.7937,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -579,158 +525,50 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Apollo starts with 410 HP, a full battery and a blue shield that absorbs 50% of incoming damage. Super Nova fires for 80. How much health is left? 330 HP. We reset the fight, fit the orange shield and take the same hit. This time the counter stops at 370 . The two parts weigh 53 ",
+      "excerpt": "Ever wanted to turn a photo, a pet picture, or your own drawing into a short video where the head nods along to a beat? You don't need a server or a video editor for that. A modern browser can do it all locally. The building blocks 1. Pick the head region. Load the image into an ",
       "explore": false
     },
     {
-      "title": "log",
+      "title": "I Built Cargo for Rattle, Then Tested Where Formal Proofs Stop",
       "ja_title": null,
-      "url": "https://en.wiktionary.org/w/index.php?title=log&diff=96428198&oldid=96428194",
-      "source": "en.wiktionary.org",
-      "source_id": "en-wiktionary-org",
+      "url": "https://adamm285-dev.github.io/rattle-scales/",
+      "source": "Hacker News (new, pre-viral)",
+      "source_id": "hackernews",
       "tags": [
-        "discovered"
+        "tech",
+        "frontier"
       ],
-      "published": "2026-12-19T00:42:50Z",
-      "score": 0.7834,
-      "distance": 0.7699,
-      "interest": 0.797,
+      "published": "2026-12-20T00:18:48Z",
+      "score": 0.7809,
+      "distance": 0.8699,
+      "interest": 0.6919,
       "judged": false,
       "pinned": false,
       "kind": null,
       "reasons": [
-        "off-centre domain (+)"
+        "off-centre domain (+)",
+        "pre-viral (+)"
       ],
       "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
+        "idea / essay (+)"
       ],
       "ja": null,
-      "excerpt": "Noun ← Older revision Revision as of 00:42, 19 December 2026 Line 74: Line 74: |site=nasb.scripturetext.com |site=nasb.scripturetext.com |passage=''Why do you look at the speck that is in your brother's eye, but do not notice the '''log''' that is in your own eye? Or how can you ",
+      "excerpt": "",
       "explore": false
     },
     {
-      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "title": "GOD'S ORIGINAL INTENTION WAS NEVER FOR MAN TO LIVE BY THE KNOWLEDGE OF GOOD AND EVIL.<br />\n<br />\nWhen man ate from the tree of the knowledge of good and evil, self-consciousness became a reality. Man began to evaluate himself through the lens of good and evil, right and wrong, rather <span class=\"entity-image\"><a href=\"https://pbs.twimg.com/media/HZ7U59VXQAAiR6m.jpg\" target=\"_blank\"><img alt=\"Image\" src=\"https://threadreaderapp.com/images/1px.png\" /></a></span>",
       "ja_title": null,
-      "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
-      "source": "phys.org",
-      "source_id": "phys-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T23:00:01Z",
-      "score": 0.7823,
-      "distance": 0.7694,
-      "interest": 0.7951,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic ",
-      "explore": false
-    },
-    {
-      "title": "“私的訓練”死亡事件で逮捕された容疑者は帰化人だと述べているアカウントは嘘つきの常習犯だよ",
-      "ja_title": null,
-      "url": "https://nou-yunyun.hatenablog.com/entry/2026/12/18/010000",
-      "source": "nou-yunyun.hatenablog.com",
-      "source_id": "nou-yunyun-hatenablog-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-17T16:00:00Z",
-      "score": 0.7823,
-      "distance": 0.7601,
-      "interest": 0.8045,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "https://x.com/hyql7f/status/2133169574233436265 \"私的訓練\"による自衛官の死亡事件について、容疑者の一人に対して帰化した中国人という情報を流している投稿が拡散していた。率直に言うが、嘘だろうと。コミュニティノートにもある様にこのアカウントは目立つ事件があるとその犯人の知り合いを騙って在日朝鮮人であるとか、中国からの帰化人であるとかを流す性質の悪いアカウントとなる。 https://megalodon.jp/2026-1214-1345-00/https://x.com:443/hyql7f/status/2",
-      "explore": false
-    },
-    {
-      "title": "自作PC“冷却ガチ勢”なら、30mm厚ファンでバキバキに冷やすでしょ──MACH 120",
-      "ja_title": null,
-      "url": "https://weekly.ascii.jp/elem/000/004/459/4459933/",
-      "source": "weekly.ascii.jp",
-      "source_id": "weekly-ascii-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T10:30:00Z",
-      "score": 0.7821,
-      "distance": 0.7656,
-      "interest": 0.7987,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "この記事では、展示する自作PCパーツの中から、冷却性能をとことん追求した120mmファン「MACH 120」をご紹介します。",
-      "explore": false
-    },
-    {
-      "title": "地図はあっても地名なし、快適機能はゼロ、5分に1回死ぬ。不便を煮詰めたような高難度オープンワールドRPG『Gothic 1 Remake』は、なぜか”幸せホルモン”が出るゲームだった",
-      "ja_title": null,
-      "url": "https://news.denfaminicogamer.jp/kikakuthetower/261218m",
-      "source": "news.denfaminicogamer.jp",
-      "source_id": "news-denfaminicogamer-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T04:00:30Z",
-      "score": 0.7819,
-      "distance": 0.7637,
-      "interest": 0.8,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "地図はあっても地名なし、快適機能はゼロ、5分に1回死ぬ。不便を煮詰めたような高難度オープンワールドRPG『Gothic 1 Remake』は、なぜか\"幸せホルモン\"が出るゲームだった",
-      "explore": false
-    },
-    {
-      "title": "A U.S. Army officer allegedly offered to spy for Russia from inside NATO. Brandon Tyner mailed his offer to the Russian Embassy in London.<br />\n<br />\nBritish police arrested him after an MI5 sting. No sensitive files reached Russia — The Washington Post. 1/ <span class=\"entity-image\"><a href=\"https://pbs.twimg.com/media/HZ2pkOnW4AATKe1.jpg\" target=\"_blank\"><img alt=\"Image\" src=\"https://threadreaderapp.com/images/1px.png\" /></a></span>",
-      "ja_title": null,
-      "url": "https://threadreaderapp.com/thread/2134048520441417898.html",
+      "url": "https://threadreaderapp.com/thread/2134377421306482823.html",
       "source": "threadreaderapp.com",
       "source_id": "threadreaderapp-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T22:09:50Z",
-      "score": 0.7817,
-      "distance": 0.7691,
-      "interest": 0.7943,
+      "published": "2026-12-19T19:56:46Z",
+      "score": 0.779,
+      "distance": 0.7686,
+      "interest": 0.7893,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -742,23 +580,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "A U.S. Army officer allegedly offered to spy for Russia from inside NATO. Brandon Tyner mailed his offer to the Russian Embassy in London. British police arrested him after an MI5 sting. No sensitive files reached Russia — The Washington Post. 1/ Tyner, 41, was a senior personnel",
+      "excerpt": "GOD'S ORIGINAL INTENTION WAS NEVER FOR MAN TO LIVE BY THE KNOWLEDGE OF GOOD AND EVIL. When man ate from the tree of the knowledge of good and evil, self-consciousness became a reality. Man began to evaluate himself through the lens of good and evil, right and wrong, rather than l",
       "explore": false
     },
     {
-      "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+      "title": "「紀州のドン・ファンの…」重盛さと美、高校の同級生に衝撃の人物が…スタジオ騒然 | バラエティ | ABEMA TIMES",
       "ja_title": null,
-      "url": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
-      "source": "はてブ · テクノロジー新着",
-      "source_id": "hatena-it",
+      "url": "https://times.abema.tv/articles/-/10298414?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
+      "source": "times.abema.tv",
+      "source_id": "times-abema-tv",
       "tags": [
-        "ja",
-        "tech"
+        "discovered"
       ],
-      "published": "2026-12-17T14:01:23Z",
-      "score": 0.7814,
-      "distance": 0.7595,
-      "interest": 0.8034,
+      "published": "2026-12-19T23:00:00Z",
+      "score": 0.7787,
+      "distance": 0.7696,
+      "interest": 0.7878,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -770,295 +607,21 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "1.はじめに 国内の企業等の組織の皆様が年末年始の長期休暇を迎えるに当たり、長期休暇期間中に必要となるセキュリティ対策についてご案内します。長期休暇期間中は、システム管理者をはじめとする関係者が長期間不在となるなど、通常とは異なる体制となることが想定されます。その間にセキュリティインシデントが発生し...",
+      "excerpt": "タレントの重盛さと美が、高校時代に同じクラスにいた驚きの同級生たちについて明かし、スタジオが騒然となる一幕があった。 12月19日、ABEMAにて『裏垢ウララカ』が放送。本番組は、豪華ゲストたちがあらかじめ…",
       "explore": false
     },
     {
-      "title": "〈2000人調査で分かった意外な対日感情〉頼みの綱は「アニメ」「訪日経験」、中国のSNSでは『VIVANT』批判に冷ややかな声も…",
+      "title": "(untitled)",
       "ja_title": null,
-      "url": "https://bunshun.jp/articles/-/94649",
-      "source": "bunshun.jp",
-      "source_id": "bunshun-jp",
+      "url": "https://www.jvt.me/mf2/2026/12/5y7a3/?utm_medium=rss&utm_source=rss",
+      "source": "jvt.me",
+      "source_id": "jvt-me",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T21:00:00Z",
-      "score": 0.7814,
-      "distance": 0.7688,
-      "interest": 0.794,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "中国で暮らす人に日本の印象を尋ねるとき、国全体について聞くか、アニメや漫画、身近な製品について聞くかで、答えはどれだけ変わるのか。北海道大学大学院教授・城山英巳氏がオンライン調査の結果を読み解く。「文…",
-      "explore": false
-    },
-    {
-      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
-      "ja_title": null,
-      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
-      "source": "Zenn",
-      "source_id": "zenn",
-      "tags": [
-        "ja",
-        "tech",
-        "tools"
-      ],
-      "published": "2026-12-18T01:55:42Z",
-      "score": 0.7796,
-      "distance": 0.7631,
-      "interest": 0.7961,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "こんにちは、Noetraの大規模言語モデル開発部です。 Noetraでは、日本語に強く、実社会の課題解決に使える大規模言語モデル（LLM）の開発に取り組んでいます。本記事では、その取り組みの1つとして開発した総パラメータ数226BのMoEモデル(以下、Noetra-226B)と、その生成の高速化について報告します。 Noetra-226Bは、2026年7月の発足以降にNoetraが手がけたモデルの1つです。日本語での対話応答や指示追従の能力に加え、今後の応用で重要になるエージェント能力の向上を目指して開発しました。 本記事では、開発の中心となった事後学習",
-      "explore": false
-    },
-    {
-      "title": "A whole company ago",
-      "ja_title": null,
-      "url": "https://michaelheap.com/a-whole-company-ago/",
-      "source": "michaelheap.com",
-      "source_id": "michaelheap-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T18:33:09Z",
-      "score": 0.7789,
-      "distance": 0.768,
-      "interest": 0.7898,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "I've been at the same company for almost 6 years now. I was at my previous company for 4 years, and 4 years at the one before that too. In each of these companies I've seen the same thing. The name of my employer stays the same, but the company I work for changes so much, they ma",
-      "explore": false
-    },
-    {
-      "title": "A Student Engineer Designed a Matching Grip for Nikon’s Beloved F3 Film Camera",
-      "ja_title": null,
-      "url": "https://petapixel.com/2026/12/18/a-student-engineer-designed-a-matching-grip-for-nikons-beloved-f3-film-camera/",
-      "source": "petapixel.com",
-      "source_id": "petapixel-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T20:00:52Z",
-      "score": 0.7779,
-      "distance": 0.7685,
-      "interest": 0.7873,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "U.N Corporation is releasing a dedicated aluminum grip for the classic Nikon F3, adding a more substantial handhold while preserving the camera's original design. [ Read More ]",
-      "explore": false
-    },
-    {
-      "title": "How Aiven’s heaviest AI users cut their spending by 80%",
-      "ja_title": null,
-      "url": "https://thenewstack.io/aiven-ai-token-costs-open-weight-models/",
-      "source": "thenewstack.io",
-      "source_id": "thenewstack-io",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T16:11:27Z",
-      "score": 0.7774,
-      "distance": 0.7673,
-      "interest": 0.7875,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "You might be perfectly happy to pay for a frontier model to figure out why a test failed. How much The post How Aiven&#8217;s heaviest AI users cut their spending by 80% appeared first on The New Stack .",
-      "explore": false
-    },
-    {
-      "title": "Portes ouvertes du Club iGen : nos séries à dévorer ce week-end",
-      "ja_title": null,
-      "url": "https://www.macg.co/macgeneration/2026/12/portes-ouvertes-du-club-igen-nos-series-devorer-ce-week-end-313215",
-      "source": "macg.co",
-      "source_id": "macg-co",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T19:00:39Z",
-      "score": 0.7773,
-      "distance": 0.7682,
-      "interest": 0.7864,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Le Club iGen souffle ses sept bougies et, pour l’occasion, c’est vous qui recevez un cadeau ! Comme promis lors de notre campagne de financement participatif consacrée aux 50 ans d’Apple, nous ouvrons exceptionnellement les portes du Club iGen. Jusqu’à dimanche 20 décembre à 23 h",
-      "explore": false
-    },
-    {
-      "title": "🚨 OPEN MODEL ALERT 🚨 <br />\n<br />\n<span class=\"nop nop-start\">1/ </span> muse glimmer 1.5 is here as our next open model!<br />\n<br />\nsame 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu. <span class=\"entity-image\"><a href=\"https://pbs.twimg.com/media/HZ2b2t2W4AAmCEq.jpg\" target=\"_blank\"><img alt=\"Image\" src=\"https://threadreaderapp.com/images/1px.png\" /></a></span>",
-      "ja_title": null,
-      "url": "https://threadreaderapp.com/thread/2134033542409601057.html",
-      "source": "threadreaderapp.com",
-      "source_id": "threadreaderapp-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T21:10:19Z",
-      "score": 0.7769,
-      "distance": 0.7688,
-      "interest": 0.7849,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "🚨 OPEN MODEL ALERT 🚨 1/ muse glimmer 1.5 is here as our next open model! same 30b architecture as glimmer 1.0, but with a massive leap in performance. it can take on bigger coding jobs and still run locally on a supported mac or a pc with a single consumer gpu. 2/ it uses shorter",
-      "explore": false
-    },
-    {
-      "title": "Rustでホットリロードを実現する仕組みを追う",
-      "ja_title": null,
-      "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
-      "source": "Zenn",
-      "source_id": "zenn",
-      "tags": [
-        "ja",
-        "tech",
-        "tools"
-      ],
-      "published": "2026-12-18T09:40:47Z",
-      "score": 0.7761,
-      "distance": 0.7654,
-      "interest": 0.7868,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホットリロードを実現する、hot_lib_reloaderという開発用のツールが存在します。cargo-watchのような変更を検知すると自動で再コンパイルを走らせるツールとは異なり、全体を再コンパイルすることなく変更を適用できるツールになっています。「Rust",
-      "explore": false
-    },
-    {
-      "title": "Powering Progress With Renewable Energy",
-      "ja_title": null,
-      "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
-      "source": "spectrum.ieee.org",
-      "source_id": "spectrum-ieee-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T19:00:01Z",
-      "score": 0.7753,
-      "distance": 0.7682,
-      "interest": 0.7825,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer Univer",
-      "explore": false
-    },
-    {
-      "title": "Google trained Ai2’s next fully open Olmo model on its TPU chips",
-      "ja_title": null,
-      "url": "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview",
-      "source": "thenextweb.com",
-      "source_id": "thenextweb-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-18T18:28:11Z",
-      "score": 0.7753,
-      "distance": 0.768,
-      "interest": 0.7827,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Google Cloud and Ai2 have trained the next version of the fully open Olmo model on Google’s TPUs. The 72.6B-parameter model scored 69.1 against 61.4 for Olmo 3 32B on Ai2’s own tests, using about 70% less pretraining compute, the partners say. It is in research preview, with a fu",
-      "explore": false
-    },
-    {
-      "title": "To expand your perspective, get out of story and into sensation",
-      "ja_title": null,
-      "url": "https://bigthink.com/perception-box/how-sensory-awareness-and-self-representation-shape-emotional-response/",
-      "source": "bigthink.com",
-      "source_id": "bigthink-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-17T14:00:00Z",
-      "score": 0.7752,
-      "distance": 0.7595,
+      "published": "2026-12-19T12:55:00Z",
+      "score": 0.7786,
+      "distance": 0.7665,
       "interest": 0.7908,
       "judged": false,
       "pinned": false,
@@ -1071,22 +634,130 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Imagine bringing up a frustration with your partner: You wish they’d been more present at the lake last weekend, not on their phone so much. You feel you’ve expressed yourself skillfully, but your partner doesn’t quite respond in the way you’d hoped, despite “hearing you out.” Yo",
+      "excerpt": "Listened to Obscure security updates, Laravel Go, and interview the Go Time OG, Carlisia Campos | Cup o' Go Post details Go 1.27.5 and Go 1.26.12 are released Laravel Cloud now runs the frameworks you love!Sign up at laravel.com/friends/cupogo and you’ll get $75 in Laravel Cloud ",
       "explore": false
     },
     {
-      "title": "Tenorshare、iPhone向け3製品を大型アップデート！ホーム画面を刷新し、データ管理・システム修復の操作性を向上【PR】",
+      "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
       "ja_title": null,
-      "url": "https://www.macotakara.jp/promotion/entry-52640.html",
-      "source": "macotakara.jp",
-      "source_id": "macotakara-jp",
+      "url": "https://thenewstack.io/ai-code-review-rubric-2/",
+      "source": "thenewstack.io",
+      "source_id": "thenewstack-io",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T07:11:18Z",
-      "score": 0.7749,
-      "distance": 0.7647,
-      "interest": 0.7851,
+      "published": "2026-12-19T16:30:00Z",
+      "score": 0.7782,
+      "distance": 0.7676,
+      "interest": 0.7888,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is The post One engineer just rebuilt code review around his AI outages. Here&#8217;s why it matters for reviewers. appeared first on The New Stack .",
+      "explore": false
+    },
+    {
+      "title": "A deadline list that tells you what changed since yesterday",
+      "ja_title": null,
+      "url": "https://dev.to/akshayfounder/a-deadline-list-that-tells-you-what-changed-since-yesterday-2a40",
+      "source": "dev.to",
+      "source_id": "dev-to",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-20T00:17:30Z",
+      "score": 0.7773,
+      "distance": 0.7699,
+      "interest": 0.7847,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "OpenClaw Challenge: All I Want for Clawmas Submission 🎁 What it does Every hackathon, grant and submission date I care about lives in one JSON file. Reading it is easy. Trusting it every morning is not, because a list you read daily stops telling you anything: you skim it, you mi",
+      "explore": false
+    },
+    {
+      "title": "PetaPixel’s Bold Camera Predictions for 2027",
+      "ja_title": null,
+      "url": "https://petapixel.com/2026/12/18/petapixels-bold-camera-predictions-for-2027/",
+      "source": "petapixel.com",
+      "source_id": "petapixel-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-18T18:00:29Z",
+      "score": 0.7772,
+      "distance": 0.7609,
+      "interest": 0.7936,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "For the sixth year in a row, PetaPixel has gathered its team together to gaze into the future and see the facts, the truths, that will come to pass in the camera industry in 2027. As always, we are prepared to be very wrong. [ Read More ]",
+      "explore": false
+    },
+    {
+      "title": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
+      "ja_title": null,
+      "url": "https://9to5mac.com/2026/12/19/hide-macos-27-3-menu-bar-indicator-disbar/",
+      "source": "9to5mac.com",
+      "source_id": "9to5mac-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T16:30:57Z",
+      "score": 0.7755,
+      "distance": 0.7676,
+      "interest": 0.7835,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release . The good news is that a free Mac app called Disbar has proved reliable. So far, the indicator has stayed hidden",
+      "explore": false
+    },
+    {
+      "title": "トランプ氏、ラトニック商務長官の強硬な議会証言を称賛　「見事に自己弁護」",
+      "ja_title": null,
+      "url": "https://www.cnn.co.jp/usa/35256574.html?ref=rss",
+      "source": "cnn.co.jp",
+      "source_id": "cnn-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-18T00:05:00Z",
+      "score": 0.7753,
+      "distance": 0.7556,
+      "interest": 0.7951,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -1098,22 +769,76 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "Tenorshare 株式会社Tenorshareは、iPhoneのデータ管理やシステム修復、アプリデータの移行をサポートする「iCareFone」「ReiBoot」「iCareFone Transfer」の3製品について、大型アップデートを実施しました。 今回のアップデートでは、各製品のホーム画面や機能配置を大幅に見直し、従来の機能をより見つけやすい画面構成へと刷新しています。単なるデザイン変更にとどまらず、デバイスの接続状況や目的の操作を画面上で把握しやすくするなど、日常的な利用シーンを考慮した改善が行われています。",
+      "excerpt": "トランプ米大統領は17日、米半導体大手エヌビディアを巡る疑惑に関するラトニック商務長官の議会証言を称賛し、「見事に自己弁護した」と述べた。 トランプ氏は緊迫した空気に包まれた上院銀行委員会の公聴会について、「一部を聞いた」「見事に自己弁護していたと思う」と所感を語った。 トランプ氏が短く感想を述べたのは、ラトニック氏の証言からわずか数時間後、「アメリカ・ビジネス・フォーラム」でインタビューに応じ...",
       "explore": false
     },
     {
-      "title": "年末年始のサイバー攻撃に警戒を　国家サイバー統括室らが注意喚起",
+      "title": "An $80 medical GPU for X-rays can play Fortnite and Counter-Strike 2",
       "ja_title": null,
-      "url": "https://www.watch.impress.co.jp/docs/news/2165960.html",
-      "source": "watch.impress.co.jp",
-      "source_id": "watch-impress-co-jp",
+      "url": "https://www.techspot.com/news/115028-80-medical-gpu-x-rays-can-play-fortnite.html",
+      "source": "techspot.com",
+      "source_id": "techspot-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T03:26:32Z",
-      "score": 0.7747,
-      "distance": 0.7635,
-      "interest": 0.7858,
+      "published": "2026-12-19T13:49:00Z",
+      "score": 0.7742,
+      "distance": 0.7668,
+      "interest": 0.7816,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "How well can a 2017 non-gaming GPU perform when running modern gaming scenarios? YouTuber \"RandomGaminginHD\" recently provided an interesting answer to this peculiar question by \"abusing\" a graphics card designed for medical applications to run some popular games that people are ",
+      "explore": false
+    },
+    {
+      "title": "Photographer’s Case Against AI Image Company Referred to Europe’s Highest Court",
+      "ja_title": null,
+      "url": "https://petapixel.com/2026/12/18/photographers-case-against-ai-image-company-referred-to-europes-highest-court/",
+      "source": "petapixel.com",
+      "source_id": "petapixel-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-18T13:34:49Z",
+      "score": 0.7739,
+      "distance": 0.7596,
+      "interest": 0.7882,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "A German photographer is taking his copyright battle against a company that provides data to AI image companies all the way to Europe's highest court. [ Read More ]",
+      "explore": false
+    },
+    {
+      "title": "「デューン 砂の惑星PART3」、中国で先行上映の中止相次ぐ　ダライ・ラマに関する衣装デザイナーの発言原因か",
+      "ja_title": null,
+      "url": "https://www.cnn.co.jp/style/arts/35256648.html?ref=rss",
+      "source": "cnn.co.jp",
+      "source_id": "cnn-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T09:43:00Z",
+      "score": 0.7729,
+      "distance": 0.7656,
+      "interest": 0.7801,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -1125,7 +850,280 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "内閣官房 国家サイバー統括室(NCO)と情報処理推進機構(IPA)は、年末年始の長期休暇に向けたセキュリティ対策について注意喚起を行なった。相次ぐ不正アクセスによる情報漏えいを踏まえ、企業・組織に対策の点検や見直しを呼びかけている。",
+      "excerpt": "映画「デューン 砂の惑星PART3」が中国で正式公開前から話題を呼んでいる。ただ、映画の製作陣が期待していた理由ではなさそうだ。 ドゥニ・ビルヌーブ監督も出席する見通しだった来週のプレミア上映会が19日、突如中止になった。一般公開を月末に控え、今週末に予定されていた複数の先行上映も取りやめとなったが、理由について映画館や配給会社からはほとんど説明がない。 ただ、中国のSNS上のファンの間では、ある説が浮上...",
+      "explore": false
+    },
+    {
+      "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+      "ja_title": null,
+      "url": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/",
+      "source": "electrek.co",
+      "source_id": "electrek-co",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-19T14:40:00Z",
+      "score": 0.7712,
+      "distance": 0.7671,
+      "interest": 0.7754,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet i",
+      "explore": false
+    },
+    {
+      "title": "Why Tonga Is Betting on Underwater Volcano Power",
+      "ja_title": null,
+      "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+      "source": "spectrum.ieee.org",
+      "source_id": "spectrum-ieee-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-18T14:00:01Z",
+      "score": 0.7706,
+      "distance": 0.7597,
+      "interest": 0.7815,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders a",
+      "explore": false
+    },
+    {
+      "title": "ピーナッツくん、話題の即興ラップバトルサイトに参戦　ネットの猛者たちにまさかの連敗",
+      "ja_title": null,
+      "url": "https://kai-you.net/article/97483",
+      "source": "kai-you.net",
+      "source_id": "kai-you-net",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-18T02:50:00Z",
+      "score": 0.7705,
+      "distance": 0.7564,
+      "interest": 0.7846,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "VTuber／ラッパーのオシャレになりたい！ピーナッツくんが、インターネット上で話題を呼んでいる即興ラップバトルサービス「RAP BATTLE MATCH」に参戦した。12月18日（金）、YouTubeチャンネル「ぽんぽこちゃんねる」にその模様を収録した動画を公開。ラッパーとして数々の音楽フェスに出演し、MCバトルへの出場経験もあるピーナッツくん。そのキャリアはたしかなもので、ラップスキルの高さについても業界関係者も舌を巻くほど。ヒップホップシーンで数々の経験を積んできたピーナッツくん。自信満々...",
+      "explore": false
+    },
+    {
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "ja_title": null,
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "source": "Zenn",
+      "source_id": "zenn",
+      "tags": [
+        "ja",
+        "tech",
+        "tools"
+      ],
+      "published": "2026-12-18T04:25:45Z",
+      "score": 0.77,
+      "distance": 0.7569,
+      "interest": 0.7831,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒度になっている タスクが常に100個ほど溜まっており、複数の実装やレビュー依頼を並列でさばかなければならない こうした「情報過多」かつ「高並列」な状況に対して、少しでも負荷を下げて耐えるために自分がやっていることをまとめました。 まずベースにあるのは、生成された情報を自",
+      "explore": false
+    },
+    {
+      "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+      "ja_title": null,
+      "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+      "source": "blog.jim-nielsen.com",
+      "source_id": "blog-jim-nielsen-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-17T19:00:00Z",
+      "score": 0.7692,
+      "distance": 0.7541,
+      "interest": 0.7844,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Here’s Dave Rupert on episode 744 of The ShopTalk Show : I landed 30 PRs in one week with agents. Sounds like a huge flex, right? It was stressful dude! I’m so wiped by it. There’s a cost to it, and I just think if we’re not honest about it, the whole thing is stupid. Love that a",
+      "explore": false
+    },
+    {
+      "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解 - Qiita",
+      "ja_title": null,
+      "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05",
+      "source": "はてブ · テクノロジー新着",
+      "source_id": "hatena-it",
+      "tags": [
+        "ja",
+        "tech"
+      ],
+      "published": "2026-12-19T06:06:31Z",
+      "score": 0.769,
+      "distance": 0.7645,
+      "interest": 0.7735,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? この記事自体を証明する「依存ゼロ・ビルドゼロ（単一 index.html 6KB）」の比較シミュレータ： https://npulsar-droid.github.io/qiita-advent-media-2026/nobuild_vanilla_js_lab...",
+      "explore": false
+    },
+    {
+      "title": "Why Elastic gives its AI a self-learning map before it investigates an alert",
+      "ja_title": null,
+      "url": "https://thenewstack.io/elastic-ai-sre-alerts/",
+      "source": "thenewstack.io",
+      "source_id": "thenewstack-io",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-17T16:30:00Z",
+      "score": 0.769,
+      "distance": 0.7533,
+      "interest": 0.7847,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Companies want so-called 10x employees;&#160;that is to say, workers who are empowered by AI to handle multiple times the work The post Why Elastic gives its AI a self-learning map before it investigates an alert appeared first on The New Stack .",
+      "explore": false
+    },
+    {
+      "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
+      "ja_title": null,
+      "url": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
+      "source": "csoonline.com",
+      "source_id": "csoonline-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T17:32:44Z",
+      "score": 0.7689,
+      "distance": 0.7465,
+      "interest": 0.7912,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "OpenAI has described an exploitation technique in which an attacking AI model examines a target system while an exploit is running and changes its approach based on information returned from the target. The company calls the method dynamic weird machine programming. “Some vulnera",
+      "explore": false
+    },
+    {
+      "title": "Why catharsis isn’t the answer to anger",
+      "ja_title": null,
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "source": "psyche.co",
+      "source_id": "psyche-co",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T11:00:00Z",
+      "score": 0.7684,
+      "distance": 0.7446,
+      "interest": 0.7921,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+      "explore": false
+    },
+    {
+      "title": "datasette 1.0a49",
+      "ja_title": null,
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "simonwillison.net",
+      "source_id": "simonwillison-net",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-16T05:30:37Z",
+      "score": 0.7683,
+      "distance": 0.7429,
+      "interest": 0.7937,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also feature",
       "explore": false
     }
   ]
