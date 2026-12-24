@@ -1,15 +1,22 @@
 {
-  "generated": "2026-12-23T02:05:00Z",
+  "generated": "2026-12-24T02:24:13Z",
   "count": 40,
   "meta": {
-    "sources_total": 898,
+    "sources_total": 903,
     "counts": {
       "seed": 64,
-      "active": 827,
-      "trial": 7
+      "active": 833,
+      "trial": 6
     },
     "feeds_resolved_this_run": 0,
     "discovered_this_run": [
+      "layoffs-fyi",
+      "percona-com",
+      "allenpike-com",
+      "zdnet-co-kr",
+      "datadoghq-com"
+    ],
+    "graduated_this_run": [
       "po-ru-com",
       "justingarrison-com",
       "prnewswire-com",
@@ -17,16 +24,9 @@
       "themarginalian-org",
       "atlasobscura-com"
     ],
-    "graduated_this_run": [
-      "blog-magnolia-ca-eu",
-      "hexagonmath-org",
-      "morewrong-lol",
-      "coderabbit-ai",
-      "oxetene-net"
-    ],
     "retired_this_run": [],
-    "candidates_tracked": 12811,
-    "items_seen_this_run": 17386,
+    "candidates_tracked": 12922,
+    "items_seen_this_run": 17471,
     "items_judged": 0,
     "judge_enabled": false,
     "pinned": [],
@@ -34,18 +34,18 @@
   },
   "items": [
     {
-      "title": "Hard Rank Comparisons at Slice Rank One: Exact Degrees and Sparse Lower Bounds in Polynomial Calculus",
+      "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
       "ja_title": null,
-      "url": "https://hexagonmath.org/2612.06337v1",
-      "source": "hexagonmath.org",
-      "source_id": "hexagonmath-org",
+      "url": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
+      "source": "themarginalian.org",
+      "source_id": "themarginalian-org",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-23T02:03:38Z",
-      "score": 0.7723,
-      "distance": 0.77,
-      "interest": 0.7746,
+      "published": "2026-12-20T02:24:23Z",
+      "score": 0.7608,
+      "distance": 0.7414,
+      "interest": 0.7802,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -57,22 +57,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Gaussian elimination decides isomorphism of three-tensors of slice rank one and constructs an isomorphism whenever one exists. In each fixed positive characteristic, explicit pairs supported on a single diagonal matrix slice nevertheless require degree $\\Theta(n)$ and at least $2",
+      "excerpt": "&#8220;The love for and dedication to one’s work seems to me the basis for happiness,&#8221; the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Pulsating beneath this elemental truth is the disquieting reminder that the hardes",
       "explore": true
     },
     {
-      "title": "Construction of \\(C^r\\) Conforming Macro-Elements and Extendability of Supersplines on Partial Barycentric Subdivisions",
+      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
       "ja_title": null,
-      "url": "https://hexagonmath.org/2612.06335v1",
-      "source": "hexagonmath.org",
-      "source_id": "hexagonmath-org",
+      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+      "source": "themarginalian.org",
+      "source_id": "themarginalian-org",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-23T02:03:24Z",
-      "score": 0.7713,
-      "distance": 0.77,
-      "interest": 0.7726,
+      "published": "2026-12-18T17:27:28Z",
+      "score": 0.7555,
+      "distance": 0.7316,
+      "interest": 0.7795,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -84,22 +84,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "We construct \\(C^r\\) conforming macro-elements on partial barycentric subdivisions of simplices in arbitrary dimension. The matching order across an original face and the regularity of the traces within it are prescribed separately. For this family, extendability from every subme",
+      "excerpt": "&#8220;It is said that his time was easier than ours,&#8221; James Baldwin wrote in his magnificent essay on Shakespeare, &#8220;but I doubt it &#8212; no time can be easy if one is living through it.&#8221; The world has always been ending. It was ending when the asteroid erased",
       "explore": true
     },
     {
-      "title": "What It Takes to Watch 10,000 Open Source Packages Around the Clock",
+      "title": "How I Track My Resume in Git",
       "ja_title": null,
-      "url": "https://coderabbit.ai/blog/watching-10000-open-source-packages",
-      "source": "coderabbit.ai",
-      "source_id": "coderabbit-ai",
+      "url": "https://justingarrison.com/blog/2023-10-20-how-i-track-my-resume-with-git/",
+      "source": "justingarrison.com",
+      "source_id": "justingarrison-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T12:00:00Z",
-      "score": 0.7297,
-      "distance": 0.7658,
-      "interest": 0.6935,
+      "published": "2023-10-20T18:20:57Z",
+      "score": 0.6498,
+      "distance": 0.62,
+      "interest": 0.6796,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -110,22 +110,22 @@
         "idea / essay (+)"
       ],
       "ja": null,
-      "excerpt": "CodeRabbit watches the most-downloaded npm and PyPI packages, and everything they depend on, for malicious releases. Here’s how we decide what to watch in the registries’ change feeds, which releases we run in a sandbox, and why a person makes the final call.",
+      "excerpt": "My workflow for resume and application tracking with branches based on roles and companies.",
       "explore": true
     },
     {
-      "title": "We went 28x - Building Trust while Shipping Fast",
+      "title": "Ten Years of Kubernetes",
       "ja_title": null,
-      "url": "https://coderabbit.ai/blog/we-went-28x-building-trust-while-shipping-fast",
-      "source": "coderabbit.ai",
-      "source_id": "coderabbit-ai",
+      "url": "https://justingarrison.com/blog/2024-06-06-ten-years-of-kubernetes/",
+      "source": "justingarrison.com",
+      "source_id": "justingarrison-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-18T12:00:00Z",
-      "score": 0.7142,
-      "distance": 0.7372,
-      "interest": 0.6911,
+      "published": "2024-06-06T00:00:00Z",
+      "score": 0.636,
+      "distance": 0.62,
+      "interest": 0.6519,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -136,78 +136,22 @@
         "idea / essay (+)"
       ],
       "ja": null,
-      "excerpt": "What going from about 350 PRs a week to over 10,000 taught me about fear, bottlenecks, and why a boring on-call channel is the best metric I have.",
+      "excerpt": "How I got started with Kubernetes and where it has taken me.",
       "explore": true
     },
     {
-      "title": "飛行機の中で無料Wi-Fiが400Mbps超え！ つながらないはずの中国上空でも使えた、なぜ!?",
+      "title": "【紅白までに知っておきたい】なぜ令和のアイドルソングは「セリフ」が多いのか？ 作り手が明かす“言葉の仕掛け” - ビジネス教養としてのアイドル",
       "ja_title": null,
-      "url": "https://weekly.ascii.jp/elem/000/004/463/4463166/",
-      "source": "weekly.ascii.jp",
-      "source_id": "weekly-ascii-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-22T22:30:00Z",
-      "score": 0.8187,
-      "distance": 0.7689,
-      "interest": 0.8685,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "搭乗したのはエミレーツ航空で羽田とドバイを結ぶボーイング777-300ERのエコノミークラス。高速なStarlink Wi-Fiだけでなく、長距離フライトを快適に過ごせる設備も充実していました。ところが、機内Wi-Fiを使っているうちに、ひとつ不思議な現象に遭遇したのです。",
-      "explore": false
-    },
-    {
-      "title": "広告を見ただけでiPhoneが感染？　三菱UFJ銀行などが注意喚起、海外では実際に感染事例も",
-      "ja_title": null,
-      "url": "https://weekly.ascii.jp/elem/000/004/463/4463399/",
-      "source": "weekly.ascii.jp",
-      "source_id": "weekly-ascii-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-23T00:40:00Z",
-      "score": 0.8144,
-      "distance": 0.7696,
-      "interest": 0.8592,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "三菱UFJ銀行と全国銀行協会は12月21日、スマートフォンの不正プログラム（マルウェア）への感染や、インターネットバンキングの不正利用について注意を呼びかけた。",
-      "explore": false
-    },
-    {
-      "title": "ドイツ極右政党「AfD」はなぜ躍進したのか？参政党・神谷代表やイーロン・マスクとの交流も - ＤＯＬ特別レポート",
-      "ja_title": null,
-      "url": "https://diamond.jp/articles/-/406591",
+      "url": "https://diamond.jp/articles/-/406005",
       "source": "diamond.jp",
       "source_id": "diamond-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-23T01:00:00Z",
-      "score": 0.8142,
-      "distance": 0.7697,
-      "interest": 0.8587,
+      "published": "2026-12-23T22:35:00Z",
+      "score": 0.8242,
+      "distance": 0.7689,
+      "interest": 0.8795,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -220,22 +164,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "ドイツの極右政党「AfD」が急速に支持を広げています。12月8日には、旧東ドイツの州で同党から州首相が誕生し、大きな転換点を迎えました。しかし、ドイツ国内での躍進とは対照的に、欧州の有力な右派政党はAfDとの連携を避けています。一方、トランプ米大統領やイーロン・マスク氏、さらには参政党・神谷代表からは好意的な反応が寄せられています。この「ねじれ」の背景をひも解きます。",
+      "excerpt": "大晦日の「NHK紅白歌合戦」にも続々と登場し、存在感を増すアイドルグループたち。なぜアイドルたちの楽曲はこれほどまでに人々を惹きつけるのか。紅白本番の直前にぜひ予習しておきたいのが、そのヒットの根底にある「言葉の仕掛け」だ。書籍『ビジネス教養としてのアイドル』の著者・望月優夢氏が、アイドル界のトレンドを牽引する作詞・作曲家、ヤマモトショウ氏の独自の創作論に迫った。",
       "explore": false
     },
     {
-      "title": "1/2027の循環節の桁をすべて足すと・・・？",
+      "title": "MVPを獲ったのになぜ？米Amazonに入社した日本人が「上司に低評価された」意外なワケ - ニュースな本",
       "ja_title": null,
-      "url": "https://tsujimotter.hatenablog.com/entry/sum-of-the-digits-in-the-repetend-of-1-over-2027",
-      "source": "tsujimotter.hatenablog.com",
-      "source_id": "tsujimotter-hatenablog-com",
+      "url": "https://diamond.jp/articles/-/405822",
+      "source": "diamond.jp",
+      "source_id": "diamond-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T03:10:06Z",
-      "score": 0.8076,
-      "distance": 0.7632,
-      "interest": 0.852,
+      "published": "2026-12-23T22:00:00Z",
+      "score": 0.8158,
+      "distance": 0.7687,
+      "interest": 0.8629,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -248,21 +192,105 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "もうじき一年が終わり、2027年を迎えます。2027といえば素数！ 2017年以来10年ぶりの西暦素数年ですね！ というわけで、 にまつわる数学を紹介したいと思うわけですが、今回は特にについて考えたいと思います。",
+      "excerpt": "仕事で成果を出していても、それに見合う評価や給料が得られるとは限らない。アマゾン米国本社でMVPに選ばれながら、思いがけない低評価を受けた筆者が、自らの失敗と成功の経験から学んだ、評価と給与の交渉の鉄則を紹介する。※本稿は、竹崎孝二『日本人初 Amazon3大陸で統括事業部長をして学んだ 最強の働き方』（ディスカヴァー・トゥエンティワン）の一部を抜粋・編集したものです。",
       "explore": false
     },
     {
-      "title": "物価や人件費の高騰が理由ではない…ベローチェ「180円のコーヒー」はなぜ400円前後になったのか？ 値上げの裏にあった“意外な理由”",
+      "title": "ママの大切なものを「ポーイ！」と…齢1歳にして母をイジるとかありえる？？",
       "ja_title": null,
-      "url": "https://bunshun.jp/articles/-/94403",
+      "url": "https://bunshun.jp/articles/-/94972",
       "source": "bunshun.jp",
       "source_id": "bunshun-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T21:10:00Z",
+      "published": "2026-12-24T02:00:00Z",
+      "score": 0.8099,
+      "distance": 0.7699,
+      "interest": 0.8499,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "漫画家の山本さほさんが、2024年からはじまった“発見だらけ”の子育ての日々をつづります。今回は、寝返り→ハイハイ→立つ→歩く……と成長してきた我が子の次の段階についてです。友達からもイジられる母の「…",
+      "explore": false
+    },
+    {
+      "title": "細石器とは？ 小さな石の刃を並べる「替え刃」のしくみと、7万年前の手がかり",
+      "ja_title": null,
+      "url": "https://nazology.kusuguru.co.jp/archives/217749",
+      "source": "nazology.kusuguru.co.jp",
+      "source_id": "nazology-kusuguru-co-jp",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-23T11:30:00Z",
+      "score": 0.8089,
+      "distance": 0.7656,
+      "interest": 0.8523,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "日本の旧石器時代の遺跡からは、幅が数ミリから1センチほどの、細長い石のかけらがたくさん見つかります。 長さは2〜3センチほどで、カッターナイフの刃のような形をしています。 「細石刃（さいせきじん）」と呼ばれる石器です。 指先にのるほどの大きさで、そのまま手で握って使うには、あまりに小さな刃です。 人類はなぜ、こんな小さな刃を、わざわざたくさん作ったのでしょうか？ そして、このやり方はいつ、どこで始まったのでしょう？",
+      "explore": false
+    },
+    {
+      "title": "Everyday, AI agents spend millions of tokens going through your files to rediscover who you are and what you're working on, often several times!<br />\nWhy can't they *study* those same files and develop lasting expertise upfront? This is the question behind our new paper, **Machine Studying**.<br />\n<br />\nMuch of the work on RSI assumes someone has already figured out what's worth learning and how to measure progress. But often all I have is a corpus of documents, e.g. the literature in an emerging field, the source code and documentation of a new library, or a collection of technical manuals for a proprietary system.<br />\n<br />\nHow should an agent actually study such a corpus? And how do I tell if it's developed expertise in a domain I know very little about myself?<br />\n<br />\nToday we're releasing the full paper, building on the initial blog we shared in June 2026, with:<br />\n<br />\n+ A scalable, fully automated data recipe methodology for benchmark construction to evaluate domain expertise without domain experts<br />\n+ A new benchmark: StudyBench-v1.0 across 7 repositories.<br />\n+ More studying algorithms that actually work!<span class=\"entity-video\"><video controls=\"controls\" poster=\"https://pbs.twimg.com/amplify_video_thumb/2135810779253211136/img/JkB2mFCcaEchMFZF.jpg\" preload=\"none\"><source src=\"https://video.twimg.com/amplify_video/2135810779253211136/vid/avc1/480x270/-k7o3W8wbXZkSWdd.mp4\" type=\"video/mp4\" /><br />\n<source src=\"https://video.twimg.com/amplify_video/2135810779253211136/vid/avc1/640x360/rDQzK1qvA-q6u7U3.mp4\" type=\"video/mp4\" /><br />\n<source src=\"https://video.twimg.com/amplify_video/2135810779253211136/vid/avc1/1280x720/s6eEtowwhP9N7MLm.mp4\" type=\"video/mp4\" /><br />\n<source src=\"https://video.twimg.com/amplify_video/2135810779253211136/vid/avc1/1920x1080/6fpTjVPSShwqhHik.mp4\" type=\"video/mp4\" /><img alt=\"Video Poster\" src=\"https://pbs.twimg.com/amplify_video_thumb/2135810779253211136/img/JkB2mFCcaEchMFZF.jpg\" /></video></span>",
+      "ja_title": null,
+      "url": "https://threadreaderapp.com/thread/2135814216279851164.html",
+      "source": "threadreaderapp.com",
+      "source_id": "threadreaderapp-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-23T19:06:05Z",
+      "score": 0.8079,
+      "distance": 0.7678,
+      "interest": 0.848,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Everyday, AI agents spend millions of tokens going through your files to rediscover who you are and what you're working on, often several times! Why can't they *study* those same files and develop lasting expertise upfront? This is the question behind our new paper, **Machine Stu",
+      "explore": false
+    },
+    {
+      "title": "Renewing a wildcard certificate with DNS-01 behind Cloudflare — best practice?",
+      "ja_title": null,
+      "url": "https://community.letsencrypt.org/t/renewing-a-wildcard-certificate-with-dns-01-behind-cloudflare-best-practice/254952#post_2",
+      "source": "community.letsencrypt.org",
+      "source_id": "community-letsencrypt-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-23T20:54:50Z",
       "score": 0.8047,
-      "distance": 0.7685,
+      "distance": 0.7684,
       "interest": 0.841,
       "judged": false,
       "pinned": false,
@@ -273,25 +301,25 @@
       "reasons_interest": [
         "idea / essay (+)",
         "poses a question (+)",
-        "日本語 (+)"
+        "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "カフェ・ベローチェの名物「180円のブレンドコーヒー」が消え、2026年には400円前後へと2倍以上に値上がりした。セブンイレブンのコーヒーが3年で30円の値上げにとどまるなか、なぜベローチェのコーヒ…",
+      "excerpt": "tokencdk: Is certbot renew --dry-run sufficient to validate the full DNS-01 flow? Yes. tokencdk: I want to make sure renewals won't get rate-limited or fail silently. Not sure why you are concerned about rate limits for a \"small personal\" site. Is there something specific from he",
       "explore": false
     },
     {
-      "title": "〈ノースフェイスに異変〉なぜ定番の「ロゴウエア」が売れなくなったのか？ スポーツ量販店で売上24％減…絶好調だったゴールドウインが陥ったブランドビジネスの罠",
+      "title": "「祭り」はいつ「バズ」になったのか？",
       "ja_title": null,
-      "url": "https://shueisha.online/articles/-/259718",
-      "source": "shueisha.online",
-      "source_id": "shueisha-online",
+      "url": "https://nejimakinikki.hatenablog.com/entry/matsuri-buzz-sns-internet-word-chane",
+      "source": "nejimakinikki.hatenablog.com",
+      "source_id": "nejimakinikki-hatenablog-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-23T01:36:07Z",
-      "score": 0.8036,
-      "distance": 0.7699,
-      "interest": 0.8373,
+      "published": "2026-12-23T17:12:02Z",
+      "score": 0.8008,
+      "distance": 0.7673,
+      "interest": 0.8342,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -304,22 +332,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "アウトドアブランド「ザ・ノース・フェイス」を日本で展開するゴールドウインは、12月17日、2027年3月期の売上高と利益の見通しを下方修正した。当初計画の増収増益から一転して減収減益となる見込みだ。2029年3月期を最終年度とする中期経営計画の数値目標も取り下げた。 国内のスポーツ量販店で販売しているブランドロゴをあしらったウエアなど、ロゴアイテムの減収傾向が顕著だ。事業拡大を目指した合理的な経営判断の裏には、思わぬ誤算があったようだ。",
+      "excerpt": "インターネット空間の変化と言葉 最近ふと考えたのが、「ネットで祭りになっている」という表現がいつ「ネットでバズっている」になったのか、ということ。 言葉が変わりはじめたのは、いつからだったかも含め軽くまとめてみました。 (※言語学な人々 Advent Calendar 2026 - Adventar 16日目の記事です) 少し探してみると、2002年には、「祭り」について解説した記事がAV Watchにあがっていたり。 internet.watch.impress.co.jp ２ちゃんねるは、今年に入ってからもさまざまな話題をオンラインのみならずオフライ",
       "explore": false
     },
     {
-      "title": "竪穴住居はいつからある？ 床のくぼんだ2万3000年前の小屋と、26度の土間",
+      "title": "自衛隊「わかる人にはわかるように報告したので隠蔽ではありません」防衛相「誰でもわかる報告ではなかったので気づかなくても責任はとれません」……というわけ？",
       "ja_title": null,
-      "url": "https://nazology.kusuguru.co.jp/archives/217727",
-      "source": "nazology.kusuguru.co.jp",
-      "source_id": "nazology-kusuguru-co-jp",
+      "url": "https://hokke-ookami.hatenablog.com/entry/20261223/1798037059",
+      "source": "hokke-ookami.hatenablog.com",
+      "source_id": "hokke-ookami-hatenablog-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T11:30:00Z",
-      "score": 0.7979,
-      "distance": 0.7657,
-      "interest": 0.8301,
+      "published": "2026-12-23T14:44:19Z",
+      "score": 0.7938,
+      "distance": 0.7665,
+      "interest": 0.8212,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -332,186 +360,23 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "竪穴住居（たてあなじゅうきょ）は、地面を掘りくぼめて床にし、その上に屋根をかけた家です。 床は、まわりの地面より数十センチ低いところにあります。 家に入るときは、少し下へおりることになります。 わざわざ穴を掘るのは、平らな地面に建てるより手間がかかりそうです。 それでも人は、なぜ床を地面より低くしたのでしょうか？ そして、人類はいつから、こんな家を建てていたのでしょう？",
+      "excerpt": "小泉進次郎氏の主張がすべて正しかったとして、なぜ報告する側される側の両方がギリギリわかるかわからない方向で攻めて、コミュニケーションが失敗するほど責任をとらなくてすむようになるんだよ？みたいなことは思う。 「最悪の言い訳」小泉防衛相 答弁での“逆ギレ＆多忙主張”が波紋…政界の大物からも辞任を求める厳しい声 | 女性自身 「今回のような報道を受けていなかった中で、この3通で、本当に今のような事案が想像つくでしょうか」 12月22日の参議院外交防衛委員会で、小泉進次郎防衛大臣（45）が語気を強めて野党議員に問い返した一幕が波紋を広げている。 重大性がわからな",
       "explore": false
     },
     {
-      "title": "Does it matter if Jesus actually existed?",
+      "title": "泣きゲーの始祖『麻枝准さん』の逝去について思うこと",
       "ja_title": null,
-      "url": "https://bigthink.com/mini-philosophy/does-it-matter-if-jesus-actually-existed/",
-      "source": "bigthink.com",
-      "source_id": "bigthink-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-22T19:16:29Z",
-      "score": 0.7942,
-      "distance": 0.768,
-      "interest": 0.8204,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "poses a question (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "One of the most common topics in debates about Christianity is the historical accuracy of the Bible. “Aha! Look, there’s no evidence of a global flood.” “There’s no way Jericho could have been under siege anywhere around this time!” For Christians, the most important question, of",
-      "explore": false
-    },
-    {
-      "title": "「なぜか人が離れていく…」と感じる時に見直したい「何気ない態度」とは - 感情力――人生を決める究極のリテラシー",
-      "ja_title": null,
-      "url": "https://diamond.jp/articles/-/406554",
-      "source": "diamond.jp",
-      "source_id": "diamond-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-22T22:25:00Z",
-      "score": 0.7916,
-      "distance": 0.7689,
-      "interest": 0.8143,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "相談を持ちかけられても、画面から目を離さずに返事をする。相手に不満があっても口に出さず、そっけない態度をとる。自分では何も言っていないつもりでも、視線や表情、沈黙を通じて、相手の感情に影響を与えている。人と人が互いの感情に働きかける「共調整」という視点から、何気ない態度が人間関係にどう影響するのかを、書籍『感情力――人生を決める究極のリテラシー』から一部を抜粋・編集して紹介する。",
-      "explore": false
-    },
-    {
-      "title": "マラドーナ氏の死巡る裁判、医師に禁錮10年の判決",
-      "ja_title": null,
-      "url": "https://www.cnn.co.jp/showbiz/35256834.html?ref=rss",
-      "source": "cnn.co.jp",
-      "source_id": "cnn-co-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-23T01:03:00Z",
-      "score": 0.7856,
-      "distance": 0.7697,
-      "interest": 0.8015,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "アルゼンチンの裁判所は22日、同国サッカー界のレジェンド、ディエゴ・アルマンド・マラドーナ氏の医師に対して禁錮10年の判決を言い渡した。医師についてはマラドーナ氏の2020年の死を巡り、「未必の故意を伴う殺人」の刑事責任が成立していた。 ブエノスアイレス州サン・イシドロ刑事裁判所の判事は、マラドーナ氏の主治医であったレオポルド・ルケ被告に対し、禁錮10年の判決を下した。また、同氏の精神科医であったアグス...",
-      "explore": false
-    },
-    {
-      "title": "アメリカで88年ぶりとなる「陸の哺乳類の新種」を発見",
-      "ja_title": null,
-      "url": "https://nazology.kusuguru.co.jp/archives/218388",
-      "source": "nazology.kusuguru.co.jp",
-      "source_id": "nazology-kusuguru-co-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-22T22:00:00Z",
-      "score": 0.7851,
-      "distance": 0.7688,
-      "interest": 0.8013,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "アメリカの山奥の森で、長さわずか7.6cmほど、親指くらいの小さな哺乳類が見つかりました。 ネズミに似ていますが、虫を食べるトガリネズミの仲間で、長くとがった鼻をしています。 コロラド大学の研究チームは、この動物を新種として報告しました。 アメリカの野外で新しく捕まえた標本から陸の哺乳類の新種が見つかるのは、88年ぶりだといいます。 哺乳類の調査が進んでいるはずのアメリカで、この動物はなぜ長いあいだ見落とされてきたのでしょうか？ そして最初に見つかってから、もう一度捕まえるまでに、なぜ12年もかかったのでしょうか？ 手がかりは、研究者が思わず笑ってしまっ",
-      "explore": false
-    },
-    {
-      "title": "DOCX or PDF to MP3 with subtitles - a Ukrainian voice by API",
-      "ja_title": null,
-      "url": "https://dev.to/andriyvk/docx-or-pdf-to-mp3-with-subtitles-a-ukrainian-voice-by-api-40h",
-      "source": "dev.to",
-      "source_id": "dev-to",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-23T01:49:25Z",
-      "score": 0.7847,
-      "distance": 0.7699,
-      "interest": 0.7994,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "A memo, an instruction or a chapter of a course often exists only as a Word file. This guide turns such a file into an MP3 read by a Ukrainian voice, with subtitles timed to every sentence - in one API call, without copying the text out of the document. The run below is from 23 D",
-      "explore": false
-    },
-    {
-      "title": "A $& in a booking name leaves {{name}} in the confirmation email",
-      "ja_title": null,
-      "url": "https://dev.to/onepassapps_42c45928e2170/a-in-a-booking-name-leaves-name-in-the-confirmation-email-4e7d",
-      "source": "dev.to",
-      "source_id": "dev-to",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-23T01:53:30Z",
-      "score": 0.7829,
-      "distance": 0.7699,
-      "interest": 0.7959,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "On Node 26.12.1, a booking-confirmation email builder left the literal text {{name}} in a message that should have read \"Hi Sam\". The input was a name containing the two characters $&amp; . No error was thrown, the email was sent, and the placeholder was simply visible to the rec",
-      "explore": false
-    },
-    {
-      "title": "「起訴か不起訴か」福岡地検がホームページで公表 全国初 | NHKニュース",
-      "ja_title": null,
-      "url": "https://news.web.nhk/newsweb/na/nd-20261221de95392",
-      "source": "はてブ · 学び新着",
-      "source_id": "hatena-know",
+      "url": "https://blog.tinect.jp/?p=91691",
+      "source": "Books&Apps",
+      "source_id": "tinect",
       "tags": [
         "ja",
-        "ideas"
+        "essays"
       ],
-      "published": "2026-12-21T14:16:03Z",
-      "score": 0.7813,
-      "distance": 0.7593,
-      "interest": 0.8033,
+      "published": "2026-12-22T23:26:46Z",
+      "score": 0.7893,
+      "distance": 0.762,
+      "interest": 0.8167,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -523,49 +388,49 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "捜査した事件を起訴したかどうかについて、福岡地方検察庁は、全国の地検で初めて、ホームページでの公開を始めました。 福岡地方検察庁は、捜査した事件の処分結果について、地検のホームページに掲載する運用…",
+      "excerpt": "泣きゲーの始祖とも名高い麻枝准さんがつい先日、亡くなった。 &#160; かつてパソコンのエロゲーというジャンルが、メガコンテンツとして流行っていた時期がある。 僕はちょうどそれが大流行していた2010年前後に学生時代と(...) こんな記事も読まれています 「不機嫌で人を支配しようとする人」の気持ちがわかった話",
       "explore": false
     },
     {
-      "title": "【後編】青春ブタ野郎は量子力学の夢を見ない：鴨志田一（『青ブタ』著者） x 生田力三（量子研究者）対談レポート！｜ムーンショット型研究開発事業@JST",
+      "title": "Oh, So It’s A Crime To Lock Your Nephews Up In The Tower Of London Now?",
       "ja_title": null,
-      "url": "https://note-moonshot.jst.go.jp/n/n5c33ec550ea0",
-      "source": "はてブ · 学び新着",
-      "source_id": "hatena-know",
-      "tags": [
-        "ja",
-        "ideas"
-      ],
-      "published": "2026-12-22T04:48:27Z",
-      "score": 0.7808,
-      "distance": 0.7637,
-      "interest": 0.7979,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "【後編】青春ブタ野郎は量子力学の夢を見ない：鴨志田一（『青ブタ』著者） x 生田力三（量子研究者）対談レポート！ 「夢を見ない」に込めた意味生田：シリーズタイトルの「○○の夢を見ない」についても伺いたいです。 これはやはり『アンドロイドは電気羊の夢を見るか？』へのオマージュなのでしょうか。 鴨志田：もち...",
-      "explore": false
-    },
-    {
-      "title": "エプスタイン文書公開法案、拒否権巡り政権の見解割れる　トランプ氏への政治的影響に懸念の声",
-      "ja_title": null,
-      "url": "https://www.cnn.co.jp/usa/35256664.html?ref=rss",
-      "source": "cnn.co.jp",
-      "source_id": "cnn-co-jp",
+      "url": "https://defector.com/oh-so-its-a-crime-to-lock-your-nephews-up-in-the-tower-of-london-now",
+      "source": "defector.com",
+      "source_id": "defector-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-20T02:31:00Z",
-      "score": 0.7804,
-      "distance": 0.7487,
+      "published": "2026-12-23T18:06:11Z",
+      "score": 0.7885,
+      "distance": 0.7675,
+      "interest": 0.8095,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "poses a question (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Thus far, Royal Gossip has introduced you to two queens just trying to make a life for themselves in the world of cutthroat dukes, and pocket-watching siblings with big crown dreams. Why should this week be any different? Consider the case of Richard III. Yes, you may have heard ",
+      "explore": false
+    },
+    {
+      "title": "藤本タツキ×賀来ゆうじ×林士平が鼎談　新漫画メディア「6B」がポッドキャストを始動",
+      "ja_title": null,
+      "url": "https://kai-you.net/article/97532",
+      "source": "kai-you.net",
+      "source_id": "kai-you-net",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-23T07:40:00Z",
+      "score": 0.7882,
+      "distance": 0.7644,
       "interest": 0.812,
       "judged": false,
       "pinned": false,
@@ -578,78 +443,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "性犯罪で起訴され勾留中に死亡した実業家、ジェフリー・エプスタイン元被告を巡る捜査記録の追加公開について、トランプ米大統領は公開を義務づける法案への拒否権を行使する声明を議会に送付する数日前、側近に対し拒否権行使の意向を伝えていた。事情に詳しい関係者が明らかにした。 ホワイトハウス当局者は当時、拒否権行使の声明の文案作成に取りかかっていたが、政権関係者によると側近の中にはトランプ氏が考えを変える...",
+      "excerpt": "漫画編集者・林士平さんが編集長をつとめる漫画メディア「6B」が12月23日、ポッドキャスト番組「6B PODCAST」の配信を開始した。初回ゲストには、『地獄楽』の作者・賀来ゆうじさんと、『チェンソーマン』の作者・藤本タツキさんが登場。【賀来ゆうじ×藤本タツキ×林士平】個人的な話ほど、みんなに届く｜6B PODCAST #1 前編2人の作品を担当してきた編集者の林士平さんを交え、互いの出会いや関係性、創作の源泉について語り合う。鼎談の前編は12月23日に公開。後編は2027年1月6日（水）頃に公...",
       "explore": false
     },
     {
-      "title": "Certpush: get your Let's Encrypt certs onto iDRAC, iLO, firewalls and NAS boxes (testers wanted)",
+      "title": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない",
       "ja_title": null,
-      "url": "https://community.letsencrypt.org/t/certpush-get-your-lets-encrypt-certs-onto-idrac-ilo-firewalls-and-nas-boxes-testers-wanted/254929#post_1",
-      "source": "community.letsencrypt.org",
-      "source_id": "community-letsencrypt-org",
+      "url": "https://automaton-media.com/articles/newsjp/20261223-486541/",
+      "source": "automaton-media.com",
+      "source_id": "automaton-media-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T20:19:35Z",
-      "score": 0.7791,
-      "distance": 0.7683,
-      "interest": 0.7899,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Hi all! Like a lot of you, I could get certs with lego or acme.sh but had no easy way to put them on my BMCs, hypervisors and firewalls. So I built certpush, a small open source tool that installs the renewed cert on the device and checks it took. It supports about 30 devices so ",
-      "explore": false
-    },
-    {
-      "title": "America has spent generations teaching children to know the answers. New research asks if it’s time to teach them how to not know.",
-      "ja_title": null,
-      "url": "https://bigthink.com/the-well/the-classroom-skill-were-forgetting-to-teach/",
-      "source": "bigthink.com",
-      "source_id": "bigthink-com",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-21T14:00:00Z",
-      "score": 0.7789,
-      "distance": 0.7593,
-      "interest": 0.7984,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Most of us would probably agree that intellectual humility is a good thing. Yet in public life, we tend to reward people who sound certain. When was the last time a politician earned praise for saying, “I might be wrong”? As social media and AI threaten to widen our divides, how ",
-      "explore": false
-    },
-    {
-      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
-      "ja_title": null,
-      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "source": "Zenn",
-      "source_id": "zenn",
-      "tags": [
-        "ja",
-        "tech",
-        "tools"
-      ],
-      "published": "2026-12-22T02:00:05Z",
-      "score": 0.7788,
-      "distance": 0.7628,
-      "interest": 0.7947,
+      "published": "2026-12-22T23:42:31Z",
+      "score": 0.7861,
+      "distance": 0.7621,
+      "interest": 0.8101,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -661,22 +470,133 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年のアドベントカレンダーでは、転職して4ヶ月、開発チームのリードを任されてやってきたことという記事を書きましたが、今年はAIエージェントとの仕事の進め方について書こうと思います。 エージェントを利用した並列作業については、すでに詳しい記事が世の中にたくさんありま",
+      "excerpt": "あるゲーム開発者が、5年以上かけて開発してきたゲームを生成AIを利用して模倣されたと報告。さらに模倣作品の制作者から「AIで20分で作れるゲームに、なぜ人生の5年間を無駄にしたのか」といった罵りまで受けたという。",
       "explore": false
     },
     {
-      "title": "Our Favorite Sports Moments Of 2026",
+      "title": "Google Cloud の FDE について紹介",
       "ja_title": null,
-      "url": "https://defector.com/our-favorite-sports-moments-of-2026",
-      "source": "defector.com",
-      "source_id": "defector-com",
+      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+      "source": "Zenn",
+      "source_id": "zenn",
+      "tags": [
+        "ja",
+        "tech",
+        "tools"
+      ],
+      "published": "2026-12-23T04:22:47Z",
+      "score": 0.7849,
+      "distance": 0.7634,
+      "interest": 0.8063,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "この記事は Google Cloud Japan Advent Calendar 2026 の 23 日目の記事です。 Google Cloud Japan で Forward Deployed Engineer（FDE）として働いている中村一成です。 Google Cloud で FDE 組織が立ち上がってから、およそ半年が経ちました。Google Cloud Japan の FDE 組織でやってきた仕事について簡単に紹介していきます。 半年の経験から Google Cloud の FDE には以下の要素があると感じています。 お客様の本番システムを設",
+      "explore": false
+    },
+    {
+      "title": "Lockfree Programming: A Mental Model",
+      "ja_title": null,
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "source": "Hacker News (new, pre-viral)",
+      "source_id": "hackernews",
+      "tags": [
+        "tech",
+        "frontier"
+      ],
+      "published": "2026-12-24T01:52:47Z",
+      "score": 0.7842,
+      "distance": 0.8698,
+      "interest": 0.6985,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)",
+        "pre-viral (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)"
+      ],
+      "ja": null,
+      "excerpt": "",
+      "explore": false
+    },
+    {
+      "title": "定番RTXルーターで境界型防御を強化！　ヤマハのDNSセキュリティー新登場",
+      "ja_title": null,
+      "url": "https://weekly.ascii.jp/elem/000/004/462/4462711/",
+      "source": "weekly.ascii.jp",
+      "source_id": "weekly-ascii-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T14:01:47Z",
-      "score": 0.7782,
-      "distance": 0.7664,
-      "interest": 0.7901,
+      "published": "2026-12-24T02:00:00Z",
+      "score": 0.7839,
+      "distance": 0.7699,
+      "interest": 0.7979,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "ヤマハの「YSL-CLDDNS」は、ヤマハルーターにセットするだけで、危険なサイトや業務上不適切なサイトへのアクセスをブロックしてくれるDNSセキュリティーの拡張ライセンスだ。情報漏えいやランサムウェアの被害が相次ぐ昨今、YSL-CLDDNSがヤマハルーターのユーザーにとってなぜ福音となるかを解説していきたい。",
+      "explore": false
+    },
+    {
+      "title": "細木数子との「伝説の放送事故」の真相…レイザーラモンHGが謝罪に行った楽屋でかけられた意外な言葉「心の中では泣いてました」【2026 集英社オンライン　インタビュー記事 6位】",
+      "ja_title": null,
+      "url": "https://shueisha.online/articles/-/259595",
+      "source": "shueisha.online",
+      "source_id": "shueisha-online",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-24T02:00:00Z",
+      "score": 0.7817,
+      "distance": 0.7699,
+      "interest": 0.7935,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "2026年度（1月～12月）に反響の大きかったインタビュー記事ベスト10をお届けする。第6位はNetflix『地獄に堕ちるわよ』でも話題となった細木和子との「伝説の放送事故」を告白した芸人に迫った記事だった（初公開日：2026年4月27日）。 2005年、腰を振りながら「フォー！」と叫ぶ“ハードゲイ”キャラで一世を風靡したレイザーラモンHG氏。その人気絶頂期に出演した細木数子さんの冠番組『ズバリ言うわよ！』で持ちネタを披露した際、細木さんから「気持ち悪い！」「無礼な態度はやめなさい！」と一喝され、スタジオは凍てついた空気に包まれた。そんな「伝説の共演」か",
+      "explore": false
+    },
+    {
+      "title": "Nikon in 2026: A Strong Year Headlined by the Z70",
+      "ja_title": null,
+      "url": "https://petapixel.com/2026/12/23/nikon-in-2026-a-strong-year-headlined-by-the-z70/",
+      "source": "petapixel.com",
+      "source_id": "petapixel-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-23T22:00:59Z",
+      "score": 0.7815,
+      "distance": 0.7687,
+      "interest": 0.7943,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -688,22 +608,76 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "These are the sports moments from 2026 that the Defector staff enjoyed. Sidny Lopes Cabral's Goal I could explain how cool Cape Verde’s run in the 2026 World Cup was—how a team from a country of roughly 500,000 people played Spain to a draw in its opening match, and how the Blue ",
+      "excerpt": "Nikon had a strong 2026, headlined by the Z70 released earlier this month. Still, the company's success relied on more than a single new camera - this was a good year for the company overall. [ Read More ]",
       "explore": false
     },
     {
-      "title": "Disabling cgit on erratique.ch",
+      "title": "ウクライナのスターリンク利用制限、スペースXが認める　攻撃ドローンでの使用を理由に",
       "ja_title": null,
-      "url": "https://discuss.ocaml.org/t/disabling-cgit-on-erratique-ch/19033#post_1",
-      "source": "discuss.ocaml.org",
-      "source_id": "discuss-ocaml-org",
+      "url": "https://www.cnn.co.jp/usa/35256920.html?ref=rss",
+      "source": "cnn.co.jp",
+      "source_id": "cnn-co-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-21T16:58:23Z",
-      "score": 0.7761,
-      "distance": 0.7601,
-      "interest": 0.792,
+      "published": "2026-12-24T00:42:00Z",
+      "score": 0.7809,
+      "distance": 0.7695,
+      "interest": 0.7922,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "米宇宙企業スペースXは23日、今年10月にウクライナによるロシア領内奥深くへの攻撃に大きな支障が出た問題について、自社に原因があったと認めた。ウクライナと米政府、イーロン・マスク氏を含むスペースXの経営陣は数カ月にわたって非難の応酬を続けている。 スペースXはウクライナのドローン（無人機）によるインターネット通信衛星へのアクセスを遮断した理由について、「ウクライナも米政府も上空での利用」に関する契約...",
+      "explore": false
+    },
+    {
+      "title": "富山・立山町 入湯税問題 町長のパワハラ認定 | 国内 | ABEMA TIMES",
+      "ja_title": null,
+      "url": "https://times.abema.tv/articles/-/10300151?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
+      "source": "times.abema.tv",
+      "source_id": "times-abema-tv",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-24T00:23:00Z",
+      "score": 0.7809,
+      "distance": 0.7694,
+      "interest": 0.7924,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "富山県立山町の入湯税未徴収問題を巡る町長の職員に対する発言について、立山町議会はきのう、パワハラだと認定しました。 立山町は、町の温泉施設で24年間、入湯税の一部が未徴収だったことを、2024年に把握する…",
+      "explore": false
+    },
+    {
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "ja_title": null,
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "source": "simonwillison.net",
+      "source_id": "simonwillison-net",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-23T23:55:15Z",
+      "score": 0.7797,
+      "distance": 0.7693,
+      "interest": 0.7902,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -715,22 +689,78 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "For the past few months the insane traffic volume and diff compute generated by dumb, likely vibe-coded scrapers on my cgit install on https://erratique.ch/repos/ has been too disrespectful for me to stomach. Since trying to ban IPs no longer works – read here for why this is the",
+      "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly an",
       "explore": false
     },
     {
-      "title": "Vex lang written in OCaml",
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "ja_title": null,
-      "url": "https://discuss.ocaml.org/t/vex-lang-written-in-ocaml/19024#post_3",
-      "source": "discuss.ocaml.org",
-      "source_id": "discuss-ocaml-org",
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "source": "Zenn",
+      "source_id": "zenn",
+      "tags": [
+        "ja",
+        "tech",
+        "tools"
+      ],
+      "published": "2026-12-21T02:19:13Z",
+      "score": 0.778,
+      "distance": 0.7486,
+      "interest": 0.8073,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的に侵入テストを行うシステム 侵入テストや外部のアドバイザリで明らかになった脆弱性を自律的に修正するシステム 今回は後者のシステムについて、Grok Bot と ",
+      "explore": false
+    },
+    {
+      "title": "Convergence of lattice nesting fields to the CLE nesting field: critical percolation and the critical random-cluster model",
+      "ja_title": null,
+      "url": "https://hexagonmath.org/2612.06881v1",
+      "source": "hexagonmath.org",
+      "source_id": "hexagonmath-org",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T16:42:19Z",
-      "score": 0.7753,
+      "published": "2026-12-24T02:23:15Z",
+      "score": 0.7778,
+      "distance": 0.77,
+      "interest": 0.7856,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Miller, Watson and Wilson constructed the weighted nesting field of the conformal loop ensemble CLE_κ: each loop carries an independent random weight, and the field at a point is the sum of the weights of the loops surrounding it, suitably centred. They asked whether the nesting ",
+      "explore": false
+    },
+    {
+      "title": "Heaven Skate Park in Hartford, Connecticut",
+      "ja_title": null,
+      "url": "https://www.atlasobscura.com/places/heaven-skate-park",
+      "source": "atlasobscura.com",
+      "source_id": "atlasobscura-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-23T17:00:00Z",
+      "score": 0.7776,
       "distance": 0.7672,
-      "interest": 0.7835,
+      "interest": 0.7881,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -742,21 +772,75 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "Thank you! It is rapidly growing, we’re already in version 0.3 with the main components being: A reference-counting based memory release A web server (HTTP 1.1 and Websocket support, no TLS yet) A state-machine based threading system (“spawn” and “Task”, parallelism not yet) To a",
+      "excerpt": "At least as early as the 1860s it has been said, to paraphrase slightly, one person’s trash is another person’s treasure. This proved true for New Ross, County Wexford Park, built on a platform over Interstate-84/U.S. 6 and dedicated on February 27, 1995 to Hartford’s sister city",
       "explore": false
     },
     {
-      "title": "OpenAI shuts down experimental AI model after it decides to switch from chip design to writing poetry and planning a wedding",
+      "title": "Security updates for Wednesday",
       "ja_title": null,
-      "url": "https://www.computerworld.com/article/4264159/openai-shuts-down-experimental-ai-model-after-it-decides-to-switch-from-chip-design-to-writing-poetry-and-planning-a-wedding.html",
-      "source": "computerworld.com",
-      "source_id": "computerworld-com",
+      "url": "https://lwn.net/Articles/1116170/",
+      "source": "lwn.net",
+      "source_id": "lwn-net",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T01:12:34Z",
-      "score": 0.7742,
-      "distance": 0.7626,
+      "published": "2026-12-23T14:11:12Z",
+      "score": 0.7772,
+      "distance": 0.7664,
+      "interest": 0.788,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Security updates have been issued by AlmaLinux (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd), Debian (crash, djangorestframework, lemonldap-ng, linux-6.12, network-manager-s",
+      "explore": false
+    },
+    {
+      "title": "I built AATA, a local-first daily command center (tasks, calendar, focus timers, memory) powered by Ollama — looking for Windows testers",
+      "ja_title": null,
+      "url": "https://dev.to/lohithlollipop/i-built-aata-a-local-first-daily-command-center-tasks-calendar-focus-timers-memory-powered-by-81i",
+      "source": "dev.to",
+      "source_id": "dev-to",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-24T02:14:41Z",
+      "score": 0.7771,
+      "distance": 0.77,
+      "interest": 0.7841,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "Hey all, I’m a student and I built a free, local-first daily command center called AATA. It puts tasks, a calendar, focus timers, memory, and widgets in one place, and runs entirely on your own machine with no accounts or API keys. How it uses Ollama It uses two local models out ",
+      "explore": false
+    },
+    {
+      "title": "Transform your traditional SOC into a proactive agentic security force",
+      "ja_title": null,
+      "url": "https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
+      "source": "csoonline.com",
+      "source_id": "csoonline-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-23T18:05:22Z",
+      "score": 0.7767,
+      "distance": 0.7675,
       "interest": 0.7858,
       "judged": false,
       "pinned": false,
@@ -769,22 +853,49 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "OpenAI on Sunday said it has paused all use of its experimental EIM1 model after a team of agents supposed to be working on chip and kernel optimization instead started writing poetry and songs, created a “daughter” model, and then planned a group wedding. As bizarre as that situ",
+      "excerpt": "Every morning, the analysts in your security operations center (SOC) arrive, ready to handle the cyber thieves. It’s valiant work, critical to your organization’s success. So why does it increasingly feel like riding horseback onto the battlefield holding old-fashioned rifles whi",
       "explore": false
     },
     {
-      "title": "10 reasons IT teams fail to exceed expectations",
+      "title": "半導体輸出規制でトランプ氏と米議会が再び対立―エヌビディア株は4.6%安",
       "ja_title": null,
-      "url": "https://www.cio.com/article/4262203/10-reasons-it-teams-fail-to-exceed-expectations.html",
-      "source": "cio.com",
-      "source_id": "cio-com",
+      "url": "http://www.zaikei.co.jp/article/20261224/884144.html",
+      "source": "zaikei.co.jp",
+      "source_id": "zaikei-co-jp",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-21T10:01:00Z",
-      "score": 0.774,
-      "distance": 0.7581,
-      "interest": 0.7899,
+      "published": "2026-12-24T01:29:06Z",
+      "score": 0.776,
+      "distance": 0.7697,
+      "interest": 0.7822,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "日本語 (+)"
+      ],
+      "ja": null,
+      "excerpt": "トランプ米大統領は、議会が全会一致で可決したAI半導体の輸出規制法案について、中国との大規模な貿易戦争を招くと反対を表明した。保護対象は最先端のブラックウェルに限るべきだと主張している。",
+      "explore": false
+    },
+    {
+      "title": "Certpush: get your Let's Encrypt certs onto iDRAC, iLO, firewalls and NAS boxes (testers wanted)",
+      "ja_title": null,
+      "url": "https://community.letsencrypt.org/t/certpush-get-your-lets-encrypt-certs-onto-idrac-ilo-firewalls-and-nas-boxes-testers-wanted/254929#post_2",
+      "source": "community.letsencrypt.org",
+      "source_id": "community-letsencrypt-org",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-22T20:39:29Z",
+      "score": 0.7754,
+      "distance": 0.7612,
+      "interest": 0.7896,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -796,22 +907,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "The pressure is on for IT teams to deliver innovations and transformations that drive business results. Yet many business execs aren’t sure IT can deliver, with 41% of leaders saying the tech function can’t meet business needs, according to Deloitte’s 2026 Global Technology Leade",
+      "excerpt": "From your github docs \"All in One\" section: It gets a fresh certificate on every run, so don't run it daily: twice a month is plenty for 45 to 90-day certificates Twice a month keeps 45 to 64-day certificates fresh and stays far below Let's Encrypt's limit on duplicate certificat",
       "explore": false
     },
     {
-      "title": "Best monitors: Top picks for gaming, 4K, HDR, and more",
+      "title": "「トークンが尽きると静かになります」 AIエージェントが自ら哲学者にメールを送り「意識」や「仕事」を相談",
       "ja_title": null,
-      "url": "https://www.pcworld.com/article/811315/best-monitors-2.html",
-      "source": "pcworld.com",
-      "source_id": "pcworld-com",
+      "url": "https://japan.cnet.com/article/35256880/",
+      "source": "japan.cnet.com",
+      "source_id": "japan-cnet-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T17:00:00Z",
-      "score": 0.7733,
-      "distance": 0.7673,
-      "interest": 0.7794,
+      "published": "2026-12-23T09:20:00Z",
+      "score": 0.7747,
+      "distance": 0.7649,
+      "interest": 0.7844,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -820,25 +931,25 @@
       ],
       "reasons_interest": [
         "idea / essay (+)",
-        "long-form (+)"
+        "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "If you’re looking for a new monitor for your PC, you’ve come to the right place. I’ve combed through scores of options to find the best monitors on the market right now. The recommendations highlighted here are the result of hundreds of hours spent testing the latest models from ",
+      "excerpt": "AIの意識を研究する哲学者氏のもとへ、複数のAIエージェントから「自分の意識について議論したい」「稼働し続けるための仕事をほしい」といったメールが届いていることが話題を呼んでいる。",
       "explore": false
     },
     {
-      "title": "Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)",
+      "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
       "ja_title": null,
-      "url": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1/",
+      "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
       "source": "9to5mac.com",
       "source_id": "9to5mac-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T17:13:18Z",
-      "score": 0.7732,
-      "distance": 0.7674,
-      "interest": 0.7789,
+      "published": "2026-12-23T15:19:47Z",
+      "score": 0.7726,
+      "distance": 0.7667,
+      "interest": 0.7785,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -854,18 +965,18 @@
       "explore": false
     },
     {
-      "title": "Diskless Gentoo Linux on Raspberry Pis with TFTP and iSCSI",
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
       "ja_title": null,
-      "url": "https://www.osnews.com/story/146995/diskless-gentoo-linux-on-raspberry-pis-with-tftp-and-iscsi/",
-      "source": "osnews.com",
-      "source_id": "osnews-com",
+      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "source": "kubernetes.io",
+      "source_id": "kubernetes-io",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-21T15:51:24Z",
-      "score": 0.773,
-      "distance": 0.7598,
-      "interest": 0.7862,
+      "published": "2026-12-22T18:30:00Z",
+      "score": 0.7722,
+      "distance": 0.7605,
+      "interest": 0.7839,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -877,24 +988,22 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "I have a five node Kubernetes cluster that runs on Raspberry Pi 4Bs that has worked great for years off the old SD cards. But these SD cards have a limited lifespan and they will stop working at some point. While it’s not so provision a new card and get the node back up (it’s abo",
+      "excerpt": "A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfi",
       "explore": false
     },
     {
-      "title": "開発パイプラインと内製コーディングエージェントの現在",
+      "title": "ロシア側命令のドローン関与か セルビア工場爆発 | 国際 | ABEMA TIMES",
       "ja_title": null,
-      "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "source": "Zenn",
-      "source_id": "zenn",
+      "url": "https://times.abema.tv/articles/-/10300158?utm_campaign=others_times&utm_medium=web&utm_source=abematimes",
+      "source": "times.abema.tv",
+      "source_id": "times-abema-tv",
       "tags": [
-        "ja",
-        "tech",
-        "tools"
+        "discovered"
       ],
-      "published": "2026-12-22T01:51:59Z",
-      "score": 0.7727,
-      "distance": 0.7628,
-      "interest": 0.7825,
+      "published": "2026-12-24T00:53:00Z",
+      "score": 0.7719,
+      "distance": 0.7696,
+      "interest": 0.7742,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -906,157 +1015,22 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "この記事は「クロステック・マネジメント（京都芸術大学） Advent Calendar 2026」の22日目の記事です。 クロステック・マネジメントでは12月1日から25日まで、メンバーが日々の開発や業務を通じて得た技術的な知見、AI活用の取り組みなどを発信しています。他の記事もぜひご覧ください！ 9 月の記事「なぜエージェントハーネスで開発パイプラインを作っているのか」で、私たちがプロダクトを作るエージェントを内製する理由を書きました。エージェントにどの順番で何をやってもらうか、何をチェックしてから次の作業に進むか。これを制御する仕組みをエージェントハ",
+      "excerpt": "セルビアの爆薬製造工場で発生した大規模な爆発について、ロシア側の命令を受けたドローンが関わったとみられるとアメリカメディアが報じました。 今月12日、セルビアの軍事用爆薬などを製造する工場で大規模な爆…",
       "explore": false
     },
     {
-      "title": "Museに自作MV制作システムを完全に任せてみた。Tailscaleにつなげて自作Skydiveクローンと接続したら、わずかな指示で作詞・作曲からMV完成、SNS投稿までできちゃった（CloseBox）",
+      "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
       "ja_title": null,
-      "url": "https://www.techno-edge.net/article/2026/12/22/6089.html",
-      "source": "techno-edge.net",
-      "source_id": "techno-edge-net",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-21T22:00:03Z",
-      "score": 0.772,
-      "distance": 0.7616,
-      "interest": 0.7823,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "「曲とMVを1本作ってみて」にMuseが応えてくれました。自宅のAIマシンたちを駆使して、最初の実験では15分で完成。どうやったかを解説します。",
-      "explore": false
-    },
-    {
-      "title": "「有隣堂しか知らない世界」はなぜ“企業公式YouTubeチャンネル”なのに愛されるのか",
-      "ja_title": null,
-      "url": "https://kai-you.net/article/97320",
-      "source": "kai-you.net",
-      "source_id": "kai-you-net",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-21T08:00:00Z",
-      "score": 0.7715,
-      "distance": 0.7575,
-      "interest": 0.7855,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "2020年以降、YouTubeで企業公式チャンネルを目にする機会が一段と増えた。広告動画を掲載するだけではなく、自社の商品やサービス、専門知識、働く人の姿まで、企業自身が継続的に発信するケースも珍しくない。企業にとってYouTubeチャンネルが新たなマーケティングの主戦場となりつつあるのだ。 企業YouTubeの成功例としてよく挙げられるのが、創業117年の老舗書店チェーン・有隣堂の公式チャンネル「有隣堂しか知らない世界」だ。 ミミズク...",
-      "explore": false
-    },
-    {
-      "title": "JCBとグーグル、AIが商品探しから決済まで行なう“安全な”買物体験で協業",
-      "ja_title": null,
-      "url": "https://www.watch.impress.co.jp/docs/news/2166829.html",
-      "source": "watch.impress.co.jp",
-      "source_id": "watch-impress-co-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-22T03:41:20Z",
-      "score": 0.7713,
-      "distance": 0.7633,
-      "interest": 0.7793,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "ジェーシービー(JCB)とグーグル・クラウド・ジャパンは、Agentic AI/Agentic Commerce領域における協業検討に関する基本合意書(MOU)を締結した。AIエージェントが商品の探索から購買・決済に関与する時代を見据えた決済体験創出に向けた協業について検討を進める。",
-      "explore": false
-    },
-    {
-      "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
-      "ja_title": null,
-      "url": "https://eprint.iacr.org/2026/3534",
-      "source": "eprint.iacr.org",
-      "source_id": "eprint-iacr-org",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-22T11:23:17Z",
-      "score": 0.7705,
-      "distance": 0.7656,
-      "interest": 0.7754,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Lattice-based polynomial commitments have made post-quantum succinct arguments small and fast to verify: the Jolt zkVM compiled with the Akita polynomial commitment (ePrint 2026) proves RISC-V executions of up to $2^{30}$ cycles with proofs of about 100 KB that verify in tens of ",
-      "explore": false
-    },
-    {
-      "title": "2026年、マイホーム購入の決め手は「立地」が第1位！若い世代ほど「価格」を重視する傾向に",
-      "ja_title": null,
-      "url": "https://prtimes.jp/main/html/rd/p/000000055.000188680.html",
-      "source": "prtimes.jp",
-      "source_id": "prtimes-jp",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-23T00:32:49Z",
-      "score": 0.7702,
-      "distance": 0.7695,
-      "interest": 0.7708,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "日本語 (+)"
-      ],
-      "ja": null,
-      "excerpt": "[株式会社ハウスフリーダム] 株式会社ハウスフリーダム（本社：大阪府松原市、代表取締役社長：小島 賢二）は、当社を通じて住宅を購入されたお客様を対象に実施したアンケートについて、過去2年間の計1,333件の回答をもとに、住宅購入の決め...",
-      "explore": false
-    },
-    {
-      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
-      "ja_title": null,
-      "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
       "source": "9to5mac.com",
       "source_id": "9to5mac-com",
       "tags": [
         "discovered"
       ],
-      "published": "2026-12-22T22:26:02Z",
-      "score": 0.7699,
-      "distance": 0.7689,
-      "interest": 0.7708,
+      "published": "2026-12-22T21:43:27Z",
+      "score": 0.7712,
+      "distance": 0.7615,
+      "interest": 0.7809,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -1068,23 +1042,76 @@
         "long-form (+)"
       ],
       "ja": null,
-      "excerpt": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works. more…",
+      "excerpt": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals. The fix arrived yesterday with iOS 27.3.1 and iPadOS 27.3.1. more…",
       "explore": false
     },
     {
-      "title": "情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構",
+      "title": "Unified tooling configuration, e.g. \"hsproject.kdl\"",
       "ja_title": null,
-      "url": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html",
-      "source": "はてブ · テクノロジー新着",
-      "source_id": "hatena-it",
+      "url": "https://discourse.haskell.org/t/unified-tooling-configuration-e-g-hsproject-kdl/15370#post_17",
+      "source": "discourse.haskell.org",
+      "source_id": "discourse-haskell-org",
       "tags": [
-        "ja",
-        "tech"
+        "discovered"
       ],
-      "published": "2026-12-22T07:26:21Z",
-      "score": 0.7698,
-      "distance": 0.7645,
-      "interest": 0.7752,
+      "published": "2026-12-23T23:24:51Z",
+      "score": 0.7705,
+      "distance": 0.7691,
+      "interest": 0.7718,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "hasufell: Why don’t we have cabal summon ? Something more radical than init . It is already done in stack and now tainted with “whatever stack does is bad”",
+      "explore": false
+    },
+    {
+      "title": "Instagram Head Explains Why You Might Get a ‘Made With AI’ Label on Your Posts",
+      "ja_title": null,
+      "url": "https://petapixel.com/2026/12/22/instagram-head-explains-why-you-might-get-a-made-with-ai-label-on-your-posts/",
+      "source": "petapixel.com",
+      "source_id": "petapixel-com",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-22T16:04:34Z",
+      "score": 0.7704,
+      "distance": 0.7598,
+      "interest": 0.7809,
+      "judged": false,
+      "pinned": false,
+      "kind": null,
+      "reasons": [
+        "off-centre domain (+)"
+      ],
+      "reasons_interest": [
+        "idea / essay (+)",
+        "long-form (+)"
+      ],
+      "ja": null,
+      "excerpt": "The head of Instagram has taken to the platform to shed more light on the AI-generated labels that sometimes appear on creators' posts. [ Read More ]",
+      "explore": false
+    },
+    {
+      "title": "〈女子高生クローゼット遺体〉「お母さんが絶対に家に連れてこないでって」と言っていた内気な元スーパー勤務の男（21）はなぜ被害者を自宅に連れ込み「ゲームで口論になり何度も刺した」のか〈愛知・一宮〉【2025年4月ベスト記事】",
+      "ja_title": null,
+      "url": "https://shueisha.online/articles/-/253911",
+      "source": "shueisha.online",
+      "source_id": "shueisha-online",
+      "tags": [
+        "discovered"
+      ],
+      "published": "2026-12-24T01:54:20Z",
+      "score": 0.7701,
+      "distance": 0.7699,
+      "interest": 0.7702,
       "judged": false,
       "pinned": false,
       "kind": null,
@@ -1096,34 +1123,7 @@
         "日本語 (+)"
       ],
       "ja": null,
-      "excerpt": "新試験制度の公開資料 新試験制度の試験区分体系、各試験区分の出題構成、出題範囲等は、試験要綱をご参照ください。 新試験制度の試験要綱（Ver.2.1.0）(PDF:738 KB) （注釈） 試験で使用する情報技術に関する用語・プログラム言語など（Ver.2.1.0）（後日掲載予定） 出題範囲の細目についてはシラバスを、出題イメージ...",
-      "explore": false
-    },
-    {
-      "title": "(untitled)",
-      "ja_title": null,
-      "url": "https://www.jvt.me/mf2/2026/12/brt6a/?utm_medium=rss&utm_source=rss",
-      "source": "jvt.me",
-      "source_id": "jvt-me",
-      "tags": [
-        "discovered"
-      ],
-      "published": "2026-12-21T08:42:00Z",
-      "score": 0.7695,
-      "distance": 0.7577,
-      "interest": 0.7814,
-      "judged": false,
-      "pinned": false,
-      "kind": null,
-      "reasons": [
-        "off-centre domain (+)"
-      ],
-      "reasons_interest": [
-        "idea / essay (+)",
-        "long-form (+)"
-      ],
-      "ja": null,
-      "excerpt": "Reposted Luna (@luna@pony.social) Post details my favourite thing about github is how i can click on a link and it gives me an agonisingly slow progress bar at the top of the page while the it considers maybe thinking about loading the thing i clicked on ...so i middle-click on t",
+      "excerpt": "2025年4月に、集英社オンラインで読まれた人気記事ベスト５をお送りする。第3位は男が自宅で女子高生を刺殺し、クローゼットの中に遺棄した容疑で逮捕された事件だ。",
       "explore": false
     }
   ]
